@@ -44,7 +44,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Plus Escapee*,
 
 - **Payout:** Pays 0 C up front and 5,000 C upon completion (5,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+350` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [GBG-XR](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Generator):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [GBG-XR](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Generator):** Move a short distance ahead and right (`+44°`, `485` units horizontally) into the vertical building shaft and drop straight down `2,500` units onto the intermediate floor/ledge separating the upper and lower shaft chambers. Coordinates: `(-7107, -3412, -3714)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -61,13 +61,14 @@ Retail mission briefing, payout details, and unlocks for *Destroy Plus Escapee*,
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[384, 386, 388, 390, 392, 394, 396, 398]` |
 | Hidden Part Slot / Event | `0x43` (`GBG-XR`), `cmd=7`, pos `(-7107, -3412, -3714)` |
+| Player Spawn (`-Y` up) | `(-7443, -5912, -4064), yaw 0°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[384, 386, 388, 390, 392, 394, 396, 398]`).
-2. Hidden part `GBG-XR` (`0x43`) in `FDAT_049.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `GBG-XR` (`0x43`) and player spawn extracted from `FDAT_049.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 
 ---
 

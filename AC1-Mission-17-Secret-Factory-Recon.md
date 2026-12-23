@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Secret Factory Recon*,
 - **Payout:** Pays 0 C up front and 32,000 C upon completion (32,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Murakumo** (`+3`); failing shifts it toward **Chrome** (`-3`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+500` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [WM-S60/4](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Small Missile):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WM-S60/4](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Small Missile):** From the high drop-in spawn, move ahead and slightly left (`-18°`, ~`19,240` units) and descend `4,775` units to the snowy plain outside the base perimeter. Resting at a small crate/marker west-northwest of the nearby outer enemy emplacements. Coordinates: `(-15307, -625, -14663)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Secret Factory Recon*,
 | BGM (`unkC04`) | Integrity — `BGM00_03` (`unkC04=3`) |
 | `MIS.T` Briefing Pages | `[96, 98, 100, 102, 104, 106, 108]` |
 | Hidden Part Slot / Event | `0x5F` (`WM-S60/4`), `cmd=7`, pos `(-15307, -625, -14663)` |
+| Player Spawn (`-Y` up) | `(3000, -5400, -8750), yaw 90°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[96, 98, 100, 102, 104, 106, 108]`).
-2. Hidden part `WM-S60/4` (`0x5F`) in `FDAT_013.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `WM-S60/4` (`0x5F`) and player spawn extracted from `FDAT_013.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 
 ---
 

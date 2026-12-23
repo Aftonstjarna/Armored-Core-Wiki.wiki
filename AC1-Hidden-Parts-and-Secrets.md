@@ -18,21 +18,21 @@ All hidden field-pickup parts, free mission-clear rewards, campaign shop unlocks
 
 ## Hidden Field-Pickup Parts (11)
 
-Once you pick up a hidden part, it no longer spawns on replay. Selling a hidden part moves it into shop stock so you can buy it back, and it continues counting toward your retail [completion percentage](AC1-Progression-and-Endings#completion-percentage).<sup>[&#91;1&#93;](#references)</sup> Sorted by playable campaign order (`Window`).
+Once you pick up a hidden part, it no longer spawns on replay. Selling a hidden part moves it into shop stock so you can buy it back, and it continues counting toward your retail [completion percentage](AC1-Progression-and-Endings#completion-percentage).<sup>[&#91;1&#93;](#references)</sup> Directions are relative to your starting facing at spawn (`-Y` is up in game coordinates); sorted by playable campaign order (`Window`).
 
-| Window | Mission | Part Name | Category | Notes |
+| Window | Mission | Part Name | Category | Location in Mission |
 |---:|---|---|---|---|
-| 1–3 | [Eliminate Strikers](AC1-Mission-02-Eliminate-Strikers) | `WR-L24` | Back Large Rocket | Mission continues normally after pickup |
-| 11–15 | [Destroy Fuel Depot](AC1-Mission-14-Destroy-Fuel-Depot) | `WG-1-KARASAWA` | Right Arm Laser Rifle | Mission continues normally after pickup |
-| 12–14 | [Guard Freight Train](AC1-Mission-15-Guard-Freight-Train) | `HD-X1487` | Head | Mission continues normally after pickup |
-| 16 | [Secret Factory Recon](AC1-Mission-17-Secret-Factory-Recon) | `WM-S60/4` | Back Small Missile | Mission continues normally after pickup |
-| 16 | [Guard Factory Entrance](AC1-Mission-18-Guard-Factory-Entrance) | `B-T001` | Booster | Mission continues normally after pickup |
-| 17–21 | [Guard Wharf Warehouse](AC1-Mission-20-Guard-Wharf-Warehouse) | `RZT-333` | Back Radar | Pickup immediately fails the mission; removes mission from rotation once owned or in shop<sup>[&#91;2&#93;](#references)</sup> |
-| 19–20 | [Destroy Plus Escapee](AC1-Mission-22-Destroy-Plus-Escapee) | `GBG-XR` | Generator | Mission continues normally after pickup |
-| 19–23 | [Exterminate Organisms](AC1-Mission-24-Exterminate-Organisms) | `QX-AF` | FCS | Mission continues normally after pickup |
-| 26–29 | [Kill "Struggle" Leader](AC1-Mission-33-Kill-Struggle-Leader) *(Chrome)* | `LS-99-MOONLIGHT` | Left Arm Laser Blade | Mission continues normally after pickup |
-| 29–31 | [Destroy Intruders](AC1-Mission-38-Destroy-Intruders) *(Murakumo)* | `WG-FG99` | Right Arm Flamethrower | Mission continues normally after pickup |
-| 32 | [Retake Air Cleaner](AC1-Mission-40-Retake-Air-Cleaner) *(Murakumo)* | `WX-S800-GF` | Back Dual Missile | Mission continues normally after pickup |
+| 1–3 | [Eliminate Strikers](AC1-Mission-02-Eliminate-Strikers) | `WR-L24` | Back Large Rocket | Turn around `180°` and head directly behind your spawn (~`1,123` units back along Doan Bridge at deck level), past the road barricades and clustered vehicles/containers at the starting end of the bridge. Coords: `(-11, -1625, -14423)`. |
+| 11–15 | [Destroy Fuel Depot](AC1-Mission-14-Destroy-Fuel-Depot) | `WG-1-KARASAWA` | Right Arm Laser Rifle | Travel straight ahead and slightly left (`-4°`, ~`42,380` units across the depot) and boost up `1,250` units onto the elevated far-end platform. Beside the corner storage tank among the cluster of five tanks on that platform. Coords: `(-3300, -1250, 27250)`. |
+| 12–14 | [Guard Freight Train](AC1-Mission-15-Guard-Freight-Train) | `HD-X1487` | Head | Turn back-right (`+135°`), drop `1,377` units from the elevated starting platform to ground level, and cross ~`15,600` units diagonally across the depot yard. Ground level at/inside one of a row of three supply containers. Coords: `(3168, 0, -7645)`. |
+| 16 | [Secret Factory Recon](AC1-Mission-17-Secret-Factory-Recon) | `WM-S60/4` | Back Small Missile | From the high drop-in spawn, move ahead and slightly left (`-18°`, ~`19,240` units) and descend `4,775` units to the snowy plain outside the base perimeter. Resting at a small crate/marker west-northwest of the nearby outer enemy emplacements. Coords: `(-15307, -625, -14663)`. |
+| 16 | [Guard Factory Entrance](AC1-Mission-18-Guard-Factory-Entrance) | `B-T001` | Booster | Turn back-left (`-128°`) from your starting facing and cross ~`18,300` units of the snowy plain at roughly spawn elevation (`55` units higher). Resting at a small crate/marker on the open snowfield surrounded by snow ridges. Coords: `(14687, -625, 12772)`. |
+| 17–21 | [Guard Wharf Warehouse](AC1-Mission-20-Guard-Wharf-Warehouse) | `RZT-333` | Back Radar | Turn around `180°` and head directly behind your spawn (~`1,765` units back) through the doorway into Warehouse No. 5; sits on a radar pedestal/case (`63` units above floor level). **Pickup immediately fails the mission** and removes it from rotation once owned or in shop.<sup>[&#91;2&#93;](#references)</sup> Coords: `(-1933, -63, 2650)`. |
+| 19–20 | [Destroy Plus Escapee](AC1-Mission-22-Destroy-Plus-Escapee) | `GBG-XR` | Generator | Move ahead and right (`+44°`, `485` units horizontally) into the vertical building shaft and drop straight down `2,500` units onto the intermediate floor/ledge separating the upper and lower shaft chambers. Coords: `(-7107, -3412, -3714)`. |
+| 19–23 | [Exterminate Organisms](AC1-Mission-24-Exterminate-Organisms) | `QX-AF` | FCS | Travel ahead and right (`+33°`, ~`20,920` units horizontally) and descend `9,114` units underground from the Gal City street surface into the deep subterranean chambers. Bottom chamber floor near three underground organisms (including a heavy boss organism nearby). Coords: `(-14224, 9114, -17705)`. |
+| 26–29 | [Kill "Struggle" Leader](AC1-Mission-33-Kill-Struggle-Leader) *(Chrome)* | `LS-99-MOONLIGHT` | Left Arm Laser Blade | Push ahead and slightly right (`+11°`, ~`29,010` units horizontally) through the Ruins of Vaella and descend `39,521` units to the deepest bottom level of the ruins. Inside a narrow bottom-level side alcove/corridor, resting on a small pedestal. Coords: `(-17356, 31800, 10749)`. |
+| 29–31 | [Destroy Intruders](AC1-Mission-38-Destroy-Intruders) *(Murakumo)* | `WG-FG99` | Right Arm Flamethrower | Turn hard left (`-91°`, ~`3,435` units horizontally) from your starting position inside the blast furnace and drop down `1,250` units into the adjacent side furnace bay. Against the far wall beside a small floor prop/panel. Coords: `(-3597, 2500, -10)`. |
+| 32 | [Retake Air Cleaner](AC1-Mission-40-Retake-Air-Cleaner) *(Murakumo)* | `WX-S800-GF` | Back Dual Missile | Move ahead and left (`-24°`, ~`6,055` units horizontally) from the entry corridor and boost up `1,250` units into the upper ventilation duct level. Inside the narrow upper duct stacked directly above the mid-level and lower ducts. Coords: `(6829, -3125, -2513)`. |
 
 ---
 
@@ -96,21 +96,21 @@ Each [Human Plus](AC1-Human-Plus) reset overwrites your pilot name with `Rebel##
 
 ### Hidden Part Slots, Overlays, Event Commands, and Coordinates
 
-Coordinates are raw 3D map positions extracted from each mission's odd `FDAT` data file, sorted in playable campaign order (`Lo–Hi`).
+Coordinates are raw 3D map positions extracted from each mission's odd `FDAT` data file (Chunks 7, 9, and 12), sorted in playable campaign order (`Lo–Hi`). In PS1 world space, `-Y` is up and `+Y` is down; bearings (`0°` ahead, `+90°` right, `-90°` left, `±180°` behind) are measured relative to the player's initial spawn facing (`SpawnRec[0].rot.vy`).
 
-| Window | Mission ID | Slot | Part Name | Overlay | Event Cmd | Coordinates `(X, Y, Z)` |
-|---:|---|---|---|---|---|---|
-| 1–3 | `0x22` | `0x6D` | `WR-L24` | `FDAT_068` | `cmd=7` | `(-11, -1625, -14423)` |
-| 11–15 | `0x09` | `0x8E` | `WG-1-KARASAWA` | `FDAT_018` | `cmd=7` | `(-3300, -1250, 27250)` |
-| 12–14 | `0x08` | `0x02` | `HD-X1487` | `FDAT_016` | `cmd=7` | `(3168, 0, -7645)` |
-| 16 | `0x06` | `0x5F` | `WM-S60/4` | `FDAT_012` | `cmd=7` | `(-15307, -625, -14663)` |
-| 16 | `0x28` | `0x59` | `B-T001` | `FDAT_080` | `cmd=7` | `(14687, -625, 12772)` |
-| 17–21 | `0x11` | `0x7A` | `RZT-333` | `FDAT_034` | `cmd=6` | `(-1933, -63, 2650)` |
-| 19–20 | `0x18` | `0x43` | `GBG-XR` | `FDAT_048` | `cmd=7` | `(-7107, -3412, -3714)` |
-| 19–23 | `0x07` | `0x48` | `QX-AF` | `FDAT_014` | `cmd=7` | `(-14224, 9114, -17705)` |
-| 26–29 | `0x2C` | `0x92` | `LS-99-MOONLIGHT` | `FDAT_088` | `cmd=7` | `(-17356, 31800, 10749)` |
-| 29–31 | `0x19` | `0x88` | `WG-FG99` | `FDAT_050` | `cmd=7` | `(-3597, 2500, -10)` |
-| 32 | `0x2B` | `0x7D` | `WX-S800-GF` | `FDAT_086` | `cmd=7` | `(6829, -3125, -2513)` |
+| Window | Mission ID | Slot | Part Name | Overlay | Event Cmd | Part Coords `(X, Y, Z)` | Player Spawn `(X, Y, Z)` & Yaw |
+|---:|---|---|---|---|---|---|---|
+| 1–3 | `0x22` | `0x6D` | `WR-L24` | `FDAT_068` | `cmd=7` | `(-11, -1625, -14423)` | `(0, -1630, -13300)`, `0°` |
+| 11–15 | `0x09` | `0x8E` | `WG-1-KARASAWA` | `FDAT_018` | `cmd=7` | `(-3300, -1250, 27250)` | `(0, 0, -15000)`, `0°` |
+| 12–14 | `0x08` | `0x02` | `HD-X1487` | `FDAT_016` | `cmd=7` | `(3168, 0, -7645)` | `(-7843, -1377, 3411)`, `0°` |
+| 16 | `0x06` | `0x5F` | `WM-S60/4` | `FDAT_012` | `cmd=7` | `(-15307, -625, -14663)` | `(3000, -5400, -8750)`, `90°` |
+| 16 | `0x28` | `0x59` | `B-T001` | `FDAT_080` | `cmd=7` | `(14687, -625, 12772)` | `(210, -570, 1586)`, `180°` |
+| 17–21 | `0x11` | `0x7A` | `RZT-333` | `FDAT_034` | `cmd=6` | `(-1933, -63, 2650)` | `(-1924, 0, 885)`, `180°` |
+| 19–20 | `0x18` | `0x43` | `GBG-XR` | `FDAT_048` | `cmd=7` | `(-7107, -3412, -3714)` | `(-7443, -5912, -4064)`, `0°` |
+| 19–23 | `0x07` | `0x48` | `QX-AF` | `FDAT_014` | `cmd=7` | `(-14224, 9114, -17705)` | `(-2786, 0, -194)`, `180°` |
+| 26–29 | `0x2C` | `0x92` | `LS-99-MOONLIGHT` | `FDAT_088` | `cmd=7` | `(-17356, 31800, 10749)` | `(-22748, -7721, -17757)`, `0°` |
+| 29–31 | `0x19` | `0x88` | `WG-FG99` | `FDAT_050` | `cmd=7` | `(-3597, 2500, -10)` | `(-164, 1250, 59)`, `0°` |
+| 32 | `0x2B` | `0x7D` | `WX-S800-GF` | `FDAT_086` | `cmd=7` | `(6829, -3125, -2513)` | `(12344, -1875, -17)`, `90°` |
 
 ### Reward and Milestone Slot IDs
 
@@ -142,7 +142,7 @@ Coordinates are raw 3D map positions extracted from each mission's odd `FDAT` da
 
 ## References
 
-1. `k_hidden` array, owned array `D_80031A94`, and shop stock array `D_80031B34` in `fdat201.c:17-27, 2496-2528`. Pickup coordinates from odd mission data files `FDAT_013.BIN`–`FDAT_089.BIN`.
+1. `k_hidden` array, owned array `D_80031A94`, and shop stock array `D_80031B34` in `fdat201.c:17-27, 2496-2528`. Player spawn, area geometry, and pickup coordinates extracted from odd mission data files `FDAT_013.BIN`–`FDAT_089.BIN` (Chunks 7, 9, and 12); facing and world-axis conventions verified in `fdat202.c` (`func_8004FEAC`, `func_800501DC`, `func_80073B74`).
 2. `func_8008A0B0` in `fdat202.c:24641-24647` (`cmd=6` calls `func_8004C318(0x100)` to fail the mission after granting the part); `fdat201.c:20629` hides `0x11` once `D_80031A94[0x7A]` or `D_80031B34[0x7A]` is non-zero.
 3. Mission-clear reward grants in `fdat201.c:20464-20476`.
 4. Campaign milestone shop unlock checks in `fdat201.c:20505-20529` (`D_801F3750_m.count >= 0xB` and `>= 0x15`).

@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Guard Factory Entrance
 - **Payout:** Pays 0 C up front and 32,000 C upon completion (32,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Chrome** (`+3`); failing shifts it toward **Murakumo** (`-3`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+500` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [B-T001](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Booster):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [B-T001](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Booster):** Turn back-left (`-128°`) from your starting facing and cross ~`18,300` units of the snowy plain at roughly spawn elevation (`55` units higher). Resting at a small crate/marker on the open snowfield surrounded by snow ridges. Coordinates: `(14687, -625, 12772)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Guard Factory Entrance
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[640, 642, 644, 646, 648, 650, 652]` |
 | Hidden Part Slot / Event | `0x59` (`B-T001`), `cmd=7`, pos `(14687, -625, 12772)` |
+| Player Spawn (`-Y` up) | `(210, -570, 1586), yaw 180°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[640, 642, 644, 646, 648, 650, 652]`).
-2. Hidden part `B-T001` (`0x59`) in `FDAT_081.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `B-T001` (`0x59`) and player spawn extracted from `FDAT_081.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 
 ---
 

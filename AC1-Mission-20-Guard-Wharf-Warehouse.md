@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Guard Wharf Warehouse*
 - **Payout:** Pays 0 C up front and 32,000 C upon completion (32,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Murakumo** (`+2`); failing shifts it toward **Chrome** (`-2`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+430` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [RZT-333](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Radar):** Collecting this radar grants the part and **immediately ends the mission as a failure**. Once owned or present in shop stock, this mission leaves the normal campaign rotation.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [RZT-333](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Radar):** Turn around `180°` and head directly behind your starting position (~`1,765` units back) through the warehouse doorway into Warehouse No. 5, where it sits on a radar pedestal/case (`63` units above floor level). Coordinates: `(-1933, -63, 2650)`. Collecting this radar grants the part and **immediately ends the mission as a failure**. Once owned or present in shop stock, this mission leaves the normal campaign rotation.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Guard Wharf Warehouse*
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[272, 274, 276, 278, 280, 282, 284]` |
 | Hidden Part Slot / Event | `0x7A` (`RZT-333`), `cmd=6`, pos `(-1933, -63, 2650)` |
+| Player Spawn (`-Y` up) | `(-1924, 0, 885), yaw 180°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[272, 274, 276, 278, 280, 282, 284]`).
-2. Hidden part `RZT-333` (`0x7A`) in `FDAT_035.BIN`, event `cmd=6` (`fdat202.c:24641-24647`); mission hidden once owned or stocked (`fdat201.c:20629`).
+2. Hidden part `RZT-333` (`0x7A`) and player spawn extracted from `FDAT_035.BIN` (Chunks 7, 9, 12); event `cmd=6` (`fdat202.c:24641-24647`), mission hidden once owned or stocked (`fdat201.c:20629`).
 
 ---
 

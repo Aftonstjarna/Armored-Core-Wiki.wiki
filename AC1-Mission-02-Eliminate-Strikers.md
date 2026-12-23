@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Eliminate Strikers*, p
 - **Payout:** Pays 0 C up front and 13,000 C upon completion (13,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Chrome** (`+1`); failing shifts it toward **Murakumo** (`-1`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+250` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [WR-L24](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Large Rocket):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WR-L24](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Large Rocket):** Turn around `180°` and head directly behind your starting position (~`1,123` units back along Doan Bridge at deck level), past the road barricades and clustered vehicles/containers at the starting end of the bridge. Coordinates: `(-11, -1625, -14423)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Eliminate Strikers*, p
 | BGM (`unkC04`) | Air — `BGM01_06` (`unkC04=22`) |
 | `MIS.T` Briefing Pages | `[544, 546, 548, 550, 552, 554, 556]` |
 | Hidden Part Slot / Event | `0x6D` (`WR-L24`), `cmd=7`, pos `(-11, -1625, -14423)` |
+| Player Spawn (`-Y` up) | `(0, -1630, -13300), yaw 0°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[544, 546, 548, 550, 552, 554, 556]`).
-2. Hidden part `WR-L24` (`0x6D`) in `FDAT_069.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `WR-L24` (`0x6D`) and player spawn extracted from `FDAT_069.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 
 ---
 

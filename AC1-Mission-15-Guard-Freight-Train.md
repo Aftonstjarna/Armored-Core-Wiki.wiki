@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Guard Freight Train*, 
 - **Payout:** Pays 12,000 C up front and 20,000 C upon completion (32,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Murakumo** (`+2`); failing shifts it toward **Chrome** (`-2`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+350` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [HD-X1487](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Head):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [HD-X1487](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Head):** Turn back-right (`+135°`), drop `1,377` units down from the elevated starting platform to ground level, and cross ~`15,600` units diagonally across the depot yard. Located at ground level at/inside one of a row of three supply containers. Coordinates: `(3168, 0, -7645)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 - **Branching *AC Battle*:** Failing this mission without later clearing it replaces the rank 26–28 primary [AC Battle](AC1-Mission-30-AC-Battle) with the [alternate AC Battle](AC1-Mission-32-AC-Battle).<sup>[&#91;3&#93;](#references)</sup>
 
 ---
@@ -61,13 +61,14 @@ Retail mission briefing, payout details, and unlocks for *Guard Freight Train*, 
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[128, 130, 132, 134, 136, 138, 140]` |
 | Hidden Part Slot / Event | `0x02` (`HD-X1487`), `cmd=7`, pos `(3168, 0, -7645)` |
+| Player Spawn (`-Y` up) | `(-7843, -1377, 3411), yaw 0°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[128, 130, 132, 134, 136, 138, 140]`).
-2. Hidden part `HD-X1487` (`0x02`) in `FDAT_017.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `HD-X1487` (`0x02`) and player spawn extracted from `FDAT_017.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 3. `fdat201.c:20630-20638` (`flags[8] & 4 && !(flags[8] & 2)` selects `0x32` over `0x1B`).
 
 ---

@@ -42,7 +42,7 @@ Retail mission briefing, payout details, and unlocks for *Exterminate Organisms*
 
 - **Payout:** Pays 0 C up front and 30,000 C upon completion (30,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+460` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [QX-AF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (FCS):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [QX-AF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (FCS):** Travel ahead and right (`+33°`, ~`20,920` units horizontally) and descend `9,114` units underground from the Gal City street surface into the deep subterranean chambers. Resting on the bottom chamber floor near three underground organisms (including a heavy boss organism nearby). Coordinates: `(-14224, 9114, -17705)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -59,13 +59,14 @@ Retail mission briefing, payout details, and unlocks for *Exterminate Organisms*
 | BGM (`unkC04`) | Fall Pipe — `BGM00_04` (`unkC04=4`) |
 | `MIS.T` Briefing Pages | `[112, 114, 116, 118, 120, 122, 124]` |
 | Hidden Part Slot / Event | `0x48` (`QX-AF`), `cmd=7`, pos `(-14224, 9114, -17705)` |
+| Player Spawn (`-Y` up) | `(-2786, 0, -194), yaw 180°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[112, 114, 116, 118, 120, 122, 124]`).
-2. Hidden part `QX-AF` (`0x48`) in `FDAT_015.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `QX-AF` (`0x48`) and player spawn extracted from `FDAT_015.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 
 ---
 

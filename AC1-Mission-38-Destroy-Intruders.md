@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Intruders*, pa
 - **Payout:** Pays 12,000 C up front and 30,000 C upon completion (42,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+680` ranking points.<sup>[&#91;1&#93;](#references)</sup>
 - **Route exclusivity:** Only appears on the **Murakumo** branch (campaign window 26 and later).<sup>[&#91;3&#93;](#references)</sup>
-- **Hidden part — [WG-FG99](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Flamethrower):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WG-FG99](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Flamethrower):** Turn hard left (`-91°`, ~`3,435` units horizontally) from your starting position inside the blast furnace and drop down `1,250` units into the adjacent side furnace bay. Against the far wall beside a small floor prop/panel. Coordinates: `(-3597, 2500, -10)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Destroy Intruders*, pa
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[400, 402, 404, 406, 408, 410, 412]` |
 | Hidden Part Slot / Event | `0x88` (`WG-FG99`), `cmd=7`, pos `(-3597, 2500, -10)` |
+| Player Spawn (`-Y` up) | `(-164, 1250, 59), yaw 0°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[400, 402, 404, 406, 408, 410, 412]`).
-2. Hidden part `WG-FG99` (`0x88`) in `FDAT_051.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `WG-FG99` (`0x88`) and player spawn extracted from `FDAT_051.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 3. `func_80086F10` in `fdat201.c:20639-20647` filters `kind` when `count >= 0x1A` (`26`).
 
 ---

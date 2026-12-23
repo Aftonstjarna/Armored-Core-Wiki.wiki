@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Kill "Struggle" Leader
 - **Payout:** Pays 18,000 C up front and 20,000 C upon completion (38,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+700` ranking points.<sup>[&#91;1&#93;](#references)</sup>
 - **Route exclusivity:** Only appears on the **Chrome** branch (campaign window 26 and later).<sup>[&#91;3&#93;](#references)</sup>
-- **Hidden part — [LS-99-MOONLIGHT](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Left Arm Laser Blade):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [LS-99-MOONLIGHT](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Left Arm Laser Blade):** Push ahead and slightly right (`+11°`, ~`29,010` units horizontally) through the Ruins of Vaella and descend `39,521` units to the deepest bottom level of the ruins. Inside a narrow bottom-level side alcove/corridor, resting on a small pedestal. Coordinates: `(-17356, 31800, 10749)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Kill "Struggle" Leader
 | BGM (`unkC04`) | Circulation — `BGM00_00` (`unkC04=0`) |
 | `MIS.T` Briefing Pages | `[704, 706, 708, 710, 712, 714, 716]` |
 | Hidden Part Slot / Event | `0x92` (`LS-99-MOONLIGHT`), `cmd=7`, pos `(-17356, 31800, 10749)` |
+| Player Spawn (`-Y` up) | `(-22748, -7721, -17757), yaw 0°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[704, 706, 708, 710, 712, 714, 716]`).
-2. Hidden part `LS-99-MOONLIGHT` (`0x92`) in `FDAT_089.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `LS-99-MOONLIGHT` (`0x92`) and player spawn extracted from `FDAT_089.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 3. `func_80086F10` in `fdat201.c:20639-20647` filters `kind` when `count >= 0x1A` (`26`).
 
 ---

@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Retake Air Cleaner*, p
 - **Payout:** Pays 0 C up front and 46,000 C upon completion (46,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+900` ranking points.<sup>[&#91;1&#93;](#references)</sup>
 - **Route exclusivity:** Only appears on the **Murakumo** branch (campaign window 26 and later).<sup>[&#91;3&#93;](#references)</sup>
-- **Hidden part — [WX-S800-GF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Dual Missile):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WX-S800-GF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Dual Missile):** Move ahead and left (`-24°`, ~`6,055` units horizontally) from the entry corridor and boost up `1,250` units into the upper ventilation duct level. Inside the narrow upper duct stacked directly above the mid-level and lower ducts. Coordinates: `(6829, -3125, -2513)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Retake Air Cleaner*, p
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[688, 690, 692, 694, 696, 698, 700]` |
 | Hidden Part Slot / Event | `0x7D` (`WX-S800-GF`), `cmd=7`, pos `(6829, -3125, -2513)` |
+| Player Spawn (`-Y` up) | `(12344, -1875, -17), yaw 90°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[688, 690, 692, 694, 696, 698, 700]`).
-2. Hidden part `WX-S800-GF` (`0x7D`) in `FDAT_087.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `WX-S800-GF` (`0x7D`) and player spawn extracted from `FDAT_087.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 3. `func_80086F10` in `fdat201.c:20639-20647` filters `kind` when `count >= 0x1A` (`26`).
 
 ---

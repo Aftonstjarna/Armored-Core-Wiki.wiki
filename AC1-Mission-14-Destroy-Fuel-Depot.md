@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Fuel Depot*, p
 - **Payout:** Pays 0 C up front and 21,000 C upon completion (21,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Murakumo** (`+2`); failing shifts it toward **Chrome** (`-2`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+270` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [WG-1-KARASAWA](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Laser Rifle):** Found on the map during the mission. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WG-1-KARASAWA](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Laser Rifle):** Travel straight ahead and slightly left (`-4°`, ~`42,380` units across the depot) and boost up `1,250` units onto the elevated far-end platform. Beside the corner `500×500×500` storage tank/structure among the cluster of five tanks on that platform. Coordinates: `(-3300, -1250, 27250)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
@@ -60,13 +60,14 @@ Retail mission briefing, payout details, and unlocks for *Destroy Fuel Depot*, p
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[144, 146, 148, 150, 152, 154, 156]` |
 | Hidden Part Slot / Event | `0x8E` (`WG-1-KARASAWA`), `cmd=7`, pos `(-3300, -1250, 27250)` |
+| Player Spawn (`-Y` up) | `(0, 0, -15000), yaw 0°` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[144, 146, 148, 150, 152, 154, 156]`).
-2. Hidden part `WG-1-KARASAWA` (`0x8E`) in `FDAT_019.BIN`, event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `WG-1-KARASAWA` (`0x8E`) and player spawn extracted from `FDAT_019.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
 
 ---
 
