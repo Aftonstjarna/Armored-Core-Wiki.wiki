@@ -2,101 +2,157 @@
 
 # Armored Core (1997) — Hidden Parts and Secrets
 
-All hidden field-pickup parts, free mission-clear rewards, campaign milestone shop unlocks, secret button combos, and Human Plus callsign easter eggs verified against `FDAT_201.BIN`, `FDAT_202.BIN`, and odd mission data files (`FDAT_013.BIN`–`FDAT_089.BIN`).
+All hidden field-pickup parts, free mission-clear rewards, campaign shop unlocks, secret button combos, and [Human Plus](AC1-Human-Plus) callsign easter eggs.<sup>[&#91;1&#93;](#references)</sup>
 
 | At a Glance | Details |
 |---|---|
-| **Hidden Field Pickups** | 11 parts (`k_hidden` in `fdat201.c`) |
-| **Mission-Clear Reward Parts** | 3 parts (`LN-SSVT`, `SP-SAP`, `SP-AXL`) |
-| **Milestone Shop Unlocks** | 7 parts (`count >= 11` and `count >= 21`) |
-| **Secret Retail Button Combos** | 5 documented combinations |
+| **Hidden Field Pickups** | 11 parts found inside [missions](AC1-Missions) |
+| **Mission-Clear Reward Parts** | 3 free parts granted after clearing specific missions |
+| **Milestone Shop Unlocks** | 7 parts unlocked after 11 and 21 missions |
+| **Secret Retail Button Combos** | 6 documented combinations (5 functions plus Human Plus rename override) |
 | **Special Human Plus Callsigns** | `Rebel266`, `Rebel331`, `Rebel417`, `Rebel821` |
 
-**Contents:** [Hidden Field-Pickup Parts (11)](#hidden-field-pickup-parts-11) · [Mission-Clear Reward Parts (3)](#mission-clear-reward-parts-3) · [Campaign Milestone Shop Unlocks (7)](#campaign-milestone-shop-unlocks-7) · [Secret Retail Button Combos](#secret-retail-button-combos) · [Human Plus Special Callsigns](#human-plus-special-callsigns) · [See also](#see-also)
+**Contents:** [Hidden Field-Pickup Parts (11)](#hidden-field-pickup-parts-11) · [Mission-Clear Reward Parts (3)](#mission-clear-reward-parts-3) · [Campaign Milestone Shop Unlocks (7)](#campaign-milestone-shop-unlocks-7) · [Secret Retail Button Combos](#secret-retail-button-combos) · [Human Plus Special Callsigns](#human-plus-special-callsigns) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
 ## Hidden Field-Pickup Parts (11)
 
-Each hidden part is tracked in `D_80031A94[slot]` (owned) or `D_80031B34[slot]` (shop stock). Once acquired, the pickup object no longer spawns in its mission. Selling a hidden part moves it into shop stock so you can buy it back, and it continues counting toward retail `Overall %`. Sorted by playable campaign order (`Lo–Hi`).
+Once you pick up a hidden part, it no longer spawns on replay. Selling a hidden part moves it into shop stock so you can buy it back, and it continues counting toward your retail [completion percentage](AC1-Progression-and-Endings#completion-percentage).<sup>[&#91;1&#93;](#references)</sup> Sorted by playable campaign order (`Window`).
 
-| Window (Lo–Hi) | Mission ID & Title | Slot | Part Name | Category | Overlay | Event Cmd | Coordinates `(X, Y, Z)` |
-|---:|---|---|---|---|---|---|---|
-| 1–3 | `0x22` Eliminate Strikers | `0x6D` | `WR-L24` | Back Large Rocket | `FDAT_068` | `cmd=7` | `(-11, -1625, -14423)` |
-| 11–15 | `0x09` Destroy Fuel Depot | `0x8E` | `WG-1-KARASAWA` | Right Arm Laser Rifle | `FDAT_018` | `cmd=7` | `(-3300, -1250, 27250)` |
-| 12–14 | `0x08` Guard Freight Train | `0x02` | `HD-X1487` | Head | `FDAT_016` | `cmd=7` | `(3168, 0, -7645)` |
-| 16 | `0x06` Secret Factory Recon | `0x5F` | `WM-S60/4` | Back Small Missile | `FDAT_012` | `cmd=7` | `(-15307, -625, -14663)` |
-| 16 | `0x28` Guard Factory Entrance | `0x59` | `B-T001` | Booster | `FDAT_080` | `cmd=7` | `(14687, -625, 12772)` |
-| 17–21 | `0x11` Guard Wharf Warehouse | `0x7A` | `RZT-333` | Back Radar | `FDAT_034` | `cmd=6` | `(-1933, -63, 2650)` |
-| 19–20 | `0x18` Destroy Plus Escapee | `0x43` | `GBG-XR` | Generator | `FDAT_048` | `cmd=7` | `(-7107, -3412, -3714)` |
-| 19–23 | `0x07` Exterminate Organisms | `0x48` | `QX-AF` | FCS | `FDAT_014` | `cmd=7` | `(-14224, 9114, -17705)` |
-| 26–29 | `0x2C` Kill "Struggle" Leader *(Chrome)* | `0x92` | `LS-99-MOONLIGHT` | Left Arm Laser Blade | `FDAT_088` | `cmd=7` | `(-17356, 31800, 10749)` |
-| 29–31 | `0x19` Destroy Intruders *(Murakumo)* | `0x88` | `WG-FG99` | Right Arm Flamethrower | `FDAT_050` | `cmd=7` | `(-3597, 2500, -10)` |
-| 32 | `0x2B` Retake Air Cleaner *(Murakumo)* | `0x7D` | `WX-S800-GF` | Back Dual Missile | `FDAT_086` | `cmd=7` | `(6829, -3125, -2513)` |
-
-> [!NOTE]
-> `RZT-333` (`0x7A`) in `0x11` *Guard Wharf Warehouse* uses event command `cmd=6` (`func_8008A0B0` in `fdat202.c:24641-24647`), which grants the part and immediately ends the mission as a failure (`func_8004C318(0x100)`). Once `RZT-333` is owned or in shop stock, `0x11` is removed from normal campaign rotation. The other 10 hidden parts use `cmd=7`, which grants the part and lets the mission continue normally.
+| Window | Mission | Part Name | Category | Notes |
+|---:|---|---|---|---|
+| 1–3 | [Eliminate Strikers](AC1-Missions#campaign-missions) | `WR-L24` | Back Large Rocket | Mission continues normally after pickup |
+| 11–15 | [Destroy Fuel Depot](AC1-Missions#campaign-missions) | `WG-1-KARASAWA` | Right Arm Laser Rifle | Mission continues normally after pickup |
+| 12–14 | [Guard Freight Train](AC1-Missions#campaign-missions) | `HD-X1487` | Head | Mission continues normally after pickup |
+| 16 | [Secret Factory Recon](AC1-Missions#campaign-missions) | `WM-S60/4` | Back Small Missile | Mission continues normally after pickup |
+| 16 | [Guard Factory Entrance](AC1-Missions#campaign-missions) | `B-T001` | Booster | Mission continues normally after pickup |
+| 17–21 | [Guard Wharf Warehouse](AC1-Missions#campaign-missions) | `RZT-333` | Back Radar | Pickup immediately fails the mission; removes mission from rotation once owned or in shop<sup>[&#91;2&#93;](#references)</sup> |
+| 19–20 | [Destroy Plus Escapee](AC1-Missions#campaign-missions) | `GBG-XR` | Generator | Mission continues normally after pickup |
+| 19–23 | [Exterminate Organisms](AC1-Missions#campaign-missions) | `QX-AF` | FCS | Mission continues normally after pickup |
+| 26–29 | [Kill "Struggle" Leader](AC1-Missions#campaign-missions) *(Chrome)* | `LS-99-MOONLIGHT` | Left Arm Laser Blade | Mission continues normally after pickup |
+| 29–31 | [Destroy Intruders](AC1-Missions#campaign-missions) *(Murakumo)* | `WG-FG99` | Right Arm Flamethrower | Mission continues normally after pickup |
+| 32 | [Retake Air Cleaner](AC1-Missions#campaign-missions) *(Murakumo)* | `WX-S800-GF` | Back Dual Missile | Mission continues normally after pickup |
 
 ---
 
 ## Mission-Clear Reward Parts (3)
 
-Clearing these three missions grants a free part directly into the Garage (`fdat201.c:20464-20476`), provided the part is neither owned nor already in shop stock. Sorted by playable campaign order (`Lo–Hi`).
+Clearing these three [missions](AC1-Missions) grants a free part directly into the Garage, provided the part is neither owned nor already in shop stock.<sup>[&#91;3&#93;](#references)</sup> Sorted by playable campaign order (`Window`).
 
-| Window (Lo–Hi) | Mission Required | Slot | Part Name | Category |
-|---:|---|---|---|---|
-| 6–10 | Clear `0x02` Remove Gun Emplacement | `0x1E` | `LN-SSVT` | Legs |
-| 17–20 | Clear `0x24` Stop Gang, "Dark Soul" | `0x52` | `SP-AXL` | Optional (FCS Accelerator) |
-| 22–25 | Clear `0x0D` Prototype MT Test (Chrome) | `0x50` | `SP-SAP` | Optional (Absorber) |
+| Window | Mission Required | Part Name | Category |
+|---:|---|---|---|
+| 6–10 | Clear [Remove Gun Emplacement](AC1-Missions#campaign-missions) | `LN-SSVT` | Legs |
+| 17–20 | Clear [Stop Gang, "Dark Soul"](AC1-Missions#campaign-missions) | `SP-AXL` | Optional (FCS Accelerator) |
+| 22–25 | Clear [Prototype MT Test](AC1-Missions#campaign-missions) *(Chrome)* | `SP-SAP` | Optional (Absorber) |
 
 ---
 
 ## Campaign Milestone Shop Unlocks (7)
 
-Seven parts are added to the shop stock automatically as the internal campaign counter (`D_801F3750_m.count`) reaches `11` and `21` (`fdat201.c:20505-20529`).
+Seven parts are added to the shop stock automatically as you progress through the campaign.<sup>[&#91;4&#93;](#references)</sup>
 
-| Threshold | Slot | Part Name | Shop Stock Added |
-|---|---|---|---|
-| `count >= 11` (`0x0B`) | `0x1F` | `LN-3001` | `1` |
-| `count >= 11` (`0x0B`) | `0x28` | `LN-D-8000R` | `1` |
-| `count >= 11` (`0x0B`) | `0x37` | `LFH-X5X` | `1` |
-| `count >= 11` (`0x0B`) | `0x3C` | `LC-MOS4545` | `1` |
-| `count >= 21` (`0x15`) | `0x63` | `WM-L201` | `2` (dual mount) |
-| `count >= 21` (`0x15`) | `0x70` | `WC-LN350` | `2` (dual mount) |
-| `count >= 21` (`0x15`) | `0x73` | `WC-XC8000` | `2` (dual mount) |
+| Milestone | Part Name | Shop Stock Added |
+|---|---|---|
+| After 11 missions | `LN-3001` | `1` |
+| After 11 missions | `LN-D-8000R` | `1` |
+| After 11 missions | `LFH-X5X` | `1` |
+| After 11 missions | `LC-MOS4545` | `1` |
+| After 21 missions | `WM-L201` | `2` (dual mount) |
+| After 21 missions | `WC-LN350` | `2` (dual mount) |
+| After 21 missions | `WC-XC8000` | `2` (dual mount) |
 
 ---
 
 ## Secret Retail Button Combos
 
-Verified directly in `fdat201.c` and `fdat202.c` input bitmask checks.
+These hidden controller shortcuts work on PlayStation and in `armored-core-pc`.<sup>[&#91;5&#93;](#references)</sup>
 
-| Function | Button Combination | Where to Use | Source |
-|---|---|---|---|
-| First-Person Camera | Hold `Start + Square + Triangle` | Pause / unpause during a mission | `fdat202.c:17593` (`0x890`) |
-| HUD-Off / Clean View | Hold `Start + Cross + Circle` | Pause / unpause during a mission | `fdat202.c:17596` (`0x860`) |
-| Abort Mission Prompt | Press `Select` | While paused in a mission | `fdat202.c:17603` (`0x100`) |
-| 3D Overhead Map (`#Location Now`) | Press `Select` | Active gameplay in a mission | `fdat202.c:18017` (`0x100`) |
-| Pilot Rename | Hold `Select` | Opening *Change Name* in Garage (blocked if Human Plus is active) | `fdat201.c:13393` (`0x100`) |
-| Pilot Rename (Human Plus Override) | Hold `Right + Square + L2 + R2` | Opening *Change Name* in Garage (works even with Human Plus active) | `fdat201.c:13393` (`0x2083`) |
+| Function | Button Combination | Where to Use |
+|---|---|---|
+| First-Person Camera | Hold `Start + Square + Triangle` | Pause / unpause during a mission |
+| HUD-Off / Clean View | Hold `Start + Cross + Circle` | Pause / unpause during a mission |
+| Abort Mission Prompt | Press `Select` | While paused in a mission |
+| 3D Overhead Map (`#Location Now`) | Press `Select` | Active gameplay in a mission |
+| Pilot Rename | Hold `Select` | Opening *Change Name* in Garage (blocked if [Human Plus](AC1-Human-Plus) is active) |
+| Pilot Rename (Human Plus Override) | Hold `Right + Square + L2 + R2` | Opening *Change Name* in Garage (works even with [Human Plus](AC1-Human-Plus) active) |
 
 ---
 
 ## Human Plus Special Callsigns
 
-Each time a Human Plus reset runs (`func_8009C6DC` in `fdat201.c:27347-27405`), the game overwrites the pilot name with `Rebel###`, drawing three random digits (`0`–`9`). A fourth PRNG draw (`0..15`) has a `4/16` (`25%`) chance of overriding the three digits to one of four fixed callsigns:
+Each [Human Plus](AC1-Human-Plus) reset overwrites your pilot name with `Rebel###`, drawing three random digits (`0`–`9`). A fourth random draw has a `25%` chance (`4/16`) of forcing one of four fixed callsigns:<sup>[&#91;6&#93;](#references)</sup>
 
-| Fourth Draw (`& 0xF`) | Forced Callsign |
-|---:|---|
-| `0` | `Rebel266` |
-| `1` | `Rebel331` |
-| `4` | `Rebel417` |
-| `5` | `Rebel821` |
+| Fixed Callsign | Random Draw |
+|---|---:|
+| `Rebel266` | `0` |
+| `Rebel331` | `1` |
+| `Rebel417` | `4` |
+| `Rebel821` | `5` |
+
+---
+
+## Technical Data
+
+### Hidden Part Slots, Overlays, Event Commands, and Coordinates
+
+Coordinates are raw 3D map positions extracted from each mission's odd `FDAT` data file, sorted in playable campaign order (`Lo–Hi`).
+
+| Window | Mission ID | Slot | Part Name | Overlay | Event Cmd | Coordinates `(X, Y, Z)` |
+|---:|---|---|---|---|---|---|
+| 1–3 | `0x22` | `0x6D` | `WR-L24` | `FDAT_068` | `cmd=7` | `(-11, -1625, -14423)` |
+| 11–15 | `0x09` | `0x8E` | `WG-1-KARASAWA` | `FDAT_018` | `cmd=7` | `(-3300, -1250, 27250)` |
+| 12–14 | `0x08` | `0x02` | `HD-X1487` | `FDAT_016` | `cmd=7` | `(3168, 0, -7645)` |
+| 16 | `0x06` | `0x5F` | `WM-S60/4` | `FDAT_012` | `cmd=7` | `(-15307, -625, -14663)` |
+| 16 | `0x28` | `0x59` | `B-T001` | `FDAT_080` | `cmd=7` | `(14687, -625, 12772)` |
+| 17–21 | `0x11` | `0x7A` | `RZT-333` | `FDAT_034` | `cmd=6` | `(-1933, -63, 2650)` |
+| 19–20 | `0x18` | `0x43` | `GBG-XR` | `FDAT_048` | `cmd=7` | `(-7107, -3412, -3714)` |
+| 19–23 | `0x07` | `0x48` | `QX-AF` | `FDAT_014` | `cmd=7` | `(-14224, 9114, -17705)` |
+| 26–29 | `0x2C` | `0x92` | `LS-99-MOONLIGHT` | `FDAT_088` | `cmd=7` | `(-17356, 31800, 10749)` |
+| 29–31 | `0x19` | `0x88` | `WG-FG99` | `FDAT_050` | `cmd=7` | `(-3597, 2500, -10)` |
+| 32 | `0x2B` | `0x7D` | `WX-S800-GF` | `FDAT_086` | `cmd=7` | `(6829, -3125, -2513)` |
+
+### Reward and Milestone Slot IDs
+
+| Type | Condition | Slot | Part Name |
+|---|---|---|---|
+| Clear Reward | `0x02` | `0x1E` | `LN-SSVT` |
+| Clear Reward | `0x24` | `0x52` | `SP-AXL` |
+| Clear Reward | `0x0D` | `0x50` | `SP-SAP` |
+| Shop Unlock | `count >= 0x0B` (`11`) | `0x1F` | `LN-3001` |
+| Shop Unlock | `count >= 0x0B` (`11`) | `0x28` | `LN-D-8000R` |
+| Shop Unlock | `count >= 0x0B` (`11`) | `0x37` | `LFH-X5X` |
+| Shop Unlock | `count >= 0x0B` (`11`) | `0x3C` | `LC-MOS4545` |
+| Shop Unlock | `count >= 0x15` (`21`) | `0x63` | `WM-L201` |
+| Shop Unlock | `count >= 0x15` (`21`) | `0x70` | `WC-LN350` |
+| Shop Unlock | `count >= 0x15` (`21`) | `0x73` | `WC-XC8000` |
+
+### Button Combo Bitmasks
+
+| Function | Pad Bitmask | Source |
+|---|---|---|
+| First-Person Camera | `0x890` | `fdat202.c:17593` |
+| HUD-Off / Clean View | `0x860` | `fdat202.c:17596` |
+| Abort Mission Prompt | `0x100` | `fdat202.c:17603` |
+| 3D Overhead Map | `0x100` | `fdat202.c:18017` |
+| Pilot Rename | `0x100` | `fdat201.c:13393` |
+| Pilot Rename (Human Plus Override) | `0x2083` | `fdat201.c:13393` |
+
+---
+
+## References
+
+1. `k_hidden` array, owned array `D_80031A94`, and shop stock array `D_80031B34` in `fdat201.c:17-27, 2496-2528`. Pickup coordinates from odd mission data files `FDAT_013.BIN`–`FDAT_089.BIN`.
+2. `func_8008A0B0` in `fdat202.c:24641-24647` (`cmd=6` calls `func_8004C318(0x100)` to fail the mission after granting the part); `fdat201.c:20629` hides `0x11` once `D_80031A94[0x7A]` or `D_80031B34[0x7A]` is non-zero.
+3. Mission-clear reward grants in `fdat201.c:20464-20476`.
+4. Campaign milestone shop unlock checks in `fdat201.c:20505-20529` (`D_801F3750_m.count >= 0xB` and `>= 0x15`).
+5. Pad bitmask checks in `fdat202.c:17593-17603, 18017` and `fdat201.c:13393`.
+6. `func_8009C6DC` in `fdat201.c:27347-27405` (fourth draw `& 0xF` switch on `0`, `1`, `4`, `5`).
 
 ---
 
 ## See also
 
 - [Armored Core (1997)](Armored-Core-1997) — AC1 guide hub
-- [Missions](AC1-Missions) — Full mission list and payout table
+- [Missions](AC1-Missions) — Full mission list sorted by play order
 - [Human Plus](AC1-Human-Plus) — Debt trigger and enhancement levels

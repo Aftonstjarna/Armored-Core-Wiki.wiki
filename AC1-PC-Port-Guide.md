@@ -2,38 +2,38 @@
 
 # Armored Core (1997) — PC Port Guide
 
-User reference for `armored-core-pc`, verified directly against `host/config.c`, `host/input.c`, `host/card.c`, `host/music.c`, `host/cutscene.c`, `host/cheats.c`, `host/achievements.c`, `host/sio_lan.h`, and `host/host.c`.
+User guide for `armored-core-pc`, covering setup, controls, settings, saves, custom media, LAN VS, cheats, and offline achievements.<sup>[&#91;1&#93;](#references)</sup>
 
 | At a Glance | Details |
 |---|---|
-| **Reference Game** | *Armored Core* (1997) USA (`SCUS-94182`) |
+| **Reference Game** | *Armored Core* (1997) USA |
 | **Platform Layer** | Native SDL3, Vulkan GPU / Software HD renderer |
 | **Framerate Modes** | `Original` / `30` / `60` / `120` / `Unlocked` (22 Hz retail simulation rate) |
 | **Control Presets** | `Analog` (twin-stick), `Original` (PS1), `Custom` + dual analog/digital strafe |
-| **Memory Cards** | Virtual `saves/slot0/` and `saves/slot1/` + auto-import `.mcd`/`.gme`/`.vmp` |
-| **Offline Achievements** | 27 (per-save-slot + global `Arena Contender`) |
+| **Memory Cards** | Virtual slots + auto-import for `.mcd`, `.gme`, and `.vmp` |
+| **Offline Achievements** | 27 (per-save-slot + global *Arena Contender*) |
 
-**Contents:** [Setup and Disc Assets](#setup-and-disc-assets) · [Controls and Presets](#controls-and-presets) · [In-Game Settings and settings.ini](#in-game-settings-and-settingsini) · [Saves and Memory Card Import](#saves-and-memory-card-import) · [Custom Music and Custom Cutscenes](#custom-music-and-custom-cutscenes) · [LAN Versus Play](#lan-versus-play) · [Single-Player Cheats](#single-player-cheats) · [In-Game Achievements (27)](#in-game-achievements-27) · [Command-Line Options](#command-line-options) · [See also](#see-also)
+**Contents:** [Setup and Disc Assets](#setup-and-disc-assets) · [Controls and Presets](#controls-and-presets) · [In-Game Settings](#in-game-settings) · [Saves and Memory Card Import](#saves-and-memory-card-import) · [Custom Music and Custom Cutscenes](#custom-music-and-custom-cutscenes) · [LAN Versus Play](#lan-versus-play) · [Single-Player Cheats](#single-player-cheats) · [In-Game Achievements (27)](#in-game-achievements-27) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
 ## Setup and Disc Assets
 
-Extract assets from a retail USA *Armored Core* (`SCUS-94182`) disc image using `extract_rom.py`, and point the executable at the extracted folder with `--assets DIR` if it is not placed in the default location.
+Extract assets from a retail USA *Armored Core* disc image with `extract_rom.py`, and pass `--assets DIR` if you store the extracted files outside the default folder.<sup>[&#91;8&#93;](#references)</sup>
 
 ### Portable Mode
 
-Passing `--portable` on launch (or setting `portable=1` under `[System]` in `settings.ini`) stores `settings.ini`, `saves/`, `achievements/`, and companion `music/` and `cutscenes/` folders directly next to the executable (`<exe_dir>/`).
+Launch with `--portable` (or enable `portable=1` in `settings.ini`) to store settings, saves, achievements, and companion `music/` and `cutscenes/` folders directly next to the executable.
 
 ---
 
 ## Controls and Presets
 
-Starting a new game prompts you to choose between three control presets:
+Starting a new game offers three control presets:
 
-- **Analog** (first option presented): Modern twin-stick layout with swapped bumpers and triggers (`L1`/`R1` vs. `L2`/`R2`).
+- **Analog** *(first option)*: Modern twin-stick layout with swapped bumpers and triggers.
 - **Original:** Retail PlayStation shoulder-strafe layout.
-- **Custom:** Keeps any bindings edited inside the title-screen Settings menu before starting the new game.
+- **Custom:** Preserves any changes made in the title-screen Settings menu before starting the new game.
 
 ### Gamepad Preset Mapping
 
@@ -48,7 +48,7 @@ Starting a new game prompts you to choose between three control presets:
 | Change Weapon | `R1` | `Square` |
 | Fire Weapon | `R2` | `Triangle` |
 
-Both **Analog Strafe** and optional alternate **Digital Strafe** bindings can be configured at the same time in the remapper menu, allowing you to use proportional stick strafing and a separate digital strafe button on the fly. All analog stick bindings use proportional scaling with configurable deadzone (`deadzone_pct`) and response curve (`analog_curve`).
+Both **Analog Strafe** and optional alternate **Digital Strafe** bindings can be set at the same time in the remapper menu, letting you switch between proportional stick strafing and a digital strafe button on the fly. All stick bindings scale proportionally with configurable deadzone and response curve.<sup>[&#91;3&#93;](#references)</sup>
 
 ### Default Keyboard Bindings
 
@@ -63,86 +63,150 @@ Both **Analog Strafe** and optional alternate **Digital Strafe** bindings can be
 
 ---
 
-## In-Game Settings and settings.ini
+## In-Game Settings
 
-Settings are accessible from both the **Title Screen** and the **Nest System** menu, including Audio, Control Config, **Graphics**, and **Gameplay**. All port options are stored in `settings.ini`:
+Settings are available from both the **Title Screen** and the **Nest System** menu, grouped into Audio, Control Config, **Graphics**, and **Gameplay**.<sup>[&#91;1&#93;](#references)</sup>
 
-### `[System]`
+- **Renderer & Scaling:** Choose Vulkan GPU or Software CPU, set resolution scale (`1x`–`8x`), scaling filter (`Nearest`, `Pixel Art`, `Linear`), aspect ratio (`4:3` / `16:9`), sharpening, and scanlines (`Off`, `Light`, `Medium`, `Strong`).
+- **3D Cleanup:** Toggle PGXP geometry precision, perspective-correct textures (fixes PS1 texture warping), and reversed-Z depth buffering (reduces overlap flicker).
+- **Framerate:** `Original`, `30`, `60`, `120`, or `Unlocked` (defaults to `60`). Combat simulation remains locked to the retail 22 Hz tick rate with continuous interpolation between ticks.
+- **Movies & Startup:** Skip startup intro FMVs only (keeps title idle and ending FMVs), skip the entire startup sequence straight to the menu, or skip all FMVs.
+- **Gameplay & Saves:** Adjust chase camera distance (`100%`–`200%`), toggle autosave when returning to the Nest, and toggle per-save [Disable Human+](AC1-Human-Plus#pc-port-toggle-and-struggler-challenge).
 
-| Key | Default | Values / Description |
-|---|---:|---|
-| `portable` | `0` | `0`/`1` — Store config, saves, achievements, and companion media next to the binary |
-| `autosave` | `0` | `0`/`1` — Autosave active slot when returning to the Nest from submenus or missions |
-
-### `[Display]`
-
-| Key | Default | Values / Description |
-|---|---:|---|
-| `gpu_renderer` | `1` | `1` = Vulkan GPU (when available), `0` = Software CPU |
-| `scale` | `1` | `1`–`8` (UI stepper: `1, 2, 3, 4, 6, 8`) |
-| `scale_filter` | `0` | `0` = Nearest, `1` = Pixel Art, `2` = Linear |
-| `wide` | `0` | `0` = `4:3`, `1` = `16:9` |
-| `pgxp` | `1` | `0`/`1` — PGXP geometry precision |
-| `pgxp_tex` | `1` | `0`/`1` — Perspective-correct 3D textures (removes PS1 texture warping) |
-| `pgxp_zbuf` | `1` | `0`/`1` — Reversed-Z depth buffer for opaque 3D polygons |
-| `sharpen` | `0` | `0`–`100` |
-| `scanlines` | `0` | `0` = Off, `1` = Light, `2` = Medium, `3` = Strong |
-| `framerate` | `2` | `0` = Original, `1` = 30 FPS, `2` = 60 FPS, `3` = 120 FPS, `4` = Unlocked (combat simulation stays at retail 22 Hz with sub-tick interpolation) |
-| `fullscreen` | `0` | `0`/`1` |
-| `vsync` | `1` | `0`/`1` |
-| `skip_startup_fmvs` | `0` | `0`/`1` — Skip startup intro FMVs only; title idle and ending FMVs still play |
-| `skip_startup_all` | `0` | `0`/`1` — Skip Agetec splash, startup FMVs, and Push Start screen |
-| `skip_fmvs` | `0` | `0`/`1` — Skip all FMVs |
-| `custom_cutscenes` | `0` | `0`/`1` — Load replacement videos |
-| `cutscenes_dir` | *(empty)* | Optional override folder (empty = companion `<exe_dir>/cutscenes/` or `<save_dir>/cutscenes/`) |
-| `camera_step` | `0` | `0`–`4` (`100%`, `125%`, `150%`, `175%`, `200%` chase camera distance) |
-
-### `[Controls]`
-
-| Key | Default | Values / Description |
-|---|---:|---|
-| `deadzone_pct` | `10` | `0`–`50` — Stick deadzone percentage |
-| `analog_curve` | `1` | `0` = Linear, `1` = Blended quadratic |
-
-### `[Audio]`
-
-| Key | Default | Values / Description |
-|---|---:|---|
-| `master_volume` | `100` | `0`–`100` |
-| `custom_music` | `0` | `0`/`1` — Load replacement music tracks |
-| `music_volume` | `100` | `0`–`100` |
-| `music_shuffle` | `0` | `0`/`1` — Shuffle multi-track music pools |
-| `music_loop` | `1` | `0`/`1` — Loop custom music tracks |
-| `music_dir` | *(empty)* | Optional override folder (empty = companion `<exe_dir>/music/` or `<save_dir>/music/`) |
-
-### `[LinkVS]`
-
-| Key | Default | Values / Description |
-|---|---:|---|
-| `lan_port` | `19970` | `1`–`65535` — Default TCP port for LAN VS |
-| `lan_host_ip` | `127.0.0.1` | Default host IP address for joining LAN VS |
+Full `settings.ini` key names, defaults, and ranges are listed in [Technical Data](#settingsini-reference).
 
 ---
 
 ## Saves and Memory Card Import
 
-Virtual memory card slots are stored under `saves/slot0/` and `saves/slot1/`.
+Virtual memory card slots are stored under `saves/slot0/` and `saves/slot1/`.<sup>[&#91;2&#93;](#references)</sup>
 
-To import an existing PlayStation memory card image (`.mcd`, `.gme`, or `.vmp`), place it in:
-- `saves/mcd/` (imports into default slot), or
+To import an existing PlayStation memory card image (`.mcd`, `.gme`, or `.vmp`), copy it into:
+- `saves/mcd/` (imports into the default slot), or
 - `saves/mcd/slot0/` / `saves/mcd/slot1/` for a specific slot.
 
-On startup, `host/card.c` validates checksums, converts the save blocks, and skips duplicates automatically.
+On startup, the port checks checksums, converts the save blocks, and skips duplicates automatically.
 
 ---
 
 ## Custom Music and Custom Cutscenes
 
-### Custom Music (`custom_music=1`)
+### Custom Music
 
-Supported formats: `.wav`, `.mp3`, `.flac`, `.ogg`. Folder lookup order checks `music_dir`, then companion `<exe_dir>/music/` (in portable mode or if present), then `<save_dir>/music/`.
+Supported formats: `.wav`, `.mp3`, `.flac`, `.ogg`.<sup>[&#91;4&#93;](#references)</sup> When enabled, place tracks in a companion `music/` folder next to the binary, `<save_dir>/music/`, or a custom folder set in `settings.ini`. Tracks match by official OST title (`Circulation`, `Dotted Line`, `Junk Mail`, `Integrity`, `Fall Pipe`, `High Fever`, `A Pacifist`, `Hoggishness`, `Complete Physical`, `Insurance Money`, `Mai Tai`, `Mercury`, `Air`, and `Shape Memory Alloys` for the Nest/Garage). Two short jingles keep their retail audio. See the full [slot mapping](#custom-music-xa-slot-mapping) in Technical Data.
 
-Track matching uses the audio-verified mapping below from `host/music.c`:
+### Custom Cutscenes
+
+Supported formats: `.mp4`, `.mkv`, `.webm`, `.mov`, `.avi`.<sup>[&#91;4&#93;](#references)</sup> Place replacement videos in a companion `cutscenes/` folder next to the binary, `<save_dir>/cutscenes/`, or a custom folder set in `settings.ini`. Name each file using its disc stem: `ACOPA`, `ACOPB`, `DEMOPLAY`, `ACED1`, `ACED2`, `ACED3`, `ACED4`, `ACED5`, or `STAFF` (see [Story Cutscenes and Endings](AC1-Progression-and-Endings#story-cutscenes-and-endings)).
+
+---
+
+## LAN Versus Play
+
+Link VS runs over TCP (default port `19970`).<sup>[&#91;5&#93;](#references)</sup>
+
+- **Host:** Launch with `--lan-host` (or `--lan-host PORT`).
+- **Join:** Launch with `--lan-join HOST` (or `--lan-join HOST:PORT`).
+- Cheats are automatically disabled whenever LAN VS or Split-Screen VS is active.
+
+---
+
+## Single-Player Cheats
+
+Single-player cheats are controlled under `[Cheats]` in `settings.ini` and all default to off. Enabling any cheat disables achievement unlocks for that session and is blocked in VS and LAN play.<sup>[&#91;6&#93;](#references)</sup>
+
+- **Max Credits:** Sets credits to `9,999,999 C`.
+- **Infinite AP / Energy / Ammo:** Locks player AP, generator energy, and weapon magazines at maximum during missions.
+- **Unlock All Parts:** Grants all 138 obtainable AC parts.
+- **Human Plus:** Sets [Human Plus](AC1-Human-Plus) level to at least `1`.
+- **Unlimited Time:** Prevents mission countdown timers from expiring.
+- **Weak Enemies:** Drops enemy AP to `4` in missions.
+
+---
+
+## In-Game Achievements (27)
+
+Press Confirm on the completion percentage in the Nest to open the native Achievements list. All achievements track per save slot except *Arena Contender*, which is shared globally.<sup>[&#91;7&#93;](#references)</sup>
+
+| Title | Description | Scope |
+|---|---|---|
+| Raven Certified | Clear the [Raven Test](AC1-Missions#raven-test) into the Nest | Per-save |
+| First Sortie | Complete your first mission | Per-save |
+| Contract Regular | Complete 5 missions | Per-save |
+| Veteran Pilot | Complete 10 missions | Per-save |
+| Ace Raven | Complete 25 missions | Per-save |
+| Full Roster | Clear every campaign [mission](AC1-Missions) | Per-save |
+| Top Ten | Reach Top 10 in [Raven rankings](AC1-Progression-and-Endings#raven-rankings) | Per-save |
+| Elite Five | Reach Top 5 in [Raven rankings](AC1-Progression-and-Endings#raven-rankings) | Per-save |
+| Top of the Nest | Claim Rank 1 in [Raven rankings](AC1-Progression-and-Endings#raven-rankings) | Per-save |
+| Rival Down | Defeat a ranked Raven | Per-save |
+| Apex Predator | Defeat all 15 ranked Ravens *(currently checks for 15 defeated rivals, though retail AC1 only has 5 defeatable rivals)*<sup>[&#91;7&#93;](#references)</sup> | Per-save |
+| Field Salvage | Acquire a [hidden part](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) | Per-save |
+| Scavenger | Acquire 5 [hidden parts](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) | Per-save |
+| Relic Hunter | Acquire all 11 [hidden parts](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) | Per-save |
+| Hangar Expansion | Own 25 AC parts | Per-save |
+| Quartermaster | Own 75 AC parts | Per-save |
+| Full Armory | Own all 138 AC parts | Per-save |
+| Mercenary Payday | Hold 100,000 C or more | Per-save |
+| Corporate Favorite | Hold 500,000 C or more | Per-save |
+| Drowning in Debt | Drop to -50,000 C or lower | Per-save |
+| Full Human Plus | Reach max [Human Plus](AC1-Human-Plus) (level 6) | Per-save |
+| Untouchable | Clear a mission with 95%+ AP | Per-save |
+| Blade Master | Clear a mission using 0 ammo | Per-save |
+| Nine-Ball Down | Clear the final campaign mission | Per-save |
+| Arena Contender | Start a Split-Screen or [LAN VS](#lan-versus-play) | Global |
+| Struggler | All missions with [H+ off](AC1-Human-Plus#pc-port-toggle-and-struggler-challenge) (1 run) | Per-save |
+| Core Pride | Unlock all other achievements | Per-save |
+
+---
+
+## Technical Data
+
+### `settings.ini` Reference
+
+| Section | Key | Default | Values / Description |
+|---|---|---:|---|
+| `[System]` | `portable` | `0` | `0`/`1` — Store config, saves, achievements, and companion media next to the binary |
+| `[System]` | `autosave` | `0` | `0`/`1` — Autosave active slot when returning to the Nest |
+| `[Display]` | `gpu_renderer` | `1` | `1` = Vulkan GPU (when available), `0` = Software CPU |
+| `[Display]` | `scale` | `1` | `1`–`8` (UI stepper: `1, 2, 3, 4, 6, 8`) |
+| `[Display]` | `scale_filter` | `0` | `0` = Nearest, `1` = Pixel Art, `2` = Linear |
+| `[Display]` | `wide` | `0` | `0` = `4:3`, `1` = `16:9` |
+| `[Display]` | `pgxp` | `1` | `0`/`1` — PGXP geometry precision |
+| `[Display]` | `pgxp_tex` | `1` | `0`/`1` — Perspective-correct 3D textures |
+| `[Display]` | `pgxp_zbuf` | `1` | `0`/`1` — Reversed-Z depth buffer for opaque 3D polygons |
+| `[Display]` | `sharpen` | `0` | `0`–`100` |
+| `[Display]` | `scanlines` | `0` | `0` = Off, `1` = Light, `2` = Medium, `3` = Strong |
+| `[Display]` | `framerate` | `2` | `0` = Original, `1` = 30, `2` = 60, `3` = 120, `4` = Unlocked |
+| `[Display]` | `fullscreen` | `0` | `0`/`1` |
+| `[Display]` | `vsync` | `1` | `0`/`1` |
+| `[Display]` | `skip_startup_fmvs` | `0` | `0`/`1` — Skip startup intro FMVs only |
+| `[Display]` | `skip_startup_all` | `0` | `0`/`1` — Skip splash, startup FMVs, and Push Start |
+| `[Display]` | `skip_fmvs` | `0` | `0`/`1` — Skip all FMVs |
+| `[Display]` | `custom_cutscenes` | `0` | `0`/`1` — Load replacement videos |
+| `[Display]` | `cutscenes_dir` | *(empty)* | Override folder for custom cutscenes |
+| `[Display]` | `camera_step` | `0` | `0`–`4` (`100%`–`200%` chase camera distance) |
+| `[Controls]` | `deadzone_pct` | `10` | `0`–`50` — Stick deadzone percentage |
+| `[Controls]` | `analog_curve` | `1` | `0` = Linear, `1` = Blended quadratic |
+| `[Audio]` | `master_volume` | `100` | `0`–`100` |
+| `[Audio]` | `custom_music` | `0` | `0`/`1` — Load replacement music tracks |
+| `[Audio]` | `music_volume` | `100` | `0`–`100` |
+| `[Audio]` | `music_shuffle` | `0` | `0`/`1` — Shuffle multi-track music pools |
+| `[Audio]` | `music_loop` | `1` | `0`/`1` — Loop custom music tracks |
+| `[Audio]` | `music_dir` | *(empty)* | Override folder for custom music |
+| `[Cheats]` | `cheats_enabled` | `0` | `0`/`1` — Master toggle (disabled in VS/LAN) |
+| `[Cheats]` | `cheat_max_credits` | `0` | `0`/`1` — Credits to `9,999,999 C` |
+| `[Cheats]` | `cheat_infinite_ap` | `0` | `0`/`1` — Player AP locked to max |
+| `[Cheats]` | `cheat_infinite_energy` | `0` | `0`/`1` — Generator energy locked to max |
+| `[Cheats]` | `cheat_infinite_ammo` | `0` | `0`/`1` — Weapon ammo locked to capacity |
+| `[Cheats]` | `cheat_unlock_all_parts` | `0` | `0`/`1` — All 138 obtainable parts |
+| `[Cheats]` | `cheat_human_plus` | `0` | `0`/`1` — Human Plus level `>= 1` |
+| `[Cheats]` | `cheat_unlimited_time` | `0` | `0`/`1` — Mission timer locked |
+| `[Cheats]` | `cheat_weak_enemies` | `0` | `0`/`1` — Enemy AP set to `4` |
+| `[LinkVS]` | `lan_port` | `19970` | `1`–`65535` — Default TCP port |
+| `[LinkVS]` | `lan_host_ip` | `127.0.0.1` | Default LAN host address |
+
+### Custom Music XA Slot Mapping
 
 | XA Slot | Disc Tag | Official OST Track Title |
 |---:|---|---|
@@ -164,81 +228,41 @@ Track matching uses the audio-verified mapping below from `host/music.c`:
 | `15` | `BGM01_07` | *(Short jingle — keeps retail XA)* |
 | `16` | `BGM02_00` | Shape Memory Alloys *(Nest / Garage)* |
 
-### Custom Cutscenes (`custom_cutscenes=1`)
+### Achievement Internal IDs and Storage
 
-Supported formats: `.mp4`, `.mkv`, `.webm`, `.mov`, `.avi`. Folder lookup checks `cutscenes_dir`, then companion `<exe_dir>/cutscenes/`, then `<save_dir>/cutscenes/`. Name replacement files using the disc `.STR` stem:
+Stored in `achievements/slot<N>_BASCUS-94182<L>.txt` (per-save) and `achievements/global.txt` (`vs_contender`).
 
-- `ACOPA`, `ACOPB`, `DEMOPLAY`, `ACED1`, `ACED2`, `ACED3`, `ACED4`, `ACED5`, `STAFF`.
-
----
-
-## LAN Versus Play
-
-Link VS (`FDAT_203.BIN`) runs over TCP via `host/sio_lan.c` (default port `19970`):
-
-- **Host:** Launch with `--lan-host` (or `--lan-host PORT`).
-- **Join:** Launch with `--lan-join HOST` (or `--lan-join HOST:PORT`).
-- Cheats are automatically disabled whenever LAN VS or Split-Screen VS is active.
-
----
-
-## Single-Player Cheats
-
-Controlled under `[Cheats]` in `settings.ini` (all default to `0`). Enabling any cheat disables achievement unlocks for that session and is blocked in VS/LAN.
-
-| INI Key | Effect |
+| Title | Internal ID |
 |---|---|
-| `cheats_enabled` | Master toggle for single-player cheats |
-| `cheat_max_credits` | Sets credits to `9,999,999 C` |
-| `cheat_infinite_ap` | Locks player AP at maximum in missions |
-| `cheat_infinite_energy` | Locks generator energy at maximum |
-| `cheat_infinite_ammo` | Locks weapon magazines/ammo at capacity |
-| `cheat_unlock_all_parts` | Grants all 138 obtainable AC parts |
-| `cheat_human_plus` | Sets Human Plus level to at least `1` |
-| `cheat_unlimited_time` | Prevents mission countdown timer from expiring |
-| `cheat_weak_enemies` | Drops enemy AP to `4` in missions |
+| Raven Certified | `raven_certified` |
+| First Sortie | `first_sortie` |
+| Contract Regular | `five_wins` |
+| Veteran Pilot | `ten_wins` |
+| Ace Raven | `twenty_five_wins` |
+| Full Roster | `all_missions` |
+| Top Ten | `rank_top10` |
+| Elite Five | `rank_top5` |
+| Top of the Nest | `rank_1` |
+| Rival Down | `ranked_rival` |
+| Apex Predator | `all_rivals` |
+| Field Salvage | `first_hidden` |
+| Scavenger | `five_hidden` |
+| Relic Hunter | `all_hidden` |
+| Hangar Expansion | `armory_25` |
+| Quartermaster | `armory_75` |
+| Full Armory | `armory_all` |
+| Mercenary Payday | `credits_100k` |
+| Corporate Favorite | `credits_500k` |
+| Drowning in Debt | `in_the_red` |
+| Full Human Plus | `human_plus_max` |
+| Untouchable | `untouchable` |
+| Blade Master | `blade_master` |
+| Nine-Ball Down | `final_clear` |
+| Arena Contender | `vs_contender` |
+| Struggler | `struggler` |
+| Core Pride | `core_pride` |
 
----
-
-## In-Game Achievements (27)
-
-Achievements are stored offline per save slot in `achievements/slot<N>_BASCUS-94182<L>.txt`, except `Arena Contender`, which is stored globally in `achievements/global.txt`. Press Confirm on the completion percentage in the Nest to open the native Achievements list.
-
-| Title | ID | Description | Scope |
-|---|---|---|---|
-| Raven Certified | `raven_certified` | Clear the Raven Test into the Nest | Per-save |
-| First Sortie | `first_sortie` | Complete your first mission | Per-save |
-| Contract Regular | `five_wins` | Complete 5 missions | Per-save |
-| Veteran Pilot | `ten_wins` | Complete 10 missions | Per-save |
-| Ace Raven | `twenty_five_wins` | Complete 25 missions | Per-save |
-| Full Roster | `all_missions` | Clear every campaign mission | Per-save |
-| Top Ten | `rank_top10` | Reach Top 10 in Raven rankings | Per-save |
-| Elite Five | `rank_top5` | Reach Top 5 in Raven rankings | Per-save |
-| Top of the Nest | `rank_1` | Claim Rank 1 in Raven rankings | Per-save |
-| Rival Down | `ranked_rival` | Defeat a ranked Raven | Per-save |
-| Apex Predator | `all_rivals` | Defeat all 15 ranked Ravens *(checks `rivals_defeated >= 15` in `host/achievements.c:442`; note retail AC1 only has 5 defeatable rivals)* | Per-save |
-| Field Salvage | `first_hidden` | Acquire a hidden part | Per-save |
-| Scavenger | `five_hidden` | Acquire 5 hidden parts | Per-save |
-| Relic Hunter | `all_hidden` | Acquire all 11 hidden parts | Per-save |
-| Hangar Expansion | `armory_25` | Own 25 AC parts | Per-save |
-| Quartermaster | `armory_75` | Own 75 AC parts | Per-save |
-| Full Armory | `armory_all` | Own all 138 AC parts | Per-save |
-| Mercenary Payday | `credits_100k` | Hold 100,000 C or more | Per-save |
-| Corporate Favorite | `credits_500k` | Hold 500,000 C or more | Per-save |
-| Drowning in Debt | `in_the_red` | Drop to -50,000 C or lower | Per-save |
-| Full Human Plus | `human_plus_max` | Reach max Human Plus (level 6) | Per-save |
-| Untouchable | `untouchable` | Clear a mission with 95%+ AP | Per-save |
-| Blade Master | `blade_master` | Clear a mission using 0 ammo | Per-save |
-| Nine-Ball Down | `final_clear` | Clear the final campaign mission | Per-save |
-| Arena Contender | `vs_contender` | Start a Split-Screen or LAN VS | Global |
-| Struggler | `struggler` | All missions with H+ off (1 run) | Per-save |
-| Core Pride | `core_pride` | Unlock all other achievements | Per-save |
-
----
-
-## Command-Line Options
-
-Common user flags accepted by `armored-core-pc` (`host/host.c:1079`):
+### Command-Line Options
 
 | Flag | Purpose |
 |---|---|
@@ -269,8 +293,21 @@ Common user flags accepted by `armored-core-pc` (`host/host.c:1079`):
 
 ---
 
+## References
+
+1. `armored-core-pc` `host/config.h` and `host/config.c` (all INI sections, defaults, ranges, and settings menu mapping).
+2. `host/card.c` (virtual memory card dirs and `.mcd`/`.gme`/`.vmp` auto-import).
+3. `host/input.c` and `games/ac1/src/main/ovl_stub.c:575-590` (presets, keyboard defaults, proportional stick scaling).
+4. `host/music.c:30-48` (17 XA-slot OST title mappings) and `host/cutscene.c` (`.STR` stem matching).
+5. `host/sio_lan.h` and `host/sio_lan.c` (TCP serial-link LAN VS, default port `19970`).
+6. `host/cheats.c` (cheat flags, session achievement lockout, VS/LAN guard).
+7. `host/achievements.c` (27 achievements, storage paths, and `rivals_defeated >= 15` check at line `442`).
+8. `host/host.c:1079` (command-line flag usage).
+
+---
+
 ## See also
 
 - [Armored Core (1997)](Armored-Core-1997) — AC1 guide hub
 - [Human Plus](AC1-Human-Plus#pc-port-toggle-and-struggler-challenge) — How *Disable Human+* and *Struggler* work
-- [Progression and Endings](AC1-Progression-and-Endings) — Retail `Overall %` vs. PC port achievement percentage
+- [Progression and Endings](AC1-Progression-and-Endings) — Retail completion percentage vs. PC port achievements
