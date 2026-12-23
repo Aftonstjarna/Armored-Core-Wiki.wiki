@@ -22,17 +22,17 @@ Once you pick up a hidden part, it no longer spawns on replay. Selling a hidden 
 
 | Window | Mission | Part Name | Category | Notes |
 |---:|---|---|---|---|
-| 1–3 | [Eliminate Strikers](AC1-Missions#campaign-missions) | `WR-L24` | Back Large Rocket | Mission continues normally after pickup |
-| 11–15 | [Destroy Fuel Depot](AC1-Missions#campaign-missions) | `WG-1-KARASAWA` | Right Arm Laser Rifle | Mission continues normally after pickup |
-| 12–14 | [Guard Freight Train](AC1-Missions#campaign-missions) | `HD-X1487` | Head | Mission continues normally after pickup |
-| 16 | [Secret Factory Recon](AC1-Missions#campaign-missions) | `WM-S60/4` | Back Small Missile | Mission continues normally after pickup |
-| 16 | [Guard Factory Entrance](AC1-Missions#campaign-missions) | `B-T001` | Booster | Mission continues normally after pickup |
-| 17–21 | [Guard Wharf Warehouse](AC1-Missions#campaign-missions) | `RZT-333` | Back Radar | Pickup immediately fails the mission; removes mission from rotation once owned or in shop<sup>[&#91;2&#93;](#references)</sup> |
-| 19–20 | [Destroy Plus Escapee](AC1-Missions#campaign-missions) | `GBG-XR` | Generator | Mission continues normally after pickup |
-| 19–23 | [Exterminate Organisms](AC1-Missions#campaign-missions) | `QX-AF` | FCS | Mission continues normally after pickup |
-| 26–29 | [Kill "Struggle" Leader](AC1-Missions#campaign-missions) *(Chrome)* | `LS-99-MOONLIGHT` | Left Arm Laser Blade | Mission continues normally after pickup |
-| 29–31 | [Destroy Intruders](AC1-Missions#campaign-missions) *(Murakumo)* | `WG-FG99` | Right Arm Flamethrower | Mission continues normally after pickup |
-| 32 | [Retake Air Cleaner](AC1-Missions#campaign-missions) *(Murakumo)* | `WX-S800-GF` | Back Dual Missile | Mission continues normally after pickup |
+| 1–3 | [Eliminate Strikers](AC1-Mission-02-Eliminate-Strikers) | `WR-L24` | Back Large Rocket | Mission continues normally after pickup |
+| 11–15 | [Destroy Fuel Depot](AC1-Mission-14-Destroy-Fuel-Depot) | `WG-1-KARASAWA` | Right Arm Laser Rifle | Mission continues normally after pickup |
+| 12–14 | [Guard Freight Train](AC1-Mission-15-Guard-Freight-Train) | `HD-X1487` | Head | Mission continues normally after pickup |
+| 16 | [Secret Factory Recon](AC1-Mission-17-Secret-Factory-Recon) | `WM-S60/4` | Back Small Missile | Mission continues normally after pickup |
+| 16 | [Guard Factory Entrance](AC1-Mission-18-Guard-Factory-Entrance) | `B-T001` | Booster | Mission continues normally after pickup |
+| 17–21 | [Guard Wharf Warehouse](AC1-Mission-20-Guard-Wharf-Warehouse) | `RZT-333` | Back Radar | Pickup immediately fails the mission; removes mission from rotation once owned or in shop<sup>[&#91;2&#93;](#references)</sup> |
+| 19–20 | [Destroy Plus Escapee](AC1-Mission-22-Destroy-Plus-Escapee) | `GBG-XR` | Generator | Mission continues normally after pickup |
+| 19–23 | [Exterminate Organisms](AC1-Mission-24-Exterminate-Organisms) | `QX-AF` | FCS | Mission continues normally after pickup |
+| 26–29 | [Kill "Struggle" Leader](AC1-Mission-33-Kill-Struggle-Leader) *(Chrome)* | `LS-99-MOONLIGHT` | Left Arm Laser Blade | Mission continues normally after pickup |
+| 29–31 | [Destroy Intruders](AC1-Mission-38-Destroy-Intruders) *(Murakumo)* | `WG-FG99` | Right Arm Flamethrower | Mission continues normally after pickup |
+| 32 | [Retake Air Cleaner](AC1-Mission-40-Retake-Air-Cleaner) *(Murakumo)* | `WX-S800-GF` | Back Dual Missile | Mission continues normally after pickup |
 
 ---
 
@@ -42,9 +42,9 @@ Clearing these three [missions](AC1-Missions) grants a free part directly into t
 
 | Window | Mission Required | Part Name | Category |
 |---:|---|---|---|
-| 6–10 | Clear [Remove Gun Emplacement](AC1-Missions#campaign-missions) | `LN-SSVT` | Legs |
-| 17–20 | Clear [Stop Gang, "Dark Soul"](AC1-Missions#campaign-missions) | `SP-AXL` | Optional (FCS Accelerator) |
-| 22–25 | Clear [Prototype MT Test](AC1-Missions#campaign-missions) *(Chrome)* | `SP-SAP` | Optional (Absorber) |
+| 6–10 | Clear [Remove Gun Emplacement](AC1-Mission-08-Remove-Gun-Emplacement) | `LN-SSVT` | Legs |
+| 17–20 | Clear [Stop Gang, "Dark Soul"](AC1-Mission-19-Stop-Gang-Dark-Soul) | `SP-AXL` | Optional (FCS Accelerator) |
+| 22–25 | Clear [Prototype MT Test](AC1-Mission-26-Prototype-MT-Test) *(Chrome)* | `SP-SAP` | Optional (Absorber) |
 
 ---
 

@@ -23,19 +23,19 @@ All 15 fixed Raven entries ordered by starting score. Only **5** Ravens can be d
 
 | Rank | Pilot | AC Name | Starting Score | Defeat Mission |
 |---:|---|---|---:|---|
-| 1 | Hustler One | Nine-Ball | `9000` | [Destruction of Ravens](AC1-Missions#campaign-missions) |
-| 2 | Losvaize | Valkyrie | `7500` | [Attack Urban Center](AC1-Missions#campaign-missions) |
-| 3 | Barutazaru | Fefnir | `7000` | [AC Battle](AC1-Missions#campaign-missions) *(primary, 26–28)* |
+| 1 | Hustler One | Nine-Ball | `9000` | [Destruction of Ravens](AC1-Mission-47-Destruction-of-Ravens) |
+| 2 | Losvaize | Valkyrie | `7500` | [Attack Urban Center](AC1-Mission-13-Attack-Urban-Center) |
+| 3 | Barutazaru | Fefnir | `7000` | [AC Battle](AC1-Mission-30-AC-Battle) *(primary, 26–28)* |
 | 4 | Wolf | Fenrir | `6500` | Not defeatable in AC1 |
 | 5 | Crescent Moon | Crescent Moon | `4500` | Not defeatable in AC1 |
 | 6 | Lynx Minx | Pretty Kitty | `4300` | Not defeatable in AC1 |
 | 7 | Nick Kawasaki | Dragon Killer | `3500` | Not defeatable in AC1 |
-| 8 | Mizuho Kamui | Kamui mk. 17 | `3400` | [Destroy Plane Computer](AC1-Missions#campaign-missions) |
+| 8 | Mizuho Kamui | Kamui mk. 17 | `3400` | [Destroy Plane Computer](AC1-Mission-27-Destroy-Plane-Computer) |
 | 9 | Peace Maker | Blue Steel | `2700` | Not defeatable in AC1 |
 | 10 | White Queen | Check Mate II | `2500` | Not defeatable in AC1 |
 | 11 | Puryunu Touri | Toufuku-go | `2400` | Not defeatable in AC1 |
 | 12 | Invincible Q | Bounty | `2400` | Not defeatable in AC1 |
-| 13 | Boss Savage | Sledgehammer | `2400` | [Mop Up Chrome Remnants](AC1-Missions#campaign-missions) *(35)* |
+| 13 | Boss Savage | Sledgehammer | `2400` | [Mop Up Chrome Remnants](AC1-Mission-45-Mop-Up-Chrome-Remnants) *(35)* |
 | 14 | Dynamitable | Blockbuster | `2400` | Not defeatable in AC1 |
 | 15 | Falcon | Vigilante | `2400` | Not defeatable in AC1 |
 
@@ -47,11 +47,11 @@ Clearing a mission shifts your alignment toward its employer's faction; failing 
 
 | Route | Key Exclusive Missions |
 |---|---|
-| **Murakumo** | [Release Organisms](AC1-Missions#campaign-missions) (`26–28`), [Destroy Intruders](AC1-Missions#campaign-missions) (`29–31`), [Retake Air Cleaner](AC1-Missions#campaign-missions) (`32`), [Chrome Uprising](AC1-Missions#campaign-missions) (`33`), [Mop Up Chrome Remnants](AC1-Missions#campaign-missions) (`34`) |
-| **Chrome** | [Kill "Struggle" Leader](AC1-Missions#campaign-missions) (`26–29`), [Destroy Space Catapult](AC1-Missions#campaign-missions) (`29–31`), [Capture Space Station](AC1-Missions#campaign-missions) (`32`), [Destroy Base Generator](AC1-Missions#campaign-missions) (`33`), [Destroy "Justice"](AC1-Missions#campaign-missions) (`34`) |
+| **Murakumo** | [Release Organisms](AC1-Mission-31-Release-Organisms) (`26–28`), [Destroy Intruders](AC1-Mission-38-Destroy-Intruders) (`29–31`), [Retake Air Cleaner](AC1-Mission-40-Retake-Air-Cleaner) (`32`), [Chrome Uprising](AC1-Mission-42-Chrome-Uprising) (`33`), [Mop Up Chrome Remnants](AC1-Mission-43-Mop-Up-Chrome-Remnants) (`34`) |
+| **Chrome** | [Kill "Struggle" Leader](AC1-Mission-33-Kill-Struggle-Leader) (`26–29`), [Destroy Space Catapult](AC1-Mission-37-Destroy-Space-Catapult) (`29–31`), [Capture Space Station](AC1-Mission-39-Capture-Space-Station) (`32`), [Destroy Base Generator](AC1-Mission-41-Destroy-Base-Generator) (`33`), [Destroy "Justice"](AC1-Mission-44-Destroy-Justice) (`34`) |
 | **Neutral** | Sees the minor faction contracts for both sides while skipping the major exclusive finales |
 
-Both routes converge at [Mop Up Chrome Remnants](AC1-Missions#campaign-missions) (`35`) and the final sequence (*Destroy Floating Mines* / *Destruction of Ravens*).
+Both routes converge at [Mop Up Chrome Remnants](AC1-Mission-45-Mop-Up-Chrome-Remnants) (`35`) and the final sequence ([Destroy Floating Mines](AC1-Mission-46-Destroy-Floating-Mines) / [Destruction of Ravens](AC1-Mission-47-Destruction-of-Ravens)).
 
 ---
 

@@ -17,7 +17,7 @@ Complete mission list sorted in playable campaign order, with employers, locatio
 
 ## Raven Test
 
-Before entering the Nest on a new save, you run the introductory **Raven Test**:
+Before entering the Nest on a new save, you run the introductory **[Mission 00: Raven Test](AC1-Mission-00-Raven-Test)**:
 
 - **Employer:** Ravens' Nest
 - **Objective:** Survive for 3 minutes against the test MTs and destroy targets.
@@ -31,53 +31,53 @@ All 47 playable campaign missions, sorted by availability window (`Window`, risi
 
 | Window | Mission | Employer | Location | Route | Advance | Reward | Total | Alignment | Notes / Unlocks |
 |---:|---|---|---|---|---:|---:|---:|---|---|
-| 1–3 | Eliminate Squatters | Zam City Guard | Old Factory, East Zam City | Any | 0 | 14,000 | 14,000 | Neutral | — |
-| 1–3 | Eliminate Strikers | Chrome | Doan Bridge, Avalon Valley | Any | 0 | 13,000 | 13,000 | Chrome +1 | Hidden: [WR-L24](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 2–4 | Destroy Unknown MTs | Isaac City Guard | Isaac City Sewers | Any | 0 | 12,000 | 12,000 | Neutral | — |
-| 2–8 | Reclaim Oil Facility | Chrome | Oil Extraction Facility "Tide" | Any | 0 | 18,000 | 18,000 | Chrome +2 | — |
-| 3–6 | Stop Security MTs | Fortgarden Guard | — | Any | 0 | 17,000 | 17,000 | Neutral | — |
-| 4–6 | Rescue Transport Truck | Chrome | Inside Nassau Tunnel | Any | 0 | 20,000 | 20,000 | Chrome +2 | — |
-| 6–9 | Eliminate Squatters | Zam City Guard | Old Factory, East Zam City | Any | 0 | 19,000 | 19,000 | Neutral | — |
-| 6–10 | Remove Gun Emplacement | Murakumo Millennium | Chrome Gun Emplacement | Any | 0 | 0 | 0 | Murakumo +2 | Free part: [LN-SSVT](AC1-Hidden-Parts-and-Secrets#mission-clear-reward-parts-3) |
-| 7–9 | Worker Robot Removal | Murakumo Millennium | Isaac City Power Plant No. 7 | Any | 7,000 | 10,000 | 17,000 | Neutral | — |
-| 7–11 | Stop Terrorist Threat | Isaac City Guard | Isaac City Sewer | Any | 0 | 22,000 | 22,000 | Murakumo +1 | — |
-| 9–13 | Rescue Survey Team | Earth Environment | Old Military Facility | Any | 0 | 25,000 | 25,000 | Murakumo +1 | — |
-| 10–11 | Terrorist Pursuit | Isaac City Guard | Isaac City Parking Garage | Any | 0 | 23,000 | 23,000 | Chrome +1 | — |
-| 11–14 | Attack Urban Center | Chrome | Gal City Office District | Any | 0 | 0 | `------` | Neutral | Defeats [Losvaize](AC1-Progression-and-Endings#raven-rankings); pay based on results<sup>[&#91;3&#93;](#references)</sup> |
-| 11–15 | Destroy Fuel Depot | Murakumo Millennium | Chemical-Dyne Lab Fuel Depot | Any | 0 | 21,000 | 21,000 | Murakumo +2 | Hidden: [WG-1-KARASAWA](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 12–14 | Guard Freight Train | Murakumo Millennium | Heavensrock Supply Depot No. 6 | Any | 12,000 | 20,000 | 32,000 | Murakumo +2 | Hidden: [HD-X1487](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11); failure swaps the rank 26–28 *AC Battle*<sup>[&#91;4&#93;](#references)</sup> |
-| 13–15 | Prototype MT Test | Chrome | Chrome Weapons Lab | Any | 0 | 28,000 | 28,000 | Chrome +1 | — |
-| 16 | Secret Factory Recon | Murakumo Millennium | Whiteland Area Snowy Region | Any | 0 | 32,000 | 32,000 | Murakumo +3 | Hidden: [WM-S60/4](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 16 | Guard Factory Entrance | Chrome | Snowy Region, Whiteland Area | Any | 0 | 32,000 | 32,000 | Chrome +3 | Hidden: [B-T001](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 17–20 | Stop Gang, "Dark Soul" | Murakumo Millennium | Zahm Desert | Any | 0 | 0 | 0 | Neutral | Free part: [SP-AXL](AC1-Hidden-Parts-and-Secrets#mission-clear-reward-parts-3) |
-| 17–21 | Guard Wharf Warehouse | Murakumo Millennium | Warehouse No. 5 | Any | 0 | 32,000 | 32,000 | Murakumo +2 | Hidden: [RZT-333](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (pickup fails mission)<sup>[&#91;5&#93;](#references)</sup> |
-| 17–21 | Stop Security MT | Earth Environment | Old Military Facility | Any | 0 | 38,000 | 38,000 | Murakumo +1 | — |
-| 19–20 | Destroy Plus Escapee | Murakumo Millennium | Old Jiriera City Building | Any | 0 | 5,000 | 5,000 | Neutral | Hidden: [GBG-XR](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 19–22 | Repulse Enemy Attack | Murakumo Millennium | Murakumo Transport Blimp | Any | 0 | 32,000 | 32,000 | Murakumo +2 | — |
-| 19–23 | Exterminate Organisms | Gal City Guard | Gal City Office District | Any | 0 | 30,000 | 30,000 | Neutral | Hidden: [QX-AF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 20–24 | Recover Capsules | Chrome | Murakumo Human Plus Lab | Any | 0 | 30,000 | 30,000 | Chrome +2 | — |
-| 22–25 | Prototype MT Test | Chrome | Test Track No. 6 | Any | 0 | 0 | 0 | Chrome +1 | Free part: [SP-SAP](AC1-Hidden-Parts-and-Secrets#mission-clear-reward-parts-3) |
-| 22–25 | Destroy Plane Computer | Chrome | Giant Crater "Big Hit" | Any | 15,000 | 25,000 | 40,000 | Chrome +2 | Defeats [Mizuho Kamui](AC1-Progression-and-Endings#raven-rankings) |
-| 23–25 | Guard Airplane | Murakumo Millennium | — | Any | 0 | 34,000 | 34,000 | Murakumo +1 | — |
-| 23–25 | Destroy Base Computer | Chrome | Old Military Facility | Any | 13,000 | 25,000 | 38,000 | Chrome +2 | — |
-| 26–28 | AC Battle *(primary)* | Ravens' Nest | — | Any | 0 | 42,000 | 42,000 | Neutral | Defeats [Barutazaru](AC1-Progression-and-Endings#raven-rankings) |
-| 26–28 | Release Organisms | Murakumo Millennium | Chemical-Dyne Lab No. 4 | Murakumo | 0 | 32,000 | 32,000 | Neutral | — |
-| 26–28 | AC Battle *(alternate)* | Ravens' Nest | — | Any | 0 | 42,000 | 42,000 | Neutral | Replaces primary *AC Battle* if *Guard Freight Train* failed<sup>[&#91;4&#93;](#references)</sup> |
-| 26–29 | Kill "Struggle" Leader | Chrome | Ruins of Vaella, Dragna Region | Chrome | 18,000 | 20,000 | 38,000 | Neutral | Hidden: [LS-99-MOONLIGHT](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 27–29 | Remove Base Occupants | Boss Savage | Undersea Base Off Agrea Island | Any | 35,000 | 0 | 35,000 | Neutral | — |
-| 28–31 | Stop Gas Exposure | Ravens' Nest | Old Chemical Weapons Factory | Any | 20,000 | 25,000 | 45,000 | Neutral | — |
-| 29–31 | Exterminate Organisms | Chemical-Dyne | Chemical-Dyne Lab No. 4 | Any | 0 | 40,000 | 40,000 | Neutral | — |
-| 29–31 | Destroy Space Catapult | Chrome | Space Station Kaede | Chrome | 0 | 35,000 | 35,000 | Neutral | — |
-| 29–31 | Destroy Intruders | Earth Environment | Reclamation Plant Blast Furnace | Murakumo | 12,000 | 30,000 | 42,000 | Neutral | Hidden: [WG-FG99](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 32 | Capture Space Station | Chrome | Space Station Kaede | Chrome | 0 | 45,000 | 45,000 | Neutral | — |
-| 32 | Retake Air Cleaner | Murakumo Millennium | Isaac City Air Cleaner | Murakumo | 0 | 46,000 | 46,000 | Neutral | Hidden: [WX-S800-GF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
-| 33 | Destroy Base Generator | Chrome | Lunar Base Roa | Chrome | 20,000 | 28,000 | 48,000 | Neutral | — |
-| 33 | Chrome Uprising | Murakumo Millennium | — | Murakumo | 20,000 | 28,000 | 48,000 | Neutral | — |
-| 34 | Mop Up Chrome Remnants | Murakumo Millennium | Avalon Valley Military Base | Murakumo | 0 | 50,000 | 50,000 | Neutral | Route finale (plays failure ending if failed) |
-| 34 | Destroy "Justice" | Chrome | Giant Gun "Justice" | Chrome | 0 | 50,000 | 50,000 | Neutral | Route finale (plays failure ending if failed) |
-| 35 | Mop Up Chrome Remnants | Ravens' Nest | Old Chrome Military Facility | Any | 0 | 48,000 | 48,000 | Neutral | Defeats [Boss Savage](AC1-Progression-and-Endings#raven-rankings); failure ending if failed |
-| 36 | Destroy Floating Mines | Ravens' Nest | Ravens' Nest HQ | Any | 0 | 50,000 | 50,000 | Neutral | Final sequence (shared flags with *Destruction of Ravens*)<sup>[&#91;6&#93;](#references)</sup> |
-| — | Destruction of Ravens | — | — | Any | 0 | 0 | 0 | Neutral | Defeats [Hustler One (Nine-Ball)](AC1-Progression-and-Endings#raven-rankings) |
+| 1–3 | [Eliminate Squatters](AC1-Mission-01-Eliminate-Squatters) | Zam City Guard | Old Factory, East Zam City | Any | 0 | 14,000 | 14,000 | Neutral | — |
+| 1–3 | [Eliminate Strikers](AC1-Mission-02-Eliminate-Strikers) | Chrome | Doan Bridge, Avalon Valley | Any | 0 | 13,000 | 13,000 | Chrome +1 | Hidden: [WR-L24](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 2–4 | [Destroy Unknown MTs](AC1-Mission-03-Destroy-Unknown-MTs) | Isaac City Guard | Isaac City Sewers | Any | 0 | 12,000 | 12,000 | Neutral | — |
+| 2–8 | [Reclaim Oil Facility](AC1-Mission-04-Reclaim-Oil-Facility) | Chrome | Oil Extraction Facility "Tide" | Any | 0 | 18,000 | 18,000 | Chrome +2 | — |
+| 3–6 | [Stop Security MTs](AC1-Mission-05-Stop-Security-MTs) | Fortgarden Guard | — | Any | 0 | 17,000 | 17,000 | Neutral | — |
+| 4–6 | [Rescue Transport Truck](AC1-Mission-06-Rescue-Transport-Truck) | Chrome | Inside Nassau Tunnel | Any | 0 | 20,000 | 20,000 | Chrome +2 | — |
+| 6–9 | [Eliminate Squatters](AC1-Mission-07-Eliminate-Squatters) | Zam City Guard | Old Factory, East Zam City | Any | 0 | 19,000 | 19,000 | Neutral | — |
+| 6–10 | [Remove Gun Emplacement](AC1-Mission-08-Remove-Gun-Emplacement) | Murakumo Millennium | Chrome Gun Emplacement | Any | 0 | 0 | 0 | Murakumo +2 | Free part: [LN-SSVT](AC1-Hidden-Parts-and-Secrets#mission-clear-reward-parts-3) |
+| 7–9 | [Worker Robot Removal](AC1-Mission-09-Worker-Robot-Removal) | Murakumo Millennium | Isaac City Power Plant No. 7 | Any | 7,000 | 10,000 | 17,000 | Neutral | — |
+| 7–11 | [Stop Terrorist Threat](AC1-Mission-10-Stop-Terrorist-Threat) | Isaac City Guard | Isaac City Sewer | Any | 0 | 22,000 | 22,000 | Murakumo +1 | — |
+| 9–13 | [Rescue Survey Team](AC1-Mission-11-Rescue-Survey-Team) | Earth Environment | Old Military Facility | Any | 0 | 25,000 | 25,000 | Murakumo +1 | — |
+| 10–11 | [Terrorist Pursuit](AC1-Mission-12-Terrorist-Pursuit) | Isaac City Guard | Isaac City Parking Garage | Any | 0 | 23,000 | 23,000 | Chrome +1 | — |
+| 11–14 | [Attack Urban Center](AC1-Mission-13-Attack-Urban-Center) | Chrome | Gal City Office District | Any | 0 | 0 | `------` | Neutral | Defeats [Losvaize](AC1-Progression-and-Endings#raven-rankings); pay based on results<sup>[&#91;3&#93;](#references)</sup> |
+| 11–15 | [Destroy Fuel Depot](AC1-Mission-14-Destroy-Fuel-Depot) | Murakumo Millennium | Chemical-Dyne Lab Fuel Depot | Any | 0 | 21,000 | 21,000 | Murakumo +2 | Hidden: [WG-1-KARASAWA](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 12–14 | [Guard Freight Train](AC1-Mission-15-Guard-Freight-Train) | Murakumo Millennium | Heavensrock Supply Depot No. 6 | Any | 12,000 | 20,000 | 32,000 | Murakumo +2 | Hidden: [HD-X1487](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11); failure swaps the rank 26–28 *AC Battle*<sup>[&#91;4&#93;](#references)</sup> |
+| 13–15 | [Prototype MT Test](AC1-Mission-16-Prototype-MT-Test) | Chrome | Chrome Weapons Lab | Any | 0 | 28,000 | 28,000 | Chrome +1 | — |
+| 16 | [Secret Factory Recon](AC1-Mission-17-Secret-Factory-Recon) | Murakumo Millennium | Whiteland Area Snowy Region | Any | 0 | 32,000 | 32,000 | Murakumo +3 | Hidden: [WM-S60/4](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 16 | [Guard Factory Entrance](AC1-Mission-18-Guard-Factory-Entrance) | Chrome | Snowy Region, Whiteland Area | Any | 0 | 32,000 | 32,000 | Chrome +3 | Hidden: [B-T001](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 17–20 | [Stop Gang, "Dark Soul"](AC1-Mission-19-Stop-Gang-Dark-Soul) | Murakumo Millennium | Zahm Desert | Any | 0 | 0 | 0 | Neutral | Free part: [SP-AXL](AC1-Hidden-Parts-and-Secrets#mission-clear-reward-parts-3) |
+| 17–21 | [Guard Wharf Warehouse](AC1-Mission-20-Guard-Wharf-Warehouse) | Murakumo Millennium | Warehouse No. 5 | Any | 0 | 32,000 | 32,000 | Murakumo +2 | Hidden: [RZT-333](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (pickup fails mission)<sup>[&#91;5&#93;](#references)</sup> |
+| 17–21 | [Stop Security MT](AC1-Mission-21-Stop-Security-MT) | Earth Environment | Old Military Facility | Any | 0 | 38,000 | 38,000 | Murakumo +1 | — |
+| 19–20 | [Destroy Plus Escapee](AC1-Mission-22-Destroy-Plus-Escapee) | Murakumo Millennium | Old Jiriera City Building | Any | 0 | 5,000 | 5,000 | Neutral | Hidden: [GBG-XR](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 19–22 | [Repulse Enemy Attack](AC1-Mission-23-Repulse-Enemy-Attack) | Murakumo Millennium | Murakumo Transport Blimp | Any | 0 | 32,000 | 32,000 | Murakumo +2 | — |
+| 19–23 | [Exterminate Organisms](AC1-Mission-24-Exterminate-Organisms) | Gal City Guard | Gal City Office District | Any | 0 | 30,000 | 30,000 | Neutral | Hidden: [QX-AF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 20–24 | [Recover Capsules](AC1-Mission-25-Recover-Capsules) | Chrome | Murakumo Human Plus Lab | Any | 0 | 30,000 | 30,000 | Chrome +2 | — |
+| 22–25 | [Prototype MT Test](AC1-Mission-26-Prototype-MT-Test) | Chrome | Test Track No. 6 | Any | 0 | 0 | 0 | Chrome +1 | Free part: [SP-SAP](AC1-Hidden-Parts-and-Secrets#mission-clear-reward-parts-3) |
+| 22–25 | [Destroy Plane Computer](AC1-Mission-27-Destroy-Plane-Computer) | Chrome | Giant Crater "Big Hit" | Any | 15,000 | 25,000 | 40,000 | Chrome +2 | Defeats [Mizuho Kamui](AC1-Progression-and-Endings#raven-rankings) |
+| 23–25 | [Guard Airplane](AC1-Mission-28-Guard-Airplane) | Murakumo Millennium | — | Any | 0 | 34,000 | 34,000 | Murakumo +1 | — |
+| 23–25 | [Destroy Base Computer](AC1-Mission-29-Destroy-Base-Computer) | Chrome | Old Military Facility | Any | 13,000 | 25,000 | 38,000 | Chrome +2 | — |
+| 26–28 | [AC Battle](AC1-Mission-30-AC-Battle) *(primary)* | Ravens' Nest | — | Any | 0 | 42,000 | 42,000 | Neutral | Defeats [Barutazaru](AC1-Progression-and-Endings#raven-rankings) |
+| 26–28 | [Release Organisms](AC1-Mission-31-Release-Organisms) | Murakumo Millennium | Chemical-Dyne Lab No. 4 | Murakumo | 0 | 32,000 | 32,000 | Neutral | — |
+| 26–28 | [AC Battle](AC1-Mission-32-AC-Battle) *(alternate)* | Ravens' Nest | — | Any | 0 | 42,000 | 42,000 | Neutral | Replaces primary *AC Battle* if *Guard Freight Train* failed<sup>[&#91;4&#93;](#references)</sup> |
+| 26–29 | [Kill "Struggle" Leader](AC1-Mission-33-Kill-Struggle-Leader) | Chrome | Ruins of Vaella, Dragna Region | Chrome | 18,000 | 20,000 | 38,000 | Neutral | Hidden: [LS-99-MOONLIGHT](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 27–29 | [Remove Base Occupants](AC1-Mission-34-Remove-Base-Occupants) | Boss Savage | Undersea Base Off Agrea Island | Any | 35,000 | 0 | 35,000 | Neutral | — |
+| 28–31 | [Stop Gas Exposure](AC1-Mission-35-Stop-Gas-Exposure) | Ravens' Nest | Old Chemical Weapons Factory | Any | 20,000 | 25,000 | 45,000 | Neutral | — |
+| 29–31 | [Exterminate Organisms](AC1-Mission-36-Exterminate-Organisms) | Chemical-Dyne | Chemical-Dyne Lab No. 4 | Any | 0 | 40,000 | 40,000 | Neutral | — |
+| 29–31 | [Destroy Space Catapult](AC1-Mission-37-Destroy-Space-Catapult) | Chrome | Space Station Kaede | Chrome | 0 | 35,000 | 35,000 | Neutral | — |
+| 29–31 | [Destroy Intruders](AC1-Mission-38-Destroy-Intruders) | Earth Environment | Reclamation Plant Blast Furnace | Murakumo | 12,000 | 30,000 | 42,000 | Neutral | Hidden: [WG-FG99](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 32 | [Capture Space Station](AC1-Mission-39-Capture-Space-Station) | Chrome | Space Station Kaede | Chrome | 0 | 45,000 | 45,000 | Neutral | — |
+| 32 | [Retake Air Cleaner](AC1-Mission-40-Retake-Air-Cleaner) | Murakumo Millennium | Isaac City Air Cleaner | Murakumo | 0 | 46,000 | 46,000 | Neutral | Hidden: [WX-S800-GF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
+| 33 | [Destroy Base Generator](AC1-Mission-41-Destroy-Base-Generator) | Chrome | Lunar Base Roa | Chrome | 20,000 | 28,000 | 48,000 | Neutral | — |
+| 33 | [Chrome Uprising](AC1-Mission-42-Chrome-Uprising) | Murakumo Millennium | — | Murakumo | 20,000 | 28,000 | 48,000 | Neutral | — |
+| 34 | [Mop Up Chrome Remnants](AC1-Mission-43-Mop-Up-Chrome-Remnants) | Murakumo Millennium | Avalon Valley Military Base | Murakumo | 0 | 50,000 | 50,000 | Neutral | Route finale (plays failure ending if failed) |
+| 34 | [Destroy "Justice"](AC1-Mission-44-Destroy-Justice) | Chrome | Giant Gun "Justice" | Chrome | 0 | 50,000 | 50,000 | Neutral | Route finale (plays failure ending if failed) |
+| 35 | [Mop Up Chrome Remnants](AC1-Mission-45-Mop-Up-Chrome-Remnants) | Ravens' Nest | Old Chrome Military Facility | Any | 0 | 48,000 | 48,000 | Neutral | Defeats [Boss Savage](AC1-Progression-and-Endings#raven-rankings); failure ending if failed |
+| 36 | [Destroy Floating Mines](AC1-Mission-46-Destroy-Floating-Mines) | Ravens' Nest | Ravens' Nest HQ | Any | 0 | 50,000 | 50,000 | Neutral | Final sequence (shared flags with *Destruction of Ravens*)<sup>[&#91;6&#93;](#references)</sup> |
+| — | [Destruction of Ravens](AC1-Mission-47-Destruction-of-Ravens) | — | — | Any | 0 | 0 | 0 | Neutral | Defeats [Hustler One (Nine-Ball)](AC1-Progression-and-Endings#raven-rankings) |
 
 ---
 
