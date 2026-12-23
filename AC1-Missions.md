@@ -21,7 +21,7 @@ Before entering the Nest on a new save, you run the introductory **Raven Test**:
 
 - **Employer:** Ravens' Nest
 - **Objective:** Survive for 3 minutes against the test MTs and destroy targets.
-- **Payout:** The briefing lists `0 C` advance and `180,000 C` on success (the internal mission table stores `200,000 C`).<sup>[&#91;1&#93;](#references)</sup>
+- **Payout:** None. The intro test does not award credits or deduct repair/ammo costs, and it does not count toward mission wins or sorties. Failing returns you to the title screen; clearing admits you into the Nest with the starter AC.<sup>[&#91;1&#93;](#references)</sup>
 
 ---
 
@@ -153,7 +153,7 @@ All 47 playable campaign missions, sorted by availability window (`Window`, risi
 
 | Hex ID | Slot Title | Requester | Briefing Advance / Reward | Theater | Overlay |
 |---|---|---|---|---|---|
-| `0x00` | Dummy00 | Ravens' Nest | `0 C` / `180,000 C` (table: `200,000 C`) | — | `FDAT_000` |
+| `0x00` | Dummy00 | Ravens' Nest | Unused leftover: `0 C` / `180,000 C` (table: `200,000 C`); New Game sets `D_8004860C = 0`, `D_80048608 = 0` | — | `FDAT_000` |
 | `0x10` | 16 Omitted | Chrome | `22,000 C` / `30,000 C` | Murakumo AC Test Center | `FDAT_032` |
 | `0x1D` | 29 Omitted | Chrome | `0 C` / `87,000 C` | — | `FDAT_058` |
 | `0x27` | 39 Omitted | Chrome | `20,000 C` / `25,000 C` | Coastline of Devon Region | `FDAT_078` |
@@ -162,7 +162,7 @@ All 47 playable campaign missions, sorted by availability window (`Window`, risi
 
 ## References
 
-1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[pages[0] + 1]`).
+1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[pages[0] + 1]`). New Game launches `FDAT_000` directly with zero payout (`fdat201.c:29629-29635`) and decrements sorties/wins on entry to the Nest (`fdat201.c:27113-27135`).
 2. `func_80086F10` in `fdat201.c:20626-20656` (`lo`, `hi`, `kind` filtering at `count >= 0x1A`).
 3. `func_80087EB8` in `fdat201.c:20890-20905` (`0x1C` prints `"------"`).
 4. `fdat201.c:20630-20638` (`flags[8] & 4 && !(flags[8] & 2)` selects `0x32` over `0x1B`).
