@@ -18,21 +18,21 @@ All hidden field-pickup parts, free mission-clear rewards, campaign milestone sh
 
 ## Hidden Field-Pickup Parts (11)
 
-Each hidden part is tracked in `D_80031A94[slot]` (owned) or `D_80031B34[slot]` (shop stock). Once acquired, the pickup object no longer spawns in its mission. Selling a hidden part moves it into shop stock so you can buy it back, and it continues counting toward retail `Overall %`.
+Each hidden part is tracked in `D_80031A94[slot]` (owned) or `D_80031B34[slot]` (shop stock). Once acquired, the pickup object no longer spawns in its mission. Selling a hidden part moves it into shop stock so you can buy it back, and it continues counting toward retail `Overall %`. Sorted by playable campaign order (`Lo–Hi`).
 
-| Slot | Part Name | Category | Mission ID & Title | Overlay | Event Cmd | Coordinates `(X, Y, Z)` |
-|---|---|---|---|---|---|---|
-| `0x02` | `HD-X1487` | Head | `0x08` Guard Freight Train | `FDAT_016` | `cmd=7` | `(3168, 0, -7645)` |
-| `0x43` | `GBG-XR` | Generator | `0x18` Destroy Plus Escapee | `FDAT_048` | `cmd=7` | `(-7107, -3412, -3714)` |
-| `0x48` | `QX-AF` | FCS | `0x07` Exterminate Organisms | `FDAT_014` | `cmd=7` | `(-14224, 9114, -17705)` |
-| `0x59` | `B-T001` | Booster | `0x28` Guard Factory Entrance | `FDAT_080` | `cmd=7` | `(14687, -625, 12772)` |
-| `0x5F` | `WM-S60/4` | Back Small Missile | `0x06` Secret Factory Recon | `FDAT_012` | `cmd=7` | `(-15307, -625, -14663)` |
-| `0x6D` | `WR-L24` | Back Large Rocket | `0x22` Eliminate Strikers | `FDAT_068` | `cmd=7` | `(-11, -1625, -14423)` |
-| `0x7A` | `RZT-333` | Back Radar | `0x11` Guard Wharf Warehouse | `FDAT_034` | `cmd=6` | `(-1933, -63, 2650)` |
-| `0x7D` | `WX-S800-GF` | Back Dual Missile | `0x2B` Retake Air Cleaner | `FDAT_086` | `cmd=7` | `(6829, -3125, -2513)` |
-| `0x88` | `WG-FG99` | Right Arm Flamethrower | `0x19` Destroy Intruders | `FDAT_050` | `cmd=7` | `(-3597, 2500, -10)` |
-| `0x8E` | `WG-1-KARASAWA` | Right Arm Laser Rifle | `0x09` Destroy Fuel Depot | `FDAT_018` | `cmd=7` | `(-3300, -1250, 27250)` |
-| `0x92` | `LS-99-MOONLIGHT` | Left Arm Laser Blade | `0x2C` Kill "Struggle" Leader | `FDAT_088` | `cmd=7` | `(-17356, 31800, 10749)` |
+| Window (Lo–Hi) | Mission ID & Title | Slot | Part Name | Category | Overlay | Event Cmd | Coordinates `(X, Y, Z)` |
+|---:|---|---|---|---|---|---|---|
+| 1–3 | `0x22` Eliminate Strikers | `0x6D` | `WR-L24` | Back Large Rocket | `FDAT_068` | `cmd=7` | `(-11, -1625, -14423)` |
+| 11–15 | `0x09` Destroy Fuel Depot | `0x8E` | `WG-1-KARASAWA` | Right Arm Laser Rifle | `FDAT_018` | `cmd=7` | `(-3300, -1250, 27250)` |
+| 12–14 | `0x08` Guard Freight Train | `0x02` | `HD-X1487` | Head | `FDAT_016` | `cmd=7` | `(3168, 0, -7645)` |
+| 16 | `0x06` Secret Factory Recon | `0x5F` | `WM-S60/4` | Back Small Missile | `FDAT_012` | `cmd=7` | `(-15307, -625, -14663)` |
+| 16 | `0x28` Guard Factory Entrance | `0x59` | `B-T001` | Booster | `FDAT_080` | `cmd=7` | `(14687, -625, 12772)` |
+| 17–21 | `0x11` Guard Wharf Warehouse | `0x7A` | `RZT-333` | Back Radar | `FDAT_034` | `cmd=6` | `(-1933, -63, 2650)` |
+| 19–20 | `0x18` Destroy Plus Escapee | `0x43` | `GBG-XR` | Generator | `FDAT_048` | `cmd=7` | `(-7107, -3412, -3714)` |
+| 19–23 | `0x07` Exterminate Organisms | `0x48` | `QX-AF` | FCS | `FDAT_014` | `cmd=7` | `(-14224, 9114, -17705)` |
+| 26–29 | `0x2C` Kill "Struggle" Leader *(Chrome)* | `0x92` | `LS-99-MOONLIGHT` | Left Arm Laser Blade | `FDAT_088` | `cmd=7` | `(-17356, 31800, 10749)` |
+| 29–31 | `0x19` Destroy Intruders *(Murakumo)* | `0x88` | `WG-FG99` | Right Arm Flamethrower | `FDAT_050` | `cmd=7` | `(-3597, 2500, -10)` |
+| 32 | `0x2B` Retake Air Cleaner *(Murakumo)* | `0x7D` | `WX-S800-GF` | Back Dual Missile | `FDAT_086` | `cmd=7` | `(6829, -3125, -2513)` |
 
 > [!NOTE]
 > `RZT-333` (`0x7A`) in `0x11` *Guard Wharf Warehouse* uses event command `cmd=6` (`func_8008A0B0` in `fdat202.c:24641-24647`), which grants the part and immediately ends the mission as a failure (`func_8004C318(0x100)`). Once `RZT-333` is owned or in shop stock, `0x11` is removed from normal campaign rotation. The other 10 hidden parts use `cmd=7`, which grants the part and lets the mission continue normally.
@@ -41,13 +41,13 @@ Each hidden part is tracked in `D_80031A94[slot]` (owned) or `D_80031B34[slot]` 
 
 ## Mission-Clear Reward Parts (3)
 
-Clearing these three missions grants a free part directly into the Garage (`fdat201.c:20464-20476`), provided the part is neither owned nor already in shop stock.
+Clearing these three missions grants a free part directly into the Garage (`fdat201.c:20464-20476`), provided the part is neither owned nor already in shop stock. Sorted by playable campaign order (`Lo–Hi`).
 
-| Slot | Part Name | Category | Mission Required |
-|---|---|---|---|
-| `0x1E` | `LN-SSVT` | Legs | Clear `0x02` Remove Gun Emplacement |
-| `0x50` | `SP-SAP` | Optional (Absorber) | Clear `0x0D` Prototype MT Test (Chrome) |
-| `0x52` | `SP-AXL` | Optional (FCS Accelerator) | Clear `0x24` Stop Gang, "Dark Soul" |
+| Window (Lo–Hi) | Mission Required | Slot | Part Name | Category |
+|---:|---|---|---|---|
+| 6–10 | Clear `0x02` Remove Gun Emplacement | `0x1E` | `LN-SSVT` | Legs |
+| 17–20 | Clear `0x24` Stop Gang, "Dark Soul" | `0x52` | `SP-AXL` | Optional (FCS Accelerator) |
+| 22–25 | Clear `0x0D` Prototype MT Test (Chrome) | `0x50` | `SP-SAP` | Optional (Absorber) |
 
 ---
 

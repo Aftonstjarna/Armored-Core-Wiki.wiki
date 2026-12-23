@@ -49,8 +49,8 @@ Starting at campaign counter `count >= 26` (`0x1A`), `func_80086F10` (`fdat201.c
 
 | Alignment (`unk28`) | Allowed `kind` Values | Route | Key Exclusive Missions |
 |---|---|---|---|
-| `unk28 > 0` | `0`, `1`, `2` | **Murakumo** | `0x19` Destroy Intruders, `0x2A` Release Organisms, `0x2B` Retake Air Cleaner, `0x17` Chrome Uprising, `0x15` Mop Up Chrome Remnants |
-| `unk28 < 0` | `0`, `-1`, `-2` | **Chrome** | `0x13` Destroy Space Catapult, `0x2C` Kill "Struggle" Leader, `0x29` Capture Space Station, `0x14` Destroy Base Generator, `0x16` Destroy "Justice" |
+| `unk28 > 0` | `0`, `1`, `2` | **Murakumo** | `0x2A` Release Organisms (`26–28`), `0x19` Destroy Intruders (`29–31`), `0x2B` Retake Air Cleaner (`32`), `0x17` Chrome Uprising (`33`), `0x15` Mop Up Chrome Remnants (`34`) |
+| `unk28 < 0` | `0`, `-1`, `-2` | **Chrome** | `0x2C` Kill "Struggle" Leader (`26–29`), `0x13` Destroy Space Catapult (`29–31`), `0x29` Capture Space Station (`32`), `0x14` Destroy Base Generator (`33`), `0x16` Destroy "Justice" (`34`) |
 | `unk28 == 0` | `0`, `1`, `-1`, `3` | **Neutral** | Includes both `kind = 1` and `kind = -1` missions; excludes `±2` |
 
 Both routes converge at `0x2F` (*Mop Up Chrome Remnants*) and the final sequence `0x30` / `0x31`.
