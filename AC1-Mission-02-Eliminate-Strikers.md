@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Eliminate Strikers*, p
 - **Payout:** Pays 0 C up front and 13,000 C upon completion (13,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Chrome** (`+1`); failing shifts it toward **Murakumo** (`-1`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+250` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [WR-L24](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Large Rocket):** Located at the far south end of Doan Bridge: turn around and head south (at your 6 when spawned, ~`1,123` units back at deck level), past the road barricades and clustered vehicles/containers at the starting end of the bridge. Coordinates: `(-11, -1625, -14423)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WR-L24](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Large Rocket):** Located at the far south end of Doan Bridge: turn around and head south (at your 6 when spawned, ~`1,123` units back at deck level), past three road barricades and three parked armored trucks at the starting end of the bridge. Sits in the open on the bridge deck. Coordinates: `(-11, -1625, -14423)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
