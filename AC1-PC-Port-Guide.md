@@ -41,12 +41,12 @@ Starting a new game offers three control presets:
 |---|---|---|
 | Go Forward / Back | Left Stick Up / Down | D-Pad Up / Down |
 | Turn Left / Right | Right Stick Left / Right | D-Pad Left / Right |
-| Strafe Left / Right | Left Stick Left / Right (`Analog Strafe`) | `L2` / `R2` |
-| Look Up / Down | Right Stick Up / Down | `L1` / `R1` |
-| Action / Sword | `L2` | `Cross` |
-| Boost | `L1` | `Circle` |
-| Change Weapon | `R1` | `Square` |
-| Fire Weapon | `R2` | `Triangle` |
+| Strafe Left / Right | Left Stick Left / Right (`Analog Strafe`) | `L1` / `R1` |
+| Look Up / Down | Right Stick Up / Down | `L2` / `R2` |
+| Action / Sword | `L2` | `Circle` |
+| Boost | `L1` | `Cross` |
+| Change Weapon | `R1` | `Triangle` |
+| Fire Weapon | `R2` | `Square` |
 
 Both **Analog Strafe** and optional alternate **Digital Strafe** bindings can be set at the same time in the remapper menu, letting you switch between proportional stick strafing and a digital strafe button on the fly. All stick bindings scale proportionally with configurable deadzone and response curve.<sup>[&#91;3&#93;](#references)</sup>
 
