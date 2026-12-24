@@ -9,7 +9,7 @@ All hidden field-pickup parts, free mission-clear rewards, campaign shop unlocks
 | **Hidden Field Pickups** | 11 parts found inside [missions](AC1-Missions) |
 | **Mission-Clear Reward Parts** | 3 free parts granted after clearing specific missions |
 | **Milestone Shop Unlocks** | 7 parts unlocked after 11 and 21 missions |
-| **Secret Retail Button Combos** | 6 documented combinations (5 functions plus Human Plus rename override) |
+| **Secret Retail Button Combos** | 4 documented combinations (3 functions plus Human Plus rename override) |
 | **Special Human Plus Callsigns** | `Rebel266`, `Rebel331`, `Rebel417`, `Rebel821` |
 
 **Contents:** [Hidden Field-Pickup Parts (11)](#hidden-field-pickup-parts-11) · [Mission-Clear Reward Parts (3)](#mission-clear-reward-parts-3) · [Campaign Milestone Shop Unlocks (7)](#campaign-milestone-shop-unlocks-7) · [Secret Retail Button Combos](#secret-retail-button-combos) · [Human Plus Special Callsigns](#human-plus-special-callsigns) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
@@ -72,8 +72,6 @@ These hidden controller shortcuts work on PlayStation and in `armored-core-pc`.<
 |---|---|---|
 | First-Person Camera | Hold `Start + Square + Triangle` | Pause / unpause during a mission |
 | HUD-Off / Clean View | Hold `Start + Cross + Circle` | Pause / unpause during a mission |
-| Abort Mission Prompt | Press `Select` | While paused in a mission |
-| 3D Overhead Map (`#Location Now`) | Press `Select` | Active gameplay in a mission |
 | Pilot Rename | Hold `Select` | Opening *Change Name* in Garage (blocked if [Human Plus](AC1-Human-Plus) is active) |
 | Pilot Rename (Human Plus Override) | Hold `Right + Square + L2 + R2` | Opening *Change Name* in Garage (works even with [Human Plus](AC1-Human-Plus) active) |
 
@@ -133,8 +131,6 @@ Coordinates are raw 3D map positions extracted from each mission's odd `FDAT` da
 |---|---|---|
 | First-Person Camera | `0x890` | `fdat202.c:17593` |
 | HUD-Off / Clean View | `0x860` | `fdat202.c:17596` |
-| Abort Mission Prompt | `0x100` | `fdat202.c:17603` |
-| 3D Overhead Map | `0x100` | `fdat202.c:18017` |
 | Pilot Rename | `0x100` | `fdat201.c:13393` |
 | Pilot Rename (Human Plus Override) | `0x2083` | `fdat201.c:13393` |
 
@@ -146,7 +142,7 @@ Coordinates are raw 3D map positions extracted from each mission's odd `FDAT` da
 2. `func_8008A0B0` in `fdat202.c:24641-24647` (`cmd=6` calls `func_8004C318(0x100)` to fail the mission after granting the part); `fdat201.c:20629` hides `0x11` once `D_80031A94[0x7A]` or `D_80031B34[0x7A]` is non-zero.
 3. Mission-clear reward grants in `fdat201.c:20464-20476`.
 4. Campaign milestone shop unlock checks in `fdat201.c:20505-20529` (`D_801F3750_m.count >= 0xB` and `>= 0x15`).
-5. Pad bitmask checks in `fdat202.c:17593-17603, 18017` and `fdat201.c:13393`.
+5. Pad bitmask checks in `fdat202.c:17593, 17596` and `fdat201.c:13393`.
 6. `func_8009C6DC` in `fdat201.c:27347-27405` (fourth draw `& 0xF` switch on `0`, `1`, `4`, `5`).
 
 ---
