@@ -7,6 +7,7 @@
 - [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets)
 - [Human Plus](AC1-Human-Plus)
 - [Progression and Endings](AC1-Progression-and-Endings)
+- [Movement and Kaze](AC1-Movement-and-Kaze)
 - [PC Port Guide](AC1-PC-Port-Guide)
 
 ### AC1 Missions

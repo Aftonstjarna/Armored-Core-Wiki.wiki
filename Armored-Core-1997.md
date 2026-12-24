@@ -25,6 +25,7 @@ Player reference for the original PlayStation *Armored Core* (1997) and the nati
 | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets) | All 11 hidden field-pickup parts, 3 mission-clear rewards, 7 milestone shop unlocks, secret button combos, and special callsigns. |
 | [Human Plus](AC1-Human-Plus) | The `-50,000 C` debt reset, what resets versus persists, enhancement tiers, pilot rename override, and the PC port toggle. |
 | [Progression and Endings](AC1-Progression-and-Endings) | All 15 ranked Ravens, Murakumo vs. Chrome route split, completion percentage, Free Play and Overweight AC unlocks, cutscenes, and Versus mode. |
+| [Movement and Kaze](AC1-Movement-and-Kaze) | Frame root-motion startup physics, directional launch speeds across all 72 `PA*.T` archives, and the Kaze (風) stagger-break glitch. |
 | [PC Port Guide](AC1-PC-Port-Guide) | Setup, controls and presets, in-game settings, memory card import, custom music and cutscenes, LAN VS, cheats, and all 27 achievements. |
 
 ---
@@ -35,6 +36,7 @@ Player reference for the original PlayStation *Armored Core* (1997) and the nati
 - **Hidden radar mission quirk:** Picking up [RZT-333](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) in [Guard Wharf Warehouse](AC1-Mission-20-Guard-Wharf-Warehouse) grants the part and immediately fails the mission. Once you own it or sell it to the shop, that mission leaves the rotation.<sup>[&#91;3&#93;](#references)</sup>
 - **Overweight AC unlock:** Clearing all 47 campaign missions unlocks Free Play and the [Overweight AC unlock](AC1-Progression-and-Endings#free-play-and-overweight-ac-unlock), letting overweight or over-energy ACs sortie even though the Garage still prints `"Illegal machine."`<sup>[&#91;4&#93;](#references)</sup>
 - **Hidden camera and HUD modes:** Pause while holding `Start + Square + Triangle` for first-person camera mode, or `Start + Cross + Circle` to hide the HUD. See [Secret Retail Button Combos](AC1-Hidden-Parts-and-Secrets#secret-retail-button-combos).<sup>[&#91;5&#93;](#references)</sup>
+- **Frame root motion and Kaze (風):** Ground startup delay and initial boost speed come from baked walk-start keyframes in `PA00.T`–`PA71.T`, not center-of-mass physics. Three archives (`PA11.T`, `PA13.T`, `PA27.T`) have corrupted `mode 0x12` back-right data that triggers a `1`-frame `4788`–`4890`-speed launch out of standing or stagger. See [Movement and Kaze](AC1-Movement-and-Kaze).
 - **PC port simulation pacing:** `armored-core-pc` keeps combat simulation at the retail 22 Hz tick rate while interpolating rendering at `30`, `60`, `120`, or `Unlocked` FPS. See [PC Port Guide](AC1-PC-Port-Guide).<sup>[&#91;6&#93;](#references)</sup>
 
 ---

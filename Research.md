@@ -9,10 +9,12 @@ Every mission record, hidden part location, mechanic, and port setting in this w
 | Source | Contents Verified | Used In |
 |---|---|---|
 | `GG/MS/MIS.T` | Subfile 0 (`State3750 + 0xC4`) mission metadata table (`lo`, `hi`, `kind`, titles, `fee`, `deposit`, overlay index, `rankTbl`) and briefing text entries (requesters, advance/success strings, theaters) | [Missions](AC1-Missions), [Progression and Endings](AC1-Progression-and-Endings) |
-| `FDAT_201.BIN` / `fdat201.c` | Nest menus, `k_hidden` list, mission-clear bonus parts, 11/21-mission shop unlocks, 15 ranked Ravens (`D_800BDFC8`, `D_800BE0C8`), Human Plus `-50,000 C` reset and `Rebel###` callsign generator, movie table (`D_800BDC68`), Overweight AC unlock (`D_80039D22`), retail `Overall %` formula, secret garage pilot rename combos | [Missions](AC1-Missions), [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [Progression and Endings](AC1-Progression-and-Endings) |
-| `FDAT_202.BIN` / `fdat202.c` | In-mission event dispatcher (`func_8008A0B0`, `cmd` `5`/`6`/`7`), Human Plus combat checks (blade wave, kneeling cancel, energy efficiency), pause camera and HUD-off button combos | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus) |
+| `FDAT_201.BIN` / `fdat201.c` | Nest menus, `k_hidden` list, mission-clear bonus parts, 11/21-mission shop unlocks, 15 ranked Ravens (`D_800BDFC8`, `D_800BE0C8`), Human Plus `-50,000 C` reset and `Rebel###` callsign generator, movie table (`D_800BDC68`), Overweight AC unlock (`D_80039D22`), retail `Overall %` formula, secret garage pilot rename combos, `CoreFit` table (`D_800BCFD8`), scalar weight and booster stat formulas (`func_8009C964`) | [Missions](AC1-Missions), [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [Progression and Endings](AC1-Progression-and-Endings), [Movement and Kaze](AC1-Movement-and-Kaze) |
+| `FDAT_202.BIN` / `fdat202.c` | In-mission event dispatcher (`func_8008A0B0`, `cmd` `5`/`6`/`7`), Human Plus combat checks (blade wave, kneeling cancel, energy efficiency), pause camera and HUD-off button combos, walk-start root motion and walk-to-skate handoff (`func_8004E22C`, `func_800766E0`, `func_8007EF94`, `func_8007B994`), stagger entry and recovery (`func_8007DB98`, `func_8007B868`) | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [Movement and Kaze](AC1-Movement-and-Kaze) |
 | `FDAT_203.BIN`, `FDAT_204.BIN` | Link / LAN VS (`0x5A`–`0x5E`) and Split-Screen VS (`0x50`–`0x54`) runtime overlays | [Progression and Endings](AC1-Progression-and-Endings), [PC Port Guide](AC1-PC-Port-Guide) |
 | `FDAT_000.BIN`–`FDAT_120.BIN` and odd data files (`FDAT_001.BIN`–`FDAT_121.BIN`) | Hidden part pickup object coordinates and event commands (`cmd=6` and `cmd=7`), rival defeat triggers (`D_80049E74`, `D_80049E78`) | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Progression and Endings](AC1-Progression-and-Endings) |
+| `GG/P0/PA00.T`–`GG/P3/PA71.T` | `MotionClip` / `MotionMark` walk-start root-motion tables across all 72 player skeleton archives; Kaze `mode 0x12` data in `PA11.T`, `PA13.T`, `PA27.T` | [Movement and Kaze](AC1-Movement-and-Kaze) |
+| ACPP `fdat201.c`, MoA `fdat206.c` / `fdat209.c` | Cross-game `CoreFit` lookup (`D_800BC7B8` `XXA-S0` Core `3` alias to `0` in *Project Phantasma*; `D_800D4A64` and `func_8007FFF0` / `func_8008389C` / `func_800542D4` in *Master of Arena*) | [Movement and Kaze](AC1-Movement-and-Kaze) |
 
 ## PC Port Source (`armored-core-pc`)
 
@@ -35,4 +37,5 @@ Every mission record, hidden part location, mechanic, and port setting in this w
 - [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets)
 - [Human Plus](AC1-Human-Plus)
 - [Progression and Endings](AC1-Progression-and-Endings)
+- [Movement and Kaze](AC1-Movement-and-Kaze)
 - [PC Port Guide](AC1-PC-Port-Guide)

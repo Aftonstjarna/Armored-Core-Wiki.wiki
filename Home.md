@@ -28,6 +28,7 @@ Player reference for missions, hidden parts, [Human Plus](AC1-Human-Plus) mechan
 | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets) | All 11 hidden field-pickup parts, 3 mission-clear rewards, 7 shop unlocks, secret button combos, and special callsigns. |
 | [Human Plus](AC1-Human-Plus) | How to trigger the debt reset, enhancement levels, pilot rename override, and the PC port *Struggler* toggle. |
 | [Progression and Endings](AC1-Progression-and-Endings) | All 15 ranked Ravens, Murakumo vs. Chrome route split, completion percentage, Free Play unlock, cutscenes, and Versus mode. |
+| [Movement and Kaze](AC1-Movement-and-Kaze) | Frame root-motion startup physics, all 8-direction launch speeds, and the Kaze (風) stagger-break glitch across AC1 and ACPP. |
 | [PC Port Guide](AC1-PC-Port-Guide) | Setup, controls, in-game settings, memory card import, custom music and cutscenes, LAN VS, cheats, and all 27 achievements. |
 
 ---
