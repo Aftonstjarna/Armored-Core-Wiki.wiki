@@ -44,7 +44,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Plus Escapee*,
 
 - **Payout:** Pays 0 C up front and 5,000 C upon completion (5,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+350` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [GBG-XR](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Generator):** Move a short distance ahead and right (`+44°`, `485` units horizontally) into the vertical building shaft and drop straight down `2,500` units onto the intermediate floor/ledge separating the upper and lower shaft chambers. Coordinates: `(-7107, -3412, -3714)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [GBG-XR](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Generator):** Move a short distance ahead and right (at your 1–2, `485` units horizontally) into the vertical building shaft and drop straight down `2,500` units onto the intermediate floor/ledge separating the upper and lower shaft chambers. Coordinates: `(-7107, -3412, -3714)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 

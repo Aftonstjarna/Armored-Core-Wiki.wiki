@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Secret Factory Recon*,
 - **Payout:** Pays 0 C up front and 32,000 C upon completion (32,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Murakumo** (`+3`); failing shifts it toward **Chrome** (`-3`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+500` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [WM-S60/4](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Small Missile):** From the high drop-in spawn, move ahead and slightly left (`-18°`, ~`19,240` units) and descend `4,775` units to the snowy plain outside the base perimeter. Resting at a small crate/marker west-northwest of the nearby outer enemy emplacements. Coordinates: `(-15307, -625, -14663)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WM-S60/4](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Small Missile):** From the high drop-in spawn, move ahead and slightly left (at your 11, ~`19,240` units) and descend `4,775` units to the snowy plain outside the base perimeter. Resting at a small crate/marker west-northwest of the nearby outer enemy emplacements. Coordinates: `(-15307, -625, -14663)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 

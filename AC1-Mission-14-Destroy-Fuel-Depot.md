@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Fuel Depot*, p
 - **Payout:** Pays 0 C up front and 21,000 C upon completion (21,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Alignment shift:** Clearing shifts alignment toward **Murakumo** (`+2`); failing shifts it toward **Chrome** (`-2`).<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+270` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [WG-1-KARASAWA](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Laser Rifle):** Travel straight ahead and slightly left (`-4°`, ~`42,380` units across the depot) and boost up `1,250` units onto the elevated far-end platform. Beside the corner `500×500×500` storage tank/structure among the cluster of five tanks on that platform. Coordinates: `(-3300, -1250, 27250)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WG-1-KARASAWA](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Laser Rifle):** Travel straight ahead (at your 12, slightly left, ~`42,380` units across the depot) and boost up `1,250` units onto the elevated far-end platform. Beside the corner `500×500×500` storage tank/structure among the cluster of five tanks on that platform. Coordinates: `(-3300, -1250, 27250)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 

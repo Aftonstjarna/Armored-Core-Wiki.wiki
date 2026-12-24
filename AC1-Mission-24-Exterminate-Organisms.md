@@ -42,7 +42,7 @@ Retail mission briefing, payout details, and unlocks for *Exterminate Organisms*
 
 - **Payout:** Pays 0 C up front and 30,000 C upon completion (30,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+460` ranking points.<sup>[&#91;1&#93;](#references)</sup>
-- **Hidden part — [QX-AF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (FCS):** Travel ahead and right (`+33°`, ~`20,920` units horizontally) and descend `9,114` units underground from the Gal City street surface into the deep subterranean chambers. Resting on the bottom chamber floor near three underground organisms (including a heavy boss organism nearby). Coordinates: `(-14224, 9114, -17705)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [QX-AF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (FCS):** Travel ahead and right (at your 1, ~`20,920` units horizontally) and descend `9,114` units underground from the Gal City street surface into the deep subterranean chambers. Resting on the bottom chamber floor near three underground organisms (including a heavy boss organism nearby). Coordinates: `(-14224, 9114, -17705)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 

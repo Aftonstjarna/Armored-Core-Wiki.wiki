@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Intruders*, pa
 - **Payout:** Pays 12,000 C up front and 30,000 C upon completion (42,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+680` ranking points.<sup>[&#91;1&#93;](#references)</sup>
 - **Route exclusivity:** Only appears on the **Murakumo** branch (campaign window 26 and later).<sup>[&#91;3&#93;](#references)</sup>
-- **Hidden part — [WG-FG99](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Flamethrower):** Turn hard left (`-91°`, ~`3,435` units horizontally) from your starting position inside the blast furnace and drop down `1,250` units into the adjacent side furnace bay. Against the far wall beside a small floor prop/panel. Coordinates: `(-3597, 2500, -10)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WG-FG99](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Right Arm Flamethrower):** Turn hard left (at your 9, ~`3,435` units horizontally) from your starting position inside the blast furnace and drop down `1,250` units into the adjacent side furnace bay. Against the far wall beside a small floor prop/panel. Coordinates: `(-3597, 2500, -10)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
