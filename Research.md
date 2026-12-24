@@ -8,8 +8,8 @@ Every mission record, hidden part location, mechanic, and port setting in this w
 
 | Source | Contents Verified | Used In |
 |---|---|---|
-| `GG/MS/MIS.T` | Subfile 0 (`State3750 + 0xC4`) mission metadata table (`lo`, `hi`, `kind`, titles, `fee`, `deposit`, overlay index, `rankTbl`) and briefing text entries (requesters, advance/success strings, theaters) | [Missions](AC1-Missions), [Progression and Endings](AC1-Progression-and-Endings) |
-| `FDAT_201.BIN` / `fdat201.c` | Nest menus, `k_hidden` list, mission-clear bonus parts, 11/21-mission shop unlocks, 15 ranked Ravens (`D_800BDFC8`, `D_800BE0C8`), Human Plus `-50,000 C` reset and `Rebel###` callsign generator, movie table (`D_800BDC68`), Overweight AC unlock (`D_80039D22`), retail `Overall %` formula, secret garage pilot rename combos, `CoreFit` table (`D_800BCFD8`), scalar weight and booster stat formulas (`func_8009C964`) | [Missions](AC1-Missions), [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [Progression and Endings](AC1-Progression-and-Endings), [Movement and Kaze](AC1-Movement-and-Kaze) |
+| `GG/MS/MIS.T` | Subfile 0 (`State3750 + 0xC4`) mission metadata table (`lo`, `hi`, `kind`, titles, `fee`, `deposit`, overlay index, `rankTbl`), briefing text entries (requesters, advance/success strings, theaters), and subfile `0x331` part shop descriptions (`func_80093C3C`) | [Missions](AC1-Missions), [Parts](AC1-Parts), [Progression and Endings](AC1-Progression-and-Endings) |
+| `FDAT_201.BIN` / `fdat201.c` | Nest menus, part stat tables (`D_800B91F4`–`D_800BB540`), optional descriptions (`D_800B8A30`), initial owned/shop stock (`D_800B70D4`, `D_800B7174`), `k_hidden` list, mission-clear bonus parts, 11/21-mission shop unlocks, 15 ranked Ravens (`D_800BDFC8`, `D_800BE0C8`), Human Plus `-50,000 C` reset and `Rebel###` callsign generator, movie table (`D_800BDC68`), Overweight AC unlock (`D_80039D22`), retail `Overall %` formula, secret garage pilot rename combos, `CoreFit` table (`D_800BCFD8`), scalar weight and booster stat formulas (`func_8009C964`) | [Missions](AC1-Missions), [Parts](AC1-Parts), [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [Progression and Endings](AC1-Progression-and-Endings), [Movement and Kaze](AC1-Movement-and-Kaze) |
 | `FDAT_202.BIN` / `fdat202.c` | In-mission event dispatcher (`func_8008A0B0`, `cmd` `5`/`6`/`7`), Human Plus combat checks (blade wave, kneeling cancel, energy efficiency), pause camera and HUD-off button combos, walk-start root motion and walk-to-skate handoff (`func_8004E22C`, `func_800766E0`, `func_8007EF94`, `func_8007B994`), stagger entry and recovery (`func_8007DB98`, `func_8007B868`) | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [Movement and Kaze](AC1-Movement-and-Kaze) |
 | `FDAT_203.BIN`, `FDAT_204.BIN` | Link / LAN VS (`0x5A`–`0x5E`) and Split-Screen VS (`0x50`–`0x54`) runtime overlays | [Progression and Endings](AC1-Progression-and-Endings), [PC Port Guide](AC1-PC-Port-Guide) |
 | `FDAT_000.BIN`–`FDAT_120.BIN` and odd data files (`FDAT_001.BIN`–`FDAT_121.BIN`) | Hidden part pickup object coordinates and event commands (`cmd=6` and `cmd=7`), rival defeat triggers (`D_80049E74`, `D_80049E78`) | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets), [Progression and Endings](AC1-Progression-and-Endings) |
@@ -34,6 +34,7 @@ Every mission record, hidden part location, mechanic, and port setting in this w
 
 - [Armored Core (1997)](Armored-Core-1997)
 - [Missions](AC1-Missions)
+- [Parts](AC1-Parts)
 - [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets)
 - [Human Plus](AC1-Human-Plus)
 - [Progression and Endings](AC1-Progression-and-Endings)

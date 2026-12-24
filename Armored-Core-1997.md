@@ -8,7 +8,7 @@ Player reference for the original PlayStation *Armored Core* (1997) and the nati
 |---|---|
 | **Release** | 1997, PlayStation |
 | **Campaign** | [Raven Test](AC1-Missions#raven-test) + 47 playable [missions](AC1-Missions) (3 cut slots omitted) |
-| **AC Parts** | 138 obtainable parts (11 [hidden pickups](AC1-Hidden-Parts-and-Secrets), 3 clear rewards, 7 milestone shop unlocks) |
+| **AC Parts** | [138 obtainable parts](AC1-Parts) (11 [hidden pickups](AC1-Hidden-Parts-and-Secrets), 3 clear rewards, 7 milestone shop unlocks) |
 | **Ranked Ravens** | 15 listed in the [ranking table](AC1-Progression-and-Endings#raven-rankings); 5 defeatable in campaign |
 | **Completion** | 63 tracked items on PlayStation; 27 offline [achievements](AC1-PC-Port-Guide#in-game-achievements-27) in the PC port |
 | **PC Port** | `armored-core-pc` (SDL3, Vulkan GPU / Software HD) |
@@ -22,6 +22,7 @@ Player reference for the original PlayStation *Armored Core* (1997) and the nati
 | Guide | What It Covers |
 |---|---|
 | [Missions](AC1-Missions) | [Raven Test](AC1-Missions#raven-test) and all 47 playable campaign missions sorted by play order, with employers, locations, payouts, alignment shifts, and unlocks. |
+| [Parts](AC1-Parts) | All 138 obtainable parts across 11 categories, with per-part subpages covering verbatim shop lore, stats, acquisition, and Kaze viability. |
 | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets) | All 11 hidden field-pickup parts, 3 mission-clear rewards, 7 milestone shop unlocks, secret button combos, and special callsigns. |
 | [Human Plus](AC1-Human-Plus) | The `-50,000 C` debt reset, what resets versus persists, enhancement tiers, pilot rename override, and the PC port toggle. |
 | [Progression and Endings](AC1-Progression-and-Endings) | All 15 ranked Ravens, Murakumo vs. Chrome route split, completion percentage, Free Play and Overweight AC unlocks, cutscenes, and Versus mode. |

@@ -151,6 +151,7 @@ When a high-impact hit staggers the player, `func_8007DB98` sets `unk3C = 0x80`,
 ## See also
 
 - [Armored Core (1997)](Armored-Core-1997) — AC1 guide hub
+- [Parts](AC1-Parts) — All 138 obtainable parts with per-part Kaze viability notes
 - [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets) — Hidden pickups, rewards, and secret button combos
 - [PC Port Guide](AC1-PC-Port-Guide) — Controls, analog/original presets, and settings
 - [Research](Research) — Primary retail and source verification index

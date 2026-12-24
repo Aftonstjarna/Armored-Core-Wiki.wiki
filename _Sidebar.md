@@ -4,11 +4,26 @@
 
 - [Overview](Armored-Core-1997)
 - [Missions](AC1-Missions)
+- [Parts](AC1-Parts)
 - [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets)
 - [Human Plus](AC1-Human-Plus)
 - [Progression and Endings](AC1-Progression-and-Endings)
 - [Movement and Kaze](AC1-Movement-and-Kaze)
 - [PC Port Guide](AC1-PC-Port-Guide)
+
+### AC1 Parts
+
+- [Heads (10)](AC1-Parts#heads-10)
+- [Cores (3)](AC1-Parts#cores-3)
+- [Arms (16)](AC1-Parts#arms-16)
+- [Legs (24)](AC1-Parts#legs-24)
+- [Generators (7)](AC1-Parts#generators-7)
+- [FCS (8)](AC1-Parts#fcs-8)
+- [Optional Parts (11)](AC1-Parts#optional-parts-11)
+- [Boosters (6)](AC1-Parts#boosters-6)
+- [Back Units (34)](AC1-Parts#back-units-34)
+- [Right Arm Weapons (15)](AC1-Parts#right-arm-weapons-15)
+- [Left Arm Weapons (4)](AC1-Parts#left-arm-weapons-4)
 
 ### AC1 Missions
 

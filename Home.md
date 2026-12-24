@@ -15,7 +15,7 @@ Player reference for missions, hidden parts, [Human Plus](AC1-Human-Plus) mechan
 
 | Game | Summary |
 |---|---|
-| [Armored Core (1997)](Armored-Core-1997) | Guide hub covering the [Raven Test](AC1-Missions#raven-test), all 47 playable [missions](AC1-Missions), 11 [hidden parts](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [rankings and endings](AC1-Progression-and-Endings), and the [PC port](AC1-PC-Port-Guide). |
+| [Armored Core (1997)](Armored-Core-1997) | Guide hub covering the [Raven Test](AC1-Missions#raven-test), all 47 playable [missions](AC1-Missions), [138 parts](AC1-Parts), 11 [hidden parts](AC1-Hidden-Parts-and-Secrets), [Human Plus](AC1-Human-Plus), [rankings and endings](AC1-Progression-and-Endings), and the [PC port](AC1-PC-Port-Guide). |
 
 ---
 
@@ -25,6 +25,7 @@ Player reference for missions, hidden parts, [Human Plus](AC1-Human-Plus) mechan
 |---|---|
 | [Armored Core (1997)](Armored-Core-1997) | Overview, quick facts, and directory of all guides. |
 | [Missions](AC1-Missions) | Complete campaign list sorted by play order, with employers, locations, payouts, route branches, and unlock notes. |
+| [Parts](AC1-Parts) | All 138 obtainable parts across 11 categories, with per-part subpages covering verbatim shop lore, stats, acquisition, and Kaze viability. |
 | [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets) | All 11 hidden field-pickup parts, 3 mission-clear rewards, 7 shop unlocks, secret button combos, and special callsigns. |
 | [Human Plus](AC1-Human-Plus) | How to trigger the debt reset, enhancement levels, pilot rename override, and the PC port *Struggler* toggle. |
 | [Progression and Endings](AC1-Progression-and-Endings) | All 15 ranked Ravens, Murakumo vs. Chrome route split, completion percentage, Free Play unlock, cutscenes, and Versus mode. |
