@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Retake Air Cleaner*, p
 - **Payout:** Pays 0 C up front and 46,000 C upon completion (46,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+900` ranking points.<sup>[&#91;1&#93;](#references)</sup>
 - **Route exclusivity:** Only appears on the **Murakumo** branch (campaign window 26 and later).<sup>[&#91;3&#93;](#references)</sup>
-- **Hidden part — [WX-S800-GF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Dual Missile):** Move ahead and left (at your 11, ~`6,055` units horizontally) from the entry corridor and boost up `1,250` units into the upper ventilation duct level. Inside the narrow upper duct stacked directly above the mid-level and lower ducts. Coordinates: `(6829, -3125, -2513)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [WX-S800-GF](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Back Dual Missile):** Located in the east-central upper ventilation duct: head southwest from the entry corridor (at your 11 when spawned, ~`6,055` units horizontally) and boost up `1,250` units into the upper duct level. Inside the narrow upper duct stacked directly above the mid-level and lower ducts. Coordinates: `(6829, -3125, -2513)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 

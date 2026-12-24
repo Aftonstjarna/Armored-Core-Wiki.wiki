@@ -43,7 +43,7 @@ Retail mission briefing, payout details, and unlocks for *Kill "Struggle" Leader
 - **Payout:** Pays 18,000 C up front and 20,000 C upon completion (38,000 C total) before repair and ammo deductions.<sup>[&#91;1&#93;](#references)</sup>
 - **Ranking points:** Clearing awards `+700` ranking points.<sup>[&#91;1&#93;](#references)</sup>
 - **Route exclusivity:** Only appears on the **Chrome** branch (campaign window 26 and later).<sup>[&#91;3&#93;](#references)</sup>
-- **Hidden part — [LS-99-MOONLIGHT](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Left Arm Laser Blade):** Push ahead and slightly right (at your 12, ~`29,010` units horizontally) through the Ruins of Vaella and descend `39,521` units to the deepest bottom level of the ruins. Inside a narrow bottom-level side alcove/corridor, resting on a small pedestal. Coordinates: `(-17356, 31800, 10749)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
+- **Hidden part — [LS-99-MOONLIGHT](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) (Left Arm Laser Blade):** Located in the northwest section of the deepest bottom level of the Ruins of Vaella: push north (at your 12, slightly right, ~`29,010` units horizontally) and descend `39,521` units to the bottom level. Inside a narrow bottom-level side alcove/corridor, resting on a small pedestal. Coordinates: `(-17356, 31800, 10749)`. The mission continues normally after pickup, and selling the part moves it into shop stock.<sup>[&#91;2&#93;](#references)</sup>
 
 ---
 
