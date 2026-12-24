@@ -2,10 +2,11 @@
 
 # Armored Core (1997) — PC Port Guide
 
-User guide for `armored-core-pc`, covering setup, controls, settings, saves, custom media, LAN VS, cheats, and offline achievements.<sup>[&#91;1&#93;](#references)</sup>
+User guide for [`armored-core-pc`](https://github.com/Aftonstjarna/Armored-Core-PC), covering setup, controls, settings, saves, custom media, LAN VS, cheats, and offline achievements.<sup>[&#91;1&#93;](#references)</sup>
 
 | At a Glance | Details |
 |---|---|
+| **Repository** | [Aftonstjarna/Armored-Core-PC](https://github.com/Aftonstjarna/Armored-Core-PC) |
 | **Reference Game** | *Armored Core* (1997) USA |
 | **Platform Layer** | Native SDL3, Vulkan GPU / Software HD renderer |
 | **Framerate Modes** | `Original` / `30` / `60` / `120` / `Unlocked` (22 Hz retail simulation rate) |
@@ -19,7 +20,7 @@ User guide for `armored-core-pc`, covering setup, controls, settings, saves, cus
 
 ## Setup and Disc Assets
 
-Extract assets from a retail USA *Armored Core* disc image with `extract_rom.py`, and pass `--assets DIR` if you store the extracted files outside the default folder.<sup>[&#91;8&#93;](#references)</sup>
+Download or build the port from [Aftonstjarna/Armored-Core-PC](https://github.com/Aftonstjarna/Armored-Core-PC). Extract assets from a retail USA *Armored Core* disc image with `extract_rom.py`, and pass `--assets DIR` if you store the extracted files outside the default folder.<sup>[&#91;8&#93;](#references)</sup>
 
 ### Portable Mode
 
@@ -297,7 +298,7 @@ Stored in `achievements/slot<N>_BASCUS-94182<L>.txt` (per-save) and `achievement
 
 1. `armored-core-pc` `host/config.h` and `host/config.c` (all INI sections, defaults, ranges, and settings menu mapping).
 2. `host/card.c` (virtual memory card dirs and `.mcd`/`.gme`/`.vmp` auto-import).
-3. `host/input.c` and `games/ac1/src/main/ovl_stub.c:575-590` (presets, keyboard defaults, proportional stick scaling).
+3. `host/input.c` and `games/ac1/src/main/ovl_stub.c:601-616` (`Ac1_ApplyControlPreset`, keyboard defaults, proportional stick scaling).
 4. `host/music.c:30-48` (17 XA-slot OST title mappings) and `host/cutscene.c` (`.STR` stem matching).
 5. `host/sio_lan.h` and `host/sio_lan.c` (TCP serial-link LAN VS, default port `19970`).
 6. `host/cheats.c` (cheat flags, session achievement lockout, VS/LAN guard).
@@ -308,6 +309,7 @@ Stored in `achievements/slot<N>_BASCUS-94182<L>.txt` (per-save) and `achievement
 
 ## See also
 
+- [Aftonstjarna/Armored-Core-PC](https://github.com/Aftonstjarna/Armored-Core-PC) — PC port repository
 - [Armored Core (1997)](Armored-Core-1997) — AC1 guide hub
 - [Human Plus](AC1-Human-Plus#pc-port-toggle-and-struggler-challenge) — How *Disable Human+* and *Struggler* work
 - [Progression and Endings](AC1-Progression-and-Endings) — Retail completion percentage vs. PC port achievements
