@@ -86,7 +86,7 @@ The disc includes 9 full-motion videos covering the alternating title openings, 
 *Armored Core* (1997) supports two 2-player Versus modes, both with **5 stages** (`VS STAGE`) and a configurable timer (`VS TIME LIMIT`):<sup>[&#91;6&#93;](#references)</sup>
 
 - **Split-Screen VS:** Local two-player combat on one screen.
-- **Link / LAN VS:** Head-to-head combat over PlayStation Link Cable on console, or over TCP in `armored-core-pc`. See [LAN Versus Play](AC1-PC-Port-Guide#lan-versus-play).
+- **Link / LAN VS:** Head-to-head combat over PlayStation Link Cable on console, or over UDP rollback (`ROLLBACK` / `RB-FAST`) or TCP lockstep (`ORIGINAL`) in `armored-core-pc`. See [LAN Versus Play](AC1-PC-Port-Guide#lan-versus-play).
 
 ---
 

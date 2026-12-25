@@ -6,7 +6,7 @@ Player reference for missions, hidden parts, [Human Plus](AC1-Human-Plus) mechan
 |---|---|
 | **Series** | *Armored Core* (PlayStation era) |
 | **Games Covered** | [Armored Core (1997)](Armored-Core-1997) |
-| **PC Port** | `armored-core-pc` ([guide](AC1-PC-Port-Guide)) |
+| **PC Port** | `armored-core-pc` `v0.2.0` ([guide](AC1-PC-Port-Guide)) |
 | **Verification** | [Research](Research) |
 
 ---
@@ -30,7 +30,7 @@ Player reference for missions, hidden parts, [Human Plus](AC1-Human-Plus) mechan
 | [Human Plus](AC1-Human-Plus) | How to trigger the debt reset, enhancement levels, pilot rename override, and the PC port *Struggler* toggle. |
 | [Progression and Endings](AC1-Progression-and-Endings) | All 15 ranked Ravens, Murakumo vs. Chrome route split, completion percentage, Free Play unlock, cutscenes, and Versus mode. |
 | [Movement and Kaze](AC1-Movement-and-Kaze) | Frame root-motion startup physics, all 8-direction launch speeds, and the Kaze (風) stagger-break glitch across AC1 and ACPP. |
-| [PC Port Guide](AC1-PC-Port-Guide) | Setup, controls, in-game settings, memory card import, custom music and cutscenes, LAN VS, cheats, and all 27 achievements. |
+| [PC Port Guide](AC1-PC-Port-Guide) | `v0.2.0` setup, 360° analog controls, settings, garage emblem editor tools, saves, custom media, UDP rollback LAN VS, cheats, and 27 achievements. |
 
 ---
 

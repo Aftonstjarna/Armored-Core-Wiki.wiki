@@ -104,7 +104,7 @@ When a high-impact hit staggers the player, `func_8007DB98` sets `unk3C = 0x80`,
 
 - **Project Phantasma:** Core ID `3` (`XXA-S0`) is aliased to Core ID `0` (`XCA-00`) before the `D_800BC7B8` `CoreFit` lookup (`if (saved == 3) D_800342B4[0] = 0;`), so `XXA-S0 + AN-K1 + MW/HW Bipeds` loads `PA11.T` and `PA13.T` and triggers Kaze identically.<sup>[&#91;5&#93;](#references)</sup>
 - **Master of Arena:** The runtime engine keeps the same walk-to-skate `osc.a << 6` handoff (`func_8007FFF0`, `func_8008389C`, `func_800542D4` in `fdat209.c`). Kaze was removed by correcting the `mode 0x12` root-motion keyframes in the `PA*.T` data rather than changing the movement code.<sup>[&#91;6&#93;](#references)</sup>
-- **`armored-core-pc` analog controls:** With digital D-pad or `Original` controls, Kaze matches retail PlayStation (Frame 1 lunges Forward-Right). Under `AC_NATIVE` **Analog** stick input, `func_800766E0` keeps the `~76`-unit step magnitude from `PA11`/`PA13`/`PA27` but rotates it along the stick angle (`ratan2(left, fwd)`), so holding full back-right on the analog stick launches directly back-right at `~4890` speed instead of retail's forward-right hook.<sup>[&#91;7&#93;](#references)</sup>
+- **`armored-core-pc` analog controls:** With digital D-pad or `Original` controls, Kaze matches retail PlayStation (Frame 1 lunges Forward-Right). Under `AC_NATIVE` **Analog** stick input, `v0.2.0` adds an **`ANALOG MOVEMENT`** toggle (`analog_360` in `ovl_stub.c:570`): with **`360 DEG`** (`analog_360=1`, default), `func_800766E0` keeps the `~76`-unit step magnitude from `PA11`/`PA13`/`PA27` and rotates it along the stick angle (`ratan2(left, fwd)`), launching directly back-right at `~4890` speed; setting **`OG 8-WAY`** (`analog_360=0`) forces `out_analog = 0` so analog stick input reproduces retail's forward-right Kaze hook.<sup>[&#91;7&#93;](#references)</sup>
 
 ---
 
@@ -144,7 +144,7 @@ When a high-impact hit staggers the player, `func_8007DB98` sets `unk3C = 0x80`,
 4. `func_8007DB98` in `fdat202.c:20401-20407` and `func_8007B868` in `fdat202.c:19551-19562`.
 5. *Project Phantasma* decompilation `fdat201.c:28907-28932` (`D_800BC7B8`, Core `3` alias to `0`).
 6. *Master of Arena* decompilation `fdat206.c:29851-29875` (`D_800D4A64`) and `fdat209.c:1006-1060, 17605-17617, 19048-19086` (`func_800542D4`, `func_8007FFF0`, `func_8008389C`).
-7. `armored-core-pc` `games/ac1/src/fdat202/fdat202.c:17429-17448` (`AC_NATIVE` analog branch in `func_800766E0`).
+7. `armored-core-pc` `games/ac1/src/fdat202/fdat202.c:17442-17477` (`AC_NATIVE` analog branch in `func_800766E0`) and `games/ac1/src/main/ovl_stub.c:570` (`analog_360`).
 
 ---
 

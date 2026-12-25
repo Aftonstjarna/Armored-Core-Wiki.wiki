@@ -22,13 +22,15 @@ Every mission record, hidden part location, mechanic, and port setting in this w
 |---|---|---|
 | `host/config.h`, `host/config.c` | All `settings.ini` sections, keys, defaults, and ranges | [PC Port Guide](AC1-PC-Port-Guide) |
 | `host/achievements.c` | All 27 offline achievements, IDs, descriptions, unlock checks, `opt_disable_hp`, and `Struggler` tracking | [Human Plus](AC1-Human-Plus), [PC Port Guide](AC1-PC-Port-Guide) |
-| `host/card.c` | Virtual memory card directories (`slot0`, `slot1`) and `.mcd`/`.gme`/`.vmp` auto-import | [PC Port Guide](AC1-PC-Port-Guide) |
-| `host/input.c`, `games/ac1/src/main/ovl_stub.c` | Keyboard defaults, `Analog` and `Original` presets, proportional stick rescaling, deadzone and curve | [PC Port Guide](AC1-PC-Port-Guide) |
+| `host/card.c` | Playthrough-paged 99-slot save system and `.mcd` auto-import | [PC Port Guide](AC1-PC-Port-Guide) |
+| `host/input.c`, `games/ac1/src/main/ovl_stub.c` | Keyboard defaults, `Analog` and `Original` presets, radial deadzone, `analog_360`, and proportional stick rescaling | [PC Port Guide](AC1-PC-Port-Guide), [Movement and Kaze](AC1-Movement-and-Kaze) |
 | `host/music.c` | Companion/override music lookup and all 17 XA-slot OST title mappings | [PC Port Guide](AC1-PC-Port-Guide) |
 | `host/cutscene.c` | Companion/override cutscene lookup and `.STR` stem matching | [PC Port Guide](AC1-PC-Port-Guide) |
 | `host/cheats.c` | Single-player cheat flags, session achievement lockout, and VS/LAN guard | [PC Port Guide](AC1-PC-Port-Guide) |
-| `host/sio_lan.h`, `host/sio_lan.c` | TCP serial-link LAN VS host/join defaults and port `19970` | [PC Port Guide](AC1-PC-Port-Guide) |
-| `host/host.c` | Command-line flags and usage | [PC Port Guide](AC1-PC-Port-Guide) |
+| `host/sio_lan.h`, `host/sio_lan.c` | TCP sideband / lockstep LAN VS transport and port `19970` | [PC Port Guide](AC1-PC-Port-Guide) |
+| `host/rollback.h`, `host/rollback.c` | UDP rollback netcode, wire v2 quantized analog packets, `AUTO` input delay, and `F3` netgraph telemetry | [PC Port Guide](AC1-PC-Port-Guide) |
+| `host/emblem/*`, `docs/EMBLEM_TOOLS.md` | Garage emblem editor tools, `[Garage]` toggles, disc sample loading, and PNG save/import | [PC Port Guide](AC1-PC-Port-Guide) |
+| `host/host.c`, `CHANGELOG.md` | Command-line flags, usage, and `v0.1.0`–`v0.2.0` release notes | [PC Port Guide](AC1-PC-Port-Guide) |
 
 ## Indexed Pages
 

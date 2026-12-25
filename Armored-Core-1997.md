@@ -11,7 +11,7 @@ Player reference for the original PlayStation *Armored Core* (1997) and the nati
 | **AC Parts** | [138 obtainable parts](AC1-Parts) (11 [hidden pickups](AC1-Hidden-Parts-and-Secrets), 3 clear rewards, 7 milestone shop unlocks) |
 | **Ranked Ravens** | 15 listed in the [ranking table](AC1-Progression-and-Endings#raven-rankings); 5 defeatable in campaign |
 | **Completion** | 63 tracked items on PlayStation; 27 offline [achievements](AC1-PC-Port-Guide#in-game-achievements-27) in the PC port |
-| **PC Port** | `armored-core-pc` (SDL3, Vulkan GPU / Software HD) |
+| **PC Port** | `armored-core-pc` `v0.2.0` (Linux/Windows, SDL3, Vulkan GPU / Software HD) |
 
 **Contents:** [Guide Directory](#guide-directory) · [Quick Facts](#quick-facts) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
@@ -27,7 +27,7 @@ Player reference for the original PlayStation *Armored Core* (1997) and the nati
 | [Human Plus](AC1-Human-Plus) | The `-50,000 C` debt reset, what resets versus persists, enhancement tiers, pilot rename override, and the PC port toggle. |
 | [Progression and Endings](AC1-Progression-and-Endings) | All 15 ranked Ravens, Murakumo vs. Chrome route split, completion percentage, Free Play and Overweight AC unlocks, cutscenes, and Versus mode. |
 | [Movement and Kaze](AC1-Movement-and-Kaze) | Frame root-motion startup physics, directional launch speeds across all 72 `PA*.T` archives, and the Kaze (風) stagger-break glitch. |
-| [PC Port Guide](AC1-PC-Port-Guide) | Setup, controls and presets, in-game settings, memory card import, custom music and cutscenes, LAN VS, cheats, and all 27 achievements. |
+| [PC Port Guide](AC1-PC-Port-Guide) | `v0.2.0` setup, 360° analog controls, settings, garage emblem editor tools, saves, custom media, UDP rollback LAN VS, cheats, and 27 achievements. |
 
 ---
 
