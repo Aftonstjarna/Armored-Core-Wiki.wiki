@@ -8,11 +8,12 @@ Back Unit part (`DUAL MISSILE`) in *Armored Core* (1997).<sup>[&#91;1&#93;](#ref
 |---|---|
 | **Category** | [Back Units](AC1-Parts#back-units-34) |
 | **Type** | `DUAL MISSILE` |
+| **Firing Angle** | 0.0° / +19.9° / +36.3° pitch, 0.0° / 11.7° out / 30.7° out yaw |
 | **Price** | 90,900 C |
 | **Acquisition** | Hidden field pickup in [Retake Air Cleaner](AC1-Mission-40-Retake-Air-Cleaner) *(Murakumo)* |
 | **Kaze Viability** | Compatible (does not affect `CoreFit` / `PA*.T`) |
 
-**Contents:** [Lore](#lore) · [Stats](#stats) · [Acquisition](#acquisition) · [Kaze Viability](#kaze-viability) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Lore](#lore) · [Stats](#stats) · [Firing Angle](#firing-angle-and-trajectory) · [Acquisition](#acquisition) · [Kaze Viability](#kaze-viability) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -47,6 +48,23 @@ This back unit occupies **both** back-weapon slots when equipped.
 
 ---
 
+## Firing Angle and Trajectory
+
+| Property | Value |
+|---|---:|
+| Missiles per Lock | `6 (3/side)` |
+| Base Launch Pitch | `0.0° / +19.9° / +36.3°` |
+| Base Launch Yaw | `0.0° / 11.7° out / 30.7° out` |
+| Random Spread (Pitch / Yaw) | `0.0° / 0.0°` |
+| Target Lead at Launch | `1/4` of target relative angle (`m->rel >> 2`); launcher does not tilt with camera look |
+| Unguided Coast | `1` tick (`+8`/tick gravity before homing) |
+| Homing Turn Rate / Max Speed | `8.8°/t · 320` |
+| Homing Duration / Lifetime | `80` / `100` ticks |
+
+Fires 3 missiles per shoulder (`6` per lock) in a forward-to-outward fan (`0.0°`, `+19.9°`, `+36.3°` pitch; `0.0°`, `11.7°`, `30.7°` outward yaw) with zero random spread.
+
+---
+
 ## Acquisition
 
 - **Source:** Hidden field pickup in [Retake Air Cleaner](AC1-Mission-40-Retake-Air-Cleaner) *(Murakumo)* (Campaign Window `32`).
@@ -72,6 +90,9 @@ This back unit occupies **both** back-weapon slots when equipped.
 | Shop Description Line | `MIS.T[0x331]` line `125` |
 | Initial Owned / Shop Stock | `0` / `0` (`D_800B70D4` / `D_800B7174`) |
 | Hidden Pickup Event | `FDAT_086`, `cmd=7`, pos `(6829, -3125, -2513)` |
+| Missile `WeaponRow` | `D_8008E610[3]` (`kind=1`, `delay=1`, `n=(3,3)`, `spreadX=0`, `spreadY=0`) |
+| Missile `HomingKind` | `D_8009019C[1]` (`turn=100`, `speed=320`, `cone=1024`, `home_end=80`, `life=100`) |
+| TMD Barrel Vector(s) | `(0, 0, 100)`, `(-19, -34, 92)`, `(-41, -59, 69)` (`PA00.T[0x8C]` slot `4`) |
 
 ---
 
@@ -80,6 +101,7 @@ This back unit occupies **both** back-weapon slots when equipped.
 1. Retail stats in `FDAT_201.BIN` (`D_800BA3F4`, `func_80090E88` display logic in `fdat201.c:24717-25138`); shop text in `GG/MS/MIS.T` subfile `0x331` (`func_80093C3C` in `fdat201.c:25196-25231`); optional-part descriptions in `D_800B8A30` (`fdat201.c:20674-20689`).
 2. Initial owned/shop arrays `D_800B70D4` / `D_800B7174`, `k_hidden`, mission-clear rewards, and 11/21-mission shop unlocks in `fdat201.c`. See [Hidden Parts and Secrets](AC1-Hidden-Parts-and-Secrets).
 3. `CoreFit` table (`D_800BCFD8`), weight/booster formulas (`func_8009C964` in `fdat201.c:28286-28436`), and retail `GG/P0/PA00.T`–`GG/P3/PA71.T` walk-start data. See [Movement and Kaze](AC1-Movement-and-Kaze).
+4. Missile launch angles, spread, and homing physics in `FDAT_202.BIN` (`func_8007CD74`, `func_8007D068`, `func_80084314`, `D_8008E610`, `D_8009019C`) and weapon TMD muzzle attachment pairs in `GG/P0/PA00.T`–`GG/P3/PA71.T` (`func_80055A24`). See [Missile Firing Angles](AC1-Parts#missile-firing-angles-15).
 
 ---
 

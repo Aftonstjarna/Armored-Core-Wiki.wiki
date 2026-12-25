@@ -9,9 +9,9 @@ Complete catalog of all 138 obtainable parts in *Armored Core* (1997), with reta
 | **Obtainable Parts** | 138 across 11 categories (9 unobtainable internal slots excluded) |
 | **Acquisition Split** | 11 starting · 106 initial Shop · 7 milestone Shop unlocks · 3 mission rewards · 11 [hidden pickups](AC1-Hidden-Parts-and-Secrets) |
 | **Kaze (風) Frames** | `PA11.T` (`XCA-00` + `AN-K1` + MW Biped), `PA13.T` (`XCA-00` + `AN-K1` + HW Biped), `PA27.T` (`XCH-01` + `AN-K1` + HW Biped) |
-| **Per-Part Pages** | Each row links to a subpage with verbatim shop lore, full stats, acquisition, Kaze notes, and slot IDs |
+| **Per-Part Pages** | Each row links to a subpage with verbatim shop lore, full stats, missile firing angles, acquisition, Kaze notes, and slot IDs |
 
-**Contents:** [Heads](#heads-10) · [Cores](#cores-3) · [Arms](#arms-16) · [Legs](#legs-24) · [Generators](#generators-7) · [FCS](#fcs-8) · [Optional Parts](#optional-parts-11) · [Boosters](#boosters-6) · [Back Units](#back-units-34) · [Right Arm Weapons](#right-arm-weapons-15) · [Left Arm Weapons](#left-arm-weapons-4) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Heads](#heads-10) · [Cores](#cores-3) · [Arms](#arms-16) · [Legs](#legs-24) · [Generators](#generators-7) · [FCS](#fcs-8) · [Optional Parts](#optional-parts-11) · [Boosters](#boosters-6) · [Back Units](#back-units-34) · [Right Arm Weapons](#right-arm-weapons-15) · [Left Arm Weapons](#left-arm-weapons-4) · [Missile Firing Angles](#missile-firing-angles-15) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -158,6 +158,8 @@ Complete catalog of all 138 obtainable parts in *Armored Core* (1997), with reta
 
 ## Back Units (34)
 
+For launch pitch, yaw, spread, and homing turn rates across all missile pods and weapon arms, see [Missile Firing Angles](#missile-firing-angles-15).
+
 | Part | Type | Price | Weight | EN Drain | Power / Range | Ammo / Radar | Acquisition | Kaze |
 |---|---|---:|---:|---:|---|---|---|---|
 | [WM-S40/1](AC1-Part-WM-S40-1) | `SMALL MISSILE` | 18,700 C | 245 | 245 | 830 / 9000 | 40 (SOLID) | Starting + Shop (`1`) | Compatible |
@@ -230,6 +232,32 @@ Complete catalog of all 138 obtainable parts in *Armored Core* (1997), with reta
 
 ---
 
+## Missile Firing Angles (15)
+
+- Base launch angles come from each weapon's 3D TMD muzzle vertex pair in `PA00.T`–`PA71.T` (`func_80055A24`, identical across all builds); `XCS-9900` adds a hardcoded `+0xC0` (`+16.875°`) pitch override in `func_8007CD74`.
+- Missile launchers do **not** tilt with camera look (`a->motion.unk12` is zeroed in `func_8007D068`). Launch orientation adds `1/4` of the target's relative angle (`m->rel >> 2`) plus random spread from `D_8008E610`.
+- Every missile coasts unguided for `1` tick (`2` ticks on `WM-L201`) with `+8`/tick gravity before `D_8009019C` homing begins (`7.9°–9.7°/tick`). Steep launchers easily clip low ceilings and overshoot targets at close range.
+
+| Part | Mount | Type | Missiles / Lock | Launch Pitch | Launch Yaw | Random Spread (P/Y) | Homing Turn / Speed | Notes |
+|---|---|---|---|---|---|---|---|---|
+| [WM-S40/1](AC1-Part-WM-S40-1) | Back (Single) | `SMALL MISSILE` | 1 | `+53.5°` | `0.0°` | `±13.2° / ±26.4°` | `9.7°/t · 350` | Steep upward; watch ceilings |
+| [WM-S40/2](AC1-Part-WM-S40-2) | Back (Single) | `SMALL MISSILE` | 1 | `+54.0°` | `0.0°` | `±13.2° / ±26.4°` | `9.7°/t · 350` | Steep upward; watch ceilings |
+| [WM-S60/4](AC1-Part-WM-S60-4) | Back (Single) | `SMALL MISSILE` | 1 | `+45.5°` | `0.0°` | `±13.2° / ±26.4°` | `9.7°/t · 350` | 45° diagonal launch |
+| [WM-S60/6](AC1-Part-WM-S60-6) | Back (Single) | `SMALL MISSILE` | 1 | `+90.0°` | `0.0°` | `±13.2° / ±26.4°` | `9.7°/t · 350` | Vertical launch; clips low ceilings |
+| [WM-MVG404](AC1-Part-WM-MVG404) | Back (Single) | `MISSILE` | 1 | `+53.8°` | `0.0°` | `±12.7° / ±25.4°` | `8.8°/t · 320` | Steep upward; watch ceilings |
+| [WM-MVG802](AC1-Part-WM-MVG802) | Back (Single) | `MISSILE` | 1 | `+54.0°` | `0.0°` | `±12.7° / ±25.4°` | `8.8°/t · 320` | Steep upward; watch ceilings |
+| [WM-L201](AC1-Part-WM-L201) | Back (Single) | `LARGE MISSILE` | 1 | `+45.0°` | `0.0°` | `±11.3° / ±22.5°` | `7.9°/t · 300` | 2-tick coast before homing |
+| [WM-X201](AC1-Part-WM-X201) | Back (Single) | `MULTI MISSILE` | 1 → 4 | `+45.3°` | `0.0°` | `±11.3° / ±22.5°` | `7.9°/t → 9.7°/t · 300 → 350` | Splits into 4 at t=7 |
+| [WM-P4001](AC1-Part-WM-P4001) | Back (Single) | `DUAL MISSILE` | 2 | `+59.3° / +59.5°` | `36.4° out / 35.9° in` | `0.0° / 0.0°` | `9.7°/t · 350` | Side-curving dual launch |
+| [WM-PS-2](AC1-Part-WM-PS-2) | Back (Single) | `TRIPLE MISSILE` | 3 | `+46.3° / +65.1° / +78.9°` | `0.0° / 0.0° / 0.0°` | `0.0° / 0.0°` | `9.7°/t · 350` | Upward fan; long range / low-angle targets |
+| [WX-S800/2](AC1-Part-WX-S800-2) | Back (Dual) | `DUAL MISSILE` | 2 (1/side) | `0.0°` | `0.0°` | `0.0° / 0.0°` | `9.7°/t · 350` | Straight forward; safe indoors |
+| [WX-S800-GF](AC1-Part-WX-S800-GF) | Back (Dual) | `DUAL MISSILE` | 6 (3/side) | `0.0° / +19.9° / +36.3°` | `0.0° / 11.7° out / 30.7° out` | `0.0° / 0.0°` | `8.8°/t · 320` | 6/lock forward-outward fan |
+| [XCS-9900](AC1-Part-XCS-9900) | Back (Dual) | `MULTI MISSILE` | 2 → 8 (1/side) | `+16.9°` | `0.0°` | `0.0° / 0.0°` | `7.9°/t → 9.7°/t · 300 → 350` | 0° barrel +16.9° override; splits at t=7 |
+| [AW-30/3](AC1-Part-AW-30-3) | Weapon Arm | `DUAL MISSILE` | 2 (1/arm) | `0.0°` | `0.0°` | `0.0° / 0.0°` | `9.7°/t · 350` | Straight forward; safe indoors |
+| [AW-S60/2](AC1-Part-AW-S60-2) | Weapon Arm | `DUAL MISSILE` | 2 (1/arm) | `0.0°` | `0.0°` | `0.0° / 0.0°` | `9.7°/t · 350` | Straight forward; safe indoors |
+
+---
+
 ## Technical Data
 
 | Category | Internal Slots | Stat Table | VRAM Address | Stride | Obtainable |
@@ -252,7 +280,7 @@ Excluded unobtainable internal slots: `0x24`, `0x26`, `0x29`, `0x2C`, `0x31`, `0
 
 ## References
 
-1. Retail part stat tables `D_800B91F4`–`D_800BB540`, initial owned/shop arrays `D_800B70D4` / `D_800B7174`, optional descriptions `D_800B8A30`, and `func_80090E88` shop display logic in `FDAT_201.BIN` / `fdat201.c`. Shop descriptions read from `GG/MS/MIS.T` subfile `0x331` (`func_80093C3C` in `fdat201.c:25196-25231`). `CoreFit` (`D_800BCFD8`) and booster speed-cap math (`func_8009C964` in `fdat201.c:28286-28436`) paired with `GG/P0/PA00.T`–`GG/P3/PA71.T`.
+1. Retail part stat tables `D_800B91F4`–`D_800BB540`, initial owned/shop arrays `D_800B70D4` / `D_800B7174`, optional descriptions `D_800B8A30`, and `func_80090E88` shop display logic in `FDAT_201.BIN` / `fdat201.c`. Shop descriptions read from `GG/MS/MIS.T` subfile `0x331` (`func_80093C3C` in `fdat201.c:25196-25231`). `CoreFit` (`D_800BCFD8`) and booster speed-cap math (`func_8009C964` in `fdat201.c:28286-28436`) paired with `GG/P0/PA00.T`–`GG/P3/PA71.T`. Missile launch angles, spread, and homing data from `FDAT_202.BIN` (`func_8007CD74`, `func_8007D068`, `func_80084314`, `D_8008E610`, `D_8009019C`) and weapon TMD muzzle attachment pairs in `GG/P0/PA00.T`–`GG/P3/PA71.T` (`func_80055A24`).
 
 ---
 
