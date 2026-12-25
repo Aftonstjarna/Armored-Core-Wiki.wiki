@@ -12,7 +12,7 @@ How frame-specific root-motion animations control ground startup and initial boo
 | **ACPP and MoA** | `XXA-S0` inherits `XCA-00` (`PA11.T` / `PA13.T`) in *Project Phantasma*; fixed in *Master of Arena* animation data |
 | **Kaze Trigger** | Back-Right + Boost (`↓ + R1 + Boost`) from standing or stagger recovery — `1`-frame startup and `4788`–`4890` initial boost speed |
 
-**Contents:** [Frame Root Motion vs. Center of Mass](#frame-root-motion-vs-center-of-mass) · [Startup Delay and Launch Speed by Frame](#startup-delay-and-launch-speed-by-frame) · [Kaze Glitch](#kaze-glitch) · [Breaking Stagger Chains](#breaking-stagger-chains) · [Project Phantasma, Master of Arena, and PC Port](#project-phantasma-master-of-arena-and-pc-port) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Frame Root Motion vs. Center of Mass](#frame-root-motion-vs-center-of-mass) · [Startup Delay and Launch Speed by Frame](#startup-delay-and-launch-speed-by-frame) · [Kaze Glitch](#kaze-glitch) · [Breaking Stagger Chains](#breaking-stagger-chains) · [Project Phantasma, Master of Arena, and PC Port](#project-phantasma-master-of-arena-and-pc-port) · [Technical Data](#technical-data) · [Acknowledgments](#acknowledgments) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -133,6 +133,12 @@ When a high-impact hit staggers the player, `func_8007DB98` sets `unk3C = 0x80`,
 | `unk208`–`unk212` setup | `unk210 = unk25D * 14`, `unk212 = unk25E * 140` | `fdat202.c:20716-20721` |
 | ACPP `D_800BC7B8` | Aliases Core ID `3` (`XXA-S0`) to `0` (`XCA-00`) | ACPP `fdat201.c:28907-28932` |
 | MoA `D_800D4A64` / `func_8007FFF0` | Same `osc.a << 6` handoff (`func_8008389C`, `func_800542D4`) | MoA `fdat206.c:29851-29875`, `fdat209.c:1006-1060, 17605-17617, 19048-19086` |
+
+---
+
+## Acknowledgments
+
+Thanks to **Jeher** (`@totallynotacricket`) from the Armored Core Discord for pointing out the Kaze (風) mechanic and its role in breaking stagger chains, which prompted this breakdown and retail archive verification.
 
 ---
 
