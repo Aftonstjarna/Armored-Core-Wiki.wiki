@@ -99,16 +99,16 @@ World coordinates use `(X, Y, Z)` with **`-Y` up** (more negative `Y` means high
 
 | Mission | Spawn (`-Y` up) | Key Destination / Return Point(s) | Condition |
 |---|---|---|---|
-| [Destroy Fuel Depot](AC1-Mission-14-Destroy-Fuel-Depot#objective-coordinates) | `(0, 0, -15000)` | `(0, 0, -14000)` | Return after destroying all tanks (`AREA[208]`) |
-| [Secret Factory Recon](AC1-Mission-17-Secret-Factory-Recon#objective-coordinates) | `(3000, -5400, -8750)` | `(7500, -500, 7500)` | Reach entrance and destroy lock (`AREA[254]`) |
-| [Recover Capsules](AC1-Mission-25-Recover-Capsules#objective-coordinates) | `(351, -8180, 0)` | `(-15137, 26750, -6563)` | Reach and activate capsules (`OBJ[0]`) |
-| [Remove Base Occupants](AC1-Mission-34-Remove-Base-Occupants#objective-coordinates) | `(-11000, 1500, -26366)` | `(-21875, 750, -5000)` | Reach escape exit (`AREA[168]`) |
-| [Stop Gas Exposure](AC1-Mission-35-Stop-Gas-Exposure#objective-coordinates) | `(2805, -48, -3301)` | 5 panels; exits `(5000, 0, 0)` / `(-2500, 0, 0)` | Plant 5 devices, then return to either exit (`AREA[0]` / `AREA[3]`) |
-| [Destroy Space Catapult](AC1-Mission-37-Destroy-Space-Catapult#objective-coordinates) | `(0, 2500, 12000)` | Trigger `(3750, 2500, 3125)`; airlock `(-1, 2500, 12874)` | Reach catapult (`AREA[119]`), return within `180 s` (`AREA[204]`) |
-| [Capture Space Station](AC1-Mission-39-Capture-Space-Station#objective-coordinates) | `(2, 2500, 12000)` | Pickup `(-438, -438, 12940)`; delivery `(5000, 2500, -6875)` | Collect materiel (`OBJ[10]`), deliver to catapult (`AREA[144]`) |
-| [Destroy Base Generator](AC1-Mission-41-Destroy-Base-Generator#objective-coordinates) | `(-10, 0, -695)` | Cores `(18749, 1250, 19061)`; exit `(0, 0, 0)` | Destroy cores (`AREA[252..255]`), return within `120 s` (`AREA[0]`) |
-| [Mop Up Chrome Remnants](AC1-Mission-45-Mop-Up-Chrome-Remnants#objective-coordinates) | `(0, 0, 10797)` | Deep `(-16250, 11874, -2500)`; return `(0, 625, 5000)` | Enter deep chamber (`AREA[110..133]`), return for ambush (`AREA[297]`) |
-| [Destruction of Ravens](AC1-Mission-47-Destruction-of-Ravens#objective-coordinates) | `(12729, 20252, 118)` | `(12749, -21123, -6428)` | Ascend shaft to core chamber (`AREA[52]`) |
+| [Destroy Fuel Depot](AC1-Mission-14-Destroy-Fuel-Depot#objective-coordinates) | `(0, 0, -15000)` | `(0, 0, -14000)` | Return after destroying all tanks |
+| [Secret Factory Recon](AC1-Mission-17-Secret-Factory-Recon#objective-coordinates) | `(3000, -5400, -8750)` | `(7500, -500, 7500)` | Reach entrance and destroy lock |
+| [Recover Capsules](AC1-Mission-25-Recover-Capsules#objective-coordinates) | `(351, -8180, 0)` | `(-15137, 26750, -6563)` | Reach and activate capsules |
+| [Remove Base Occupants](AC1-Mission-34-Remove-Base-Occupants#objective-coordinates) | `(-11000, 1500, -26366)` | `(-21875, 750, -5000)` | Reach escape exit |
+| [Stop Gas Exposure](AC1-Mission-35-Stop-Gas-Exposure#objective-coordinates) | `(2805, -48, -3301)` | 5 panels; exits `(5000, 0, 0)` / `(-2500, 0, 0)` | Plant 5 devices, then return to either exit |
+| [Destroy Space Catapult](AC1-Mission-37-Destroy-Space-Catapult#objective-coordinates) | `(0, 2500, 12000)` | Trigger `(3750, 2500, 3125)`; airlock `(-1, 2500, 12874)` | Reach catapult, then return within `180 s` |
+| [Capture Space Station](AC1-Mission-39-Capture-Space-Station#objective-coordinates) | `(2, 2500, 12000)` | Pickup `(-438, -438, 12940)`; delivery `(5000, 2500, -6875)` | Collect materiel, then deliver to catapult |
+| [Destroy Base Generator](AC1-Mission-41-Destroy-Base-Generator#objective-coordinates) | `(-10, 0, -695)` | Cores `(18749, 1250, 19061)`; exit `(0, 0, 0)` | Destroy all 4 cores, then return within `120 s` |
+| [Mop Up Chrome Remnants](AC1-Mission-45-Mop-Up-Chrome-Remnants#objective-coordinates) | `(0, 0, 10797)` | Deep `(-16250, 11874, -2500)`; return `(0, 625, 5000)` | Enter deep chamber, then return for ambush |
+| [Destruction of Ravens](AC1-Mission-47-Destruction-of-Ravens#objective-coordinates) | `(12729, 20252, 118)` | `(12749, -21123, -6428)` | Ascend shaft to core chamber |
 
 ---
 

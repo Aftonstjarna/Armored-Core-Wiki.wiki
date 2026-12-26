@@ -49,13 +49,13 @@ Retail mission briefing, payout details, and unlocks for *Destroy Base Generator
 
 ## Objective Coordinates
 
-Destroy the 4 base generator cores (`AREA[252..255]` inside `AREA[251]`, `cmd=9, b=1`), which starts a `120`-second (`0xA50`-tick) escape countdown, then return to the base entrance (`AREA[0]`, `cmd=9, b=0` → stops the timer and clears the mission).<sup>[&#91;3&#93;](#references)</sup>
+Destroy the 4 base generator cores, which starts a 120-second escape countdown, then return to the base entrance to clear the mission.<sup>[&#91;3&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(-10, 0, -695)` | `yaw 180°` (base entrance) |
-| Base Generator Room (`AREA[251]` / cores `AREA[252..255]`) | `(18749, 1250, 19061)` | Core box `(18124, 625, 18436)` to `(19374, 1250, 19686)`; ~`27,243` units northeast of spawn, `1,250` units lower; destroying cores starts `120 s` countdown (`b=1`) |
-| Escape Entrance (`AREA[0]`) | `(0, 0, 0)` *(center `(0, -500, 0)`)* | Trigger box `(-1250, -1000, -1250)` to `(1250, 0, 1250)`; `695` units north of spawn; clears once countdown is active (`b=0`) |
+| Base Generator Room | `(18749, 1250, 19061)` | Core area `(18124, 625, 18436)` to `(19374, 1250, 19686)`; ~`27,243` units northeast of spawn, `1,250` units lower; destroying all 4 cores starts the `120 s` countdown |
+| Escape Entrance | `(0, 0, 0)` *(center `(0, -500, 0)`)* | Trigger zone `(-1250, -1000, -1250)` to `(1250, 0, 1250)`; `695` units north of spawn; clears once the countdown is active |
 
 ---
 

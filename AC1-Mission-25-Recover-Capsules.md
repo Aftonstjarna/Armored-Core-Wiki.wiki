@@ -49,12 +49,12 @@ Retail mission briefing, payout details, and unlocks for *Recover Capsules*, par
 
 ## Objective Coordinates
 
-Descend through the abandoned Human Plus facility and reach/activate the capsules in the deepest chamber (`OBJ[0]`, `cmd=9, b=9999` → `func_801C586C` clears the mission).<sup>[&#91;2&#93;](#references)</sup>
+Descend through the abandoned Human Plus facility and reach/activate the capsules in the deepest chamber to clear the mission.<sup>[&#91;2&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(351, -8180, 0)` | `yaw 90°` (upper facility entry) |
-| Capsules (`OBJ[0]`) | `(-15137, 26750, -6563)` | Deepest room; ~`16,821` units west-southwest horizontally, `34,930` units below spawn; activating clears immediately |
+| Capsules | `(-15137, 26750, -6563)` | Deepest room; ~`16,821` units west-southwest horizontally, `34,930` units below spawn; activating clears immediately |
 
 ---
 

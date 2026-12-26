@@ -37,12 +37,12 @@ Final mission continuation in *Armored Core* (1997), launched directly after [Mi
 
 ## Objective Coordinates
 
-Climb the Ravens' Nest HQ shaft from the bottom entry up to the core chamber and destroy the central computer core (`AREA[52]`) while defeating Hustler One.<sup>[&#91;4&#93;](#references)</sup>
+Climb the Ravens' Nest HQ shaft from the bottom entry up to the core chamber and destroy the central computer core while defeating Hustler One.<sup>[&#91;4&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(12729, 20252, 118)` | `yaw 0°` (base of shaft) |
-| Ravens' Nest Core (`AREA[52]`) | `(12749, -21123, -6428)` | Core box `(12530, -21573, -6647)` to `(12968, -21123, -6209)`; `6,546` units south horizontally, `41,375` units above spawn |
+| Ravens' Nest Core | `(12749, -21123, -6428)` | Core area `(12530, -21573, -6647)` to `(12968, -21123, -6209)`; `6,546` units south horizontally, `41,375` units above spawn |
 
 ---
 

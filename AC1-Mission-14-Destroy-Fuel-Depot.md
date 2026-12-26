@@ -49,12 +49,12 @@ Retail mission briefing, payout details, and unlocks for *Destroy Fuel Depot*, p
 
 ## Objective Coordinates
 
-Destroy all fuel tanks (`AREA[196]` watch clears), then return to the south depot entrance (`AREA[208]`, `cmd=5`) to escape and clear the mission.<sup>[&#91;2&#93;](#references)</sup>
+Destroy all fuel tanks, then return to the south depot entrance to escape and clear the mission.<sup>[&#91;2&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(0, 0, -15000)` | `yaw 0°` (south entrance) |
-| Escape Point (`AREA[208]`) | `(0, 0, -14000)` *(center `(0, -313, -14000)`)* | Trigger box `(-625, -625, -15250)` to `(625, 0, -12750)`; `1,000` units north of spawn at same elevation; activates after all tanks are destroyed (`deps=(196, 1)`) |
+| Escape Point | `(0, 0, -14000)` *(center `(0, -313, -14000)`)* | Trigger zone `(-625, -625, -15250)` to `(625, 0, -12750)`; `1,000` units north of spawn at same elevation; activates after all tanks are destroyed |
 
 ---
 

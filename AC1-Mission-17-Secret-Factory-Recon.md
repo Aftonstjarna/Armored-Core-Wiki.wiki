@@ -49,12 +49,12 @@ Retail mission briefing, payout details, and unlocks for *Secret Factory Recon*,
 
 ## Objective Coordinates
 
-Locate the underground factory entrance and destroy the door lock system (`AREA[254]`, `cmd=9, b=0` → `func_801C791C` clears the mission) within the 6-minute limit.<sup>[&#91;2&#93;](#references)</sup>
+Locate the underground factory entrance and destroy the door lock system within the 6-minute time limit.<sup>[&#91;2&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(3000, -5400, -8750)` | `yaw 90°` (elevated drop-in point) |
-| Factory Entrance Lock (`AREA[254]`) | `(7500, -500, 7500)` | Box `(6250, -625, 6250)` to `(8750, -375, 8750)`; ~`16,862` units north-northeast horizontally, `4,900` units lower than spawn |
+| Factory Entrance Lock | `(7500, -500, 7500)` | Area `(6250, -625, 6250)` to `(8750, -375, 8750)`; ~`16,862` units north-northeast horizontally, `4,900` units lower than spawn |
 
 ---
 

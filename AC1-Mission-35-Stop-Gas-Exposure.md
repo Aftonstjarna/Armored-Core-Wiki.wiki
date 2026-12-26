@@ -46,18 +46,18 @@ Retail mission briefing, payout details, and unlocks for *Stop Gas Exposure*, pa
 
 ## Objective Coordinates
 
-Reach and plant detonation devices on all 5 control panels (`AREA[67, 192, 208, 114, 133]`, `cmd=9, b=0..4`), then return to either base exit (`AREA[0]` or `AREA[3]`, `cmd=9, b=10` → triggers the exit detonation sequence and clears once all 5 are planted).<sup>[&#91;2&#93;](#references)</sup>
+Reach and plant detonation devices on all 5 control panels, then return to either base exit to trigger the detonation sequence and clear the mission.<sup>[&#91;2&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(2805, -48, -3301)` | `yaw 0°` |
-| Control Panel 1 (`AREA[67]`) | `(-2500, 2500, 27500)` | Box `(-3750, 1500, 26250)` to `(-1250, 2562, 28750)` (`b=0`) |
-| Control Panel 2 (`AREA[192]`) | `(5000, 4500, 12500)` | Box `(3750, 3500, 11250)` to `(6250, 4562, 13750)` (`b=1`) |
-| Control Panel 3 (`AREA[208]`) | `(20000, 4500, 12500)` | Box `(18750, 3500, 11250)` to `(21250, 4562, 13750)` (`b=2`) |
-| Control Panel 4 (`AREA[114]`) | `(-20000, 5500, -12500)` | Box `(-21250, 4500, -13750)` to `(-18750, 5562, -11250)` (`b=3`) |
-| Control Panel 5 (`AREA[133]`) | `(-5000, 4500, -12500)` | Box `(-6250, 3500, -13750)` to `(-3750, 4562, -11250)` (`b=4`) |
-| East Escape Exit (`AREA[0]`) | `(5000, 0, 0)` *(center `(5000, -1000, 0)`)* | Trigger box `(3750, -2500, -1250)` to `(6250, 500, 1250)`; clears after all 5 panels are planted (`b=10`) |
-| West Escape Exit (`AREA[3]`) | `(-2500, 0, 0)` *(center `(-2500, -1000, 0)`)* | Trigger box `(-3750, -2500, -1250)` to `(-1250, 500, 1250)`; clears after all 5 panels are planted (`b=10`) |
+| Control Panel 1 | `(-2500, 2500, 27500)` | Area `(-3750, 1500, 26250)` to `(-1250, 2562, 28750)` |
+| Control Panel 2 | `(5000, 4500, 12500)` | Area `(3750, 3500, 11250)` to `(6250, 4562, 13750)` |
+| Control Panel 3 | `(20000, 4500, 12500)` | Area `(18750, 3500, 11250)` to `(21250, 4562, 13750)` |
+| Control Panel 4 | `(-20000, 5500, -12500)` | Area `(-21250, 4500, -13750)` to `(-18750, 5562, -11250)` |
+| Control Panel 5 | `(-5000, 4500, -12500)` | Area `(-6250, 3500, -13750)` to `(-3750, 4562, -11250)` |
+| East Escape Exit | `(5000, 0, 0)` *(center `(5000, -1000, 0)`)* | Trigger zone `(3750, -2500, -1250)` to `(6250, 500, 1250)`; clears after all 5 panels are planted |
+| West Escape Exit | `(-2500, 0, 0)` *(center `(-2500, -1000, 0)`)* | Trigger zone `(-3750, -2500, -1250)` to `(-1250, 500, 1250)`; clears after all 5 panels are planted |
 
 ---
 

@@ -46,12 +46,12 @@ Retail mission briefing, payout details, and unlocks for *Remove Base Occupants*
 
 ## Objective Coordinates
 
-Base enemies respawn indefinitely; entering the flooded inner corridor (`AREA[77, 101, 102]`) locks the doors behind you (`AREA[154, 155]`), and reaching the escape exit (`AREA[168]`, `cmd=5`) clears the mission.<sup>[&#91;2&#93;](#references)</sup>
+Base enemies respawn indefinitely; entering the flooded inner corridor locks the doors behind you, and reaching the escape exit clears the mission.<sup>[&#91;2&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(-11000, 1500, -26366)` | `yaw 270°` |
-| Escape Exit (`AREA[168]`) | `(-21875, 750, -5000)` *(center `(-22188, 687, -5013)`)* | Trigger box `(-24375, -500, -6900)` to `(-20000, 1875, -3125)`; ~`23,974` units north-northwest horizontally, `750` units higher than spawn |
+| Escape Exit | `(-21875, 750, -5000)` *(center `(-22188, 687, -5013)`)* | Trigger zone `(-24375, -500, -6900)` to `(-20000, 1875, -3125)`; ~`23,974` units north-northwest horizontally, `750` units higher than spawn |
 
 ---
 
@@ -75,7 +75,7 @@ Base enemies respawn indefinitely; entering the flooded inner corridor (`AREA[77
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[288, 290, 292, 294, 296, 298, 300]`).
-2. Player spawn and escape trigger `AREA[168]` (`cmd=5`) extracted from `FDAT_037.BIN` (Chunks 7, 12); door lock handler `func_801C71D8` in `fdat036.c`.
+2. Player spawn, corridor trigger `AREA[77, 101, 102]`, door locks `AREA[154, 155]`, and escape trigger `AREA[168]` (`cmd=5`) extracted from `FDAT_037.BIN` (Chunks 7, 12); door lock handler `func_801C71D8` in `fdat036.c`.
 
 ---
 

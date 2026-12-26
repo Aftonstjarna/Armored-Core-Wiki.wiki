@@ -49,13 +49,13 @@ Retail mission briefing, payout details, and unlocks for *Mop Up Chrome Remnants
 
 ## Objective Coordinates
 
-Descend into the deep subterranean chamber (`AREA[110..133]`, `cmd=9, b=0`) to wake the hidden facility forces, then return to the main entrance corridor (`AREA[297]`, `cmd=9, b=1`) to trigger the Boss Savage ambush required to finish the mission.<sup>[&#91;4&#93;](#references)</sup>
+Descend into the deep subterranean chamber to wake the hidden facility forces, then return to the main entrance corridor to trigger the Boss Savage ambush required to finish the mission.<sup>[&#91;4&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(0, 0, 10797)` | `yaw 180°` (main entrance) |
-| Deep Chamber Trigger (`AREA[110..133]`) | `(-16250, 11874, -2500)` *(combined center)* | Combined box `(-21250, 9374, -6250)` to `(-11250, 14374, 1250)`; ~`20,997` units southwest of spawn, `11,874` units lower; arms the return ambush (`b=0`) |
-| Return Ambush Point (`AREA[297]`) | `(0, 625, 5000)` *(center `(0, -125, 5000)`)* | Trigger box `(-625, -875, 3750)` to `(625, 625, 6250)`; `5,797` units south of spawn, `625` units lower; spawns Boss Savage once the deep chamber has been entered (`b=1`) |
+| Deep Chamber | `(-16250, 11874, -2500)` *(combined center)* | Combined zone `(-21250, 9374, -6250)` to `(-11250, 14374, 1250)`; ~`20,997` units southwest of spawn, `11,874` units lower; arms the return ambush |
+| Return Ambush Point | `(0, 625, 5000)` *(center `(0, -125, 5000)`)* | Trigger zone `(-625, -875, 3750)` to `(625, 625, 6250)`; `5,797` units south of spawn, `625` units lower; spawns Boss Savage once the deep chamber has been entered |
 
 ---
 

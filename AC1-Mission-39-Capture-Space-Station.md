@@ -49,13 +49,13 @@ Retail mission briefing, payout details, and unlocks for *Capture Space Station*
 
 ## Objective Coordinates
 
-Pick up the supply materiel (`OBJ[10]`, activates `AREA[60]`), then deliver it to the catapult loading point (`AREA[144]`, `deps=(60, 1)`, triggers `AREA[61]` → `cmd=5` mission clear).<sup>[&#91;3&#93;](#references)</sup>
+Pick up the supply materiel above the starting airlock, then deliver it to the catapult loading point to clear the mission.<sup>[&#91;3&#93;](#references)</sup>
 
 | Point | Coordinates (`-Y` up) | Trigger Box / Details |
 |---|---|---|
 | Player Spawn | `(2, 2500, 12000)` | `yaw 180°` (entry airlock) |
-| Supply Materiel Pickup (`OBJ[10]`) | `(-438, -438, 12940)` | Upper deck above the airlock (`2,938` units higher, ~`1,038` units horizontally from spawn) |
-| Catapult Delivery Point (`AREA[144]`) | `(5000, 2500, -6875)` *(center `(4969, 2187, -6875)`)* | Trigger box `(4438, 1875, -8125)` to `(5500, 2500, -5625)`; ~`19,526` units south-southeast of spawn; clears once materiel is collected (`deps=(60, 1)`) |
+| Supply Materiel Pickup | `(-438, -438, 12940)` | Upper deck above the airlock (`2,938` units higher, ~`1,038` units horizontally from spawn) |
+| Catapult Delivery Point | `(5000, 2500, -6875)` *(center `(4969, 2187, -6875)`)* | Trigger zone `(4438, 1875, -8125)` to `(5500, 2500, -5625)`; ~`19,526` units south-southeast of spawn; clears once materiel is collected |
 
 ---
 
