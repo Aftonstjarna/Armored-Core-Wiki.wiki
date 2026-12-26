@@ -17,7 +17,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Space Catapult
 | **Objective** | Destroy the catapult facility |
 | **Music Track** | Dynamic / mission-scripted |
 
-**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Objective Coordinates](#objective-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -45,6 +45,18 @@ Retail mission briefing, payout details, and unlocks for *Destroy Space Catapult
 
 ---
 
+## Objective Coordinates
+
+Reach the catapult room (`AREA[119]`, `cmd=9, b=2`), which seals the front doors, opens the escape path, and starts a `180`-second (`0xF78`-tick) countdown, then return to the starting airlock (`AREA[204]`, `cmd=9, b=1` → `func_801C6214` clears the mission) before the timer expires.<sup>[&#91;3&#93;](#references)</sup>
+
+| Point | Coordinates (`-Y` up) | Trigger Box / Details |
+|---|---|---|
+| Player Spawn | `(0, 2500, 12000)` | `yaw 180°` (entry airlock) |
+| Catapult Control Trigger (`AREA[119]`) | `(3750, 2500, 3125)` *(center `(3750, 2250, 2625)`)* | Trigger box `(2500, 2000, 1875)` to `(5000, 2500, 3375)`; ~`9,635` units south-southeast of spawn; starts `180 s` escape countdown (`b=2`) |
+| Return Airlock (`AREA[204]`) | `(-1, 2500, 12874)` *(center `(-1, 2250, 12874)`)* | Trigger box `(-251, 2000, 12249)` to `(249, 2500, 13499)`; `874` units north of spawn; clears once countdown is active (`b=1`) |
+
+---
+
 ## Technical Data
 
 | Property | Value |
@@ -57,6 +69,8 @@ Retail mission briefing, payout details, and unlocks for *Destroy Space Catapult
 | Ranking `payTbl` | `520` |
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[304, 306, 308, 310, 312, 314, 316]` |
+| Player Spawn (`-Y` up) | `(0, 2500, 12000), yaw 180°` |
+| Objective Triggers | `AREA[119]` (`cmd=9`, `b=2`, starts `180 s` timer); `AREA[204]` (`cmd=9`, `b=1` → `func_801C6214` clear) |
 
 ---
 
@@ -64,6 +78,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Space Catapult
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[304, 306, 308, 310, 312, 314, 316]`).
 2. `func_80086F10` in `fdat201.c:20639-20647` filters `kind` when `count >= 0x1A` (`26`).
+3. Player spawn, catapult trigger `AREA[119]`, and return airlock `AREA[204]` extracted from `FDAT_039.BIN` (Chunks 7, 12); handler `func_801C6214` and countdown in `fdat038.c`.
 
 ---
 

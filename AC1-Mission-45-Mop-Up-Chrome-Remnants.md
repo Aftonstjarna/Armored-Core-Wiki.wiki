@@ -18,7 +18,7 @@ Retail mission briefing, payout details, and unlocks for *Mop Up Chrome Remnants
 | **Music Track** | Dynamic / mission-scripted |
 | **Unlocks & Notes** | Defeats ranked Raven: [Boss Savage (Sledgehammer)](AC1-Progression-and-Endings#raven-rankings); Failure triggers ending cutscene |
 
-**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Objective Coordinates](#objective-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -47,6 +47,18 @@ Retail mission briefing, payout details, and unlocks for *Mop Up Chrome Remnants
 
 ---
 
+## Objective Coordinates
+
+Descend into the deep subterranean chamber (`AREA[110..133]`, `cmd=9, b=0`) to wake the hidden facility forces, then return to the main entrance corridor (`AREA[297]`, `cmd=9, b=1`) to trigger the Boss Savage ambush required to finish the mission.<sup>[&#91;4&#93;](#references)</sup>
+
+| Point | Coordinates (`-Y` up) | Trigger Box / Details |
+|---|---|---|
+| Player Spawn | `(0, 0, 10797)` | `yaw 180°` (main entrance) |
+| Deep Chamber Trigger (`AREA[110..133]`) | `(-16250, 11874, -2500)` *(combined center)* | Combined box `(-21250, 9374, -6250)` to `(-11250, 14374, 1250)`; ~`20,997` units southwest of spawn, `11,874` units lower; arms the return ambush (`b=0`) |
+| Return Ambush Point (`AREA[297]`) | `(0, 625, 5000)` *(center `(0, -125, 5000)`)* | Trigger box `(-625, -875, 3750)` to `(625, 625, 6250)`; `5,797` units south of spawn, `625` units lower; spawns Boss Savage once the deep chamber has been entered (`b=1`) |
+
+---
+
 ## Technical Data
 
 | Property | Value |
@@ -60,6 +72,8 @@ Retail mission briefing, payout details, and unlocks for *Mop Up Chrome Remnants
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[752, 754, 756, 758, 760, 762, 764]` |
 | Rival Defeat Source | `fdat201.c:20483` |
+| Player Spawn (`-Y` up) | `(0, 0, 10797), yaw 180°` |
+| Objective Triggers | Deep chamber `AREA[110..133]` (`cmd=9`, `b=0`); Return ambush `AREA[297]` (`cmd=9`, `b=1` → `func_801C5D48`) |
 
 ---
 
@@ -68,6 +82,7 @@ Retail mission briefing, payout details, and unlocks for *Mop Up Chrome Remnants
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[752, 754, 756, 758, 760, 762, 764]`).
 2. Defeat trigger clears ranked Raven `Boss Savage` (`fdat201.c:20483`).
 3. Failure movie `ACED5.STR` (`movie[7]`) triggers on `0x15`, `0x16`, `0x2F`, or `0x30` (`fdat201.c:27148-27150`).
+4. Player spawn, deep chamber areas `AREA[110..133]`, and return trigger `AREA[297]` extracted from `FDAT_095.BIN` (Chunks 7, 12); handler `func_801C5D48` in `fdat094.c`.
 
 ---
 

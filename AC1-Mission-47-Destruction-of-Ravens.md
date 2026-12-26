@@ -18,7 +18,7 @@ Final mission continuation in *Armored Core* (1997), launched directly after [Mi
 | **Music Track** | Dynamic / mission-scripted |
 | **Unlocks & Notes** | Defeats ranked Raven: [Hustler One (Nine-Ball)](AC1-Progression-and-Endings#raven-rankings) |
 
-**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Objective Coordinates](#objective-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -35,6 +35,17 @@ Final mission continuation in *Armored Core* (1997), launched directly after [Mi
 
 ---
 
+## Objective Coordinates
+
+Climb the Ravens' Nest HQ shaft from the bottom entry up to the core chamber and destroy the central computer core (`AREA[52]`) while defeating Hustler One.<sup>[&#91;4&#93;](#references)</sup>
+
+| Point | Coordinates (`-Y` up) | Trigger Box / Details |
+|---|---|---|
+| Player Spawn | `(12729, 20252, 118)` | `yaw 0°` (base of shaft) |
+| Ravens' Nest Core (`AREA[52]`) | `(12749, -21123, -6428)` | Core box `(12530, -21573, -6647)` to `(12968, -21123, -6209)`; `6,546` units south horizontally, `41,375` units above spawn |
+
+---
+
 ## Technical Data
 
 | Property | Value |
@@ -48,6 +59,8 @@ Final mission continuation in *Armored Core* (1997), launched directly after [Mi
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[784, 786]` |
 | Rival Defeat Source | `fdat098.c:964` |
+| Player Spawn (`-Y` up) | `(12729, 20252, 118), yaw 0°` |
+| Core Target | `AREA[52]`, box `(12530, -21573, -6647)..(12968, -21123, -6209)` |
 
 ### Unused `MIS.T` Text Entries
 
@@ -60,6 +73,7 @@ Pages `785` and `787` in `GG/MS/MIS.T` contain Shift-JIS placeholder strings tha
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[784, 786]`).
 2. Defeat trigger clears ranked Raven `Hustler One` (`fdat098.c:964`).
 3. `fdat201.c:20449-20451` and `20490-20492` update `flags[0x30]` and `flags[0x31]` together.
+4. Player spawn and core target `AREA[52]` extracted from `FDAT_099.BIN` (Chunks 7, 12).
 
 ---
 

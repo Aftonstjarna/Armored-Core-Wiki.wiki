@@ -18,7 +18,7 @@ Retail mission briefing, payout details, and unlocks for *Destroy Fuel Depot*, p
 | **Music Track** | Dynamic / mission-scripted |
 | **Unlocks & Notes** | Hidden part: [WG-1-KARASAWA](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
 
-**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Objective Coordinates](#objective-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -47,6 +47,17 @@ Retail mission briefing, payout details, and unlocks for *Destroy Fuel Depot*, p
 
 ---
 
+## Objective Coordinates
+
+Destroy all fuel tanks (`AREA[196]` watch clears), then return to the south depot entrance (`AREA[208]`, `cmd=5`) to escape and clear the mission.<sup>[&#91;2&#93;](#references)</sup>
+
+| Point | Coordinates (`-Y` up) | Trigger Box / Details |
+|---|---|---|
+| Player Spawn | `(0, 0, -15000)` | `yaw 0°` (south entrance) |
+| Escape Point (`AREA[208]`) | `(0, 0, -14000)` *(center `(0, -313, -14000)`)* | Trigger box `(-625, -625, -15250)` to `(625, 0, -12750)`; `1,000` units north of spawn at same elevation; activates after all tanks are destroyed (`deps=(196, 1)`) |
+
+---
+
 ## Technical Data
 
 | Property | Value |
@@ -61,13 +72,14 @@ Retail mission briefing, payout details, and unlocks for *Destroy Fuel Depot*, p
 | `MIS.T` Briefing Pages | `[144, 146, 148, 150, 152, 154, 156]` |
 | Hidden Part Slot / Event | `0x8E` (`WG-1-KARASAWA`), `cmd=7`, pos `(-3300, -1250, 27250)` |
 | Player Spawn (`-Y` up) | `(0, 0, -15000), yaw 0°` |
+| Objective Trigger | `AREA[208]`, `cmd=5` (`a=104`), `deps=(196, 1)`, box `(-625, -625, -15250)..(625, 0, -12750)` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[144, 146, 148, 150, 152, 154, 156]`).
-2. Hidden part `WG-1-KARASAWA` (`0x8E`) and player spawn extracted from `FDAT_019.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `WG-1-KARASAWA` (`0x8E`), player spawn, and escape trigger `AREA[208]` (`cmd=5`, `deps=(196, 1)`) extracted from `FDAT_019.BIN` (Chunks 7, 9, 12); event `cmd=5`/`cmd=7` (`func_8008A0B0` in `fdat202.c`).
 
 ---
 

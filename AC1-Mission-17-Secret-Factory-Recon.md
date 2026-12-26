@@ -18,7 +18,7 @@ Retail mission briefing, payout details, and unlocks for *Secret Factory Recon*,
 | **Music Track** | Integrity |
 | **Unlocks & Notes** | Hidden part: [WM-S60/4](AC1-Hidden-Parts-and-Secrets#hidden-field-pickup-parts-11) |
 
-**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Objective Coordinates](#objective-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -47,6 +47,17 @@ Retail mission briefing, payout details, and unlocks for *Secret Factory Recon*,
 
 ---
 
+## Objective Coordinates
+
+Locate the underground factory entrance and destroy the door lock system (`AREA[254]`, `cmd=9, b=0` → `func_801C791C` clears the mission) within the 6-minute limit.<sup>[&#91;2&#93;](#references)</sup>
+
+| Point | Coordinates (`-Y` up) | Trigger Box / Details |
+|---|---|---|
+| Player Spawn | `(3000, -5400, -8750)` | `yaw 90°` (elevated drop-in point) |
+| Factory Entrance Lock (`AREA[254]`) | `(7500, -500, 7500)` | Box `(6250, -625, 6250)` to `(8750, -375, 8750)`; ~`16,862` units north-northeast horizontally, `4,900` units lower than spawn |
+
+---
+
 ## Technical Data
 
 | Property | Value |
@@ -61,13 +72,14 @@ Retail mission briefing, payout details, and unlocks for *Secret Factory Recon*,
 | `MIS.T` Briefing Pages | `[96, 98, 100, 102, 104, 106, 108]` |
 | Hidden Part Slot / Event | `0x5F` (`WM-S60/4`), `cmd=7`, pos `(-15307, -625, -14663)` |
 | Player Spawn (`-Y` up) | `(3000, -5400, -8750), yaw 90°` |
+| Objective Trigger | `AREA[254]`, `cmd=9` (`b=0` → `func_801C791C`), box `(6250, -625, 6250)..(8750, -375, 8750)` |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[96, 98, 100, 102, 104, 106, 108]`).
-2. Hidden part `WM-S60/4` (`0x5F`) and player spawn extracted from `FDAT_013.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`).
+2. Hidden part `WM-S60/4` (`0x5F`), player spawn, and lock target `AREA[254]` extracted from `FDAT_013.BIN` (Chunks 7, 9, 12); event `cmd=7` (`func_8008A0B0` in `fdat202.c:24648-24651`) and clear handler `func_801C791C` in `fdat012.c`.
 
 ---
 

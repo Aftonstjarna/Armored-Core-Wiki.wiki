@@ -11,7 +11,7 @@ Complete mission list sorted in playable campaign order, with employers, locatio
 | **Alignment Branches** | Murakumo vs. Chrome (splits after 26 missions) |
 | **Free Play Unlock** | Clearing all 47 playable missions |
 
-**Contents:** [Raven Test](#raven-test) · [Campaign Missions](#campaign-missions) · [Notes and quirks](#notes-and-quirks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Raven Test](#raven-test) · [Campaign Missions](#campaign-missions) · [Notes and quirks](#notes-and-quirks) · [Reach and Return Points](#reach-and-return-point-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -93,6 +93,25 @@ All 47 playable campaign missions, sorted by availability window (`Window`, risi
 
 ---
 
+## Reach and Return Point Coordinates
+
+World coordinates use `(X, Y, Z)` with **`-Y` up** (more negative `Y` means higher elevation; `+Z` is north at `yaw 0°`; `+X` is east).<sup>[&#91;7&#93;](#references)</sup>
+
+| Mission | Spawn (`-Y` up) | Key Destination / Return Point(s) | Condition |
+|---|---|---|---|
+| [Destroy Fuel Depot](AC1-Mission-14-Destroy-Fuel-Depot#objective-coordinates) | `(0, 0, -15000)` | `(0, 0, -14000)` | Return after destroying all tanks (`AREA[208]`) |
+| [Secret Factory Recon](AC1-Mission-17-Secret-Factory-Recon#objective-coordinates) | `(3000, -5400, -8750)` | `(7500, -500, 7500)` | Reach entrance and destroy lock (`AREA[254]`) |
+| [Recover Capsules](AC1-Mission-25-Recover-Capsules#objective-coordinates) | `(351, -8180, 0)` | `(-15137, 26750, -6563)` | Reach and activate capsules (`OBJ[0]`) |
+| [Remove Base Occupants](AC1-Mission-34-Remove-Base-Occupants#objective-coordinates) | `(-11000, 1500, -26366)` | `(-21875, 750, -5000)` | Reach escape exit (`AREA[168]`) |
+| [Stop Gas Exposure](AC1-Mission-35-Stop-Gas-Exposure#objective-coordinates) | `(2805, -48, -3301)` | 5 panels; exits `(5000, 0, 0)` / `(-2500, 0, 0)` | Plant 5 devices, then return to either exit (`AREA[0]` / `AREA[3]`) |
+| [Destroy Space Catapult](AC1-Mission-37-Destroy-Space-Catapult#objective-coordinates) | `(0, 2500, 12000)` | Trigger `(3750, 2500, 3125)`; airlock `(-1, 2500, 12874)` | Reach catapult (`AREA[119]`), return within `180 s` (`AREA[204]`) |
+| [Capture Space Station](AC1-Mission-39-Capture-Space-Station#objective-coordinates) | `(2, 2500, 12000)` | Pickup `(-438, -438, 12940)`; delivery `(5000, 2500, -6875)` | Collect materiel (`OBJ[10]`), deliver to catapult (`AREA[144]`) |
+| [Destroy Base Generator](AC1-Mission-41-Destroy-Base-Generator#objective-coordinates) | `(-10, 0, -695)` | Cores `(18749, 1250, 19061)`; exit `(0, 0, 0)` | Destroy cores (`AREA[252..255]`), return within `120 s` (`AREA[0]`) |
+| [Mop Up Chrome Remnants](AC1-Mission-45-Mop-Up-Chrome-Remnants#objective-coordinates) | `(0, 0, 10797)` | Deep `(-16250, 11874, -2500)`; return `(0, 625, 5000)` | Enter deep chamber (`AREA[110..133]`), return for ambush (`AREA[297]`) |
+| [Destruction of Ravens](AC1-Mission-47-Destruction-of-Ravens#objective-coordinates) | `(12729, 20252, 118)` | `(12749, -21123, -6428)` | Ascend shaft to core chamber (`AREA[52]`) |
+
+---
+
 ## Technical Data
 
 ### Mission IDs, Route Codes, and Overlays
@@ -168,6 +187,7 @@ All 47 playable campaign missions, sorted by availability window (`Window`, risi
 4. `fdat201.c:20630-20638` (`flags[8] & 4 && !(flags[8] & 2)` selects `0x32` over `0x1B`).
 5. `fdat201.c:20629` (`D_80031B0E[0] != 0 || D_80031B0E[0xA0] != 0`) and `fdat202.c:24641-24647` (`cmd=6`).
 6. `fdat201.c:20449-20451` and `20490-20492` (`flags[0x30]` and `flags[0x31]` updated together).
+7. Reach, return, delivery, and escape trigger coordinates and player spawns extracted from retail odd data files `FDAT_013.BIN`, `FDAT_019.BIN`, `FDAT_025.BIN`, `FDAT_037.BIN`, `FDAT_039.BIN`, `FDAT_041.BIN`, `FDAT_077.BIN`, `FDAT_083.BIN`, `FDAT_095.BIN`, and `FDAT_099.BIN` (Chunks 7, 9, 12) and verified against `fdat012.c`, `fdat018.c`, `fdat024.c`, `fdat036.c`, `fdat038.c`, `fdat040.c`, `fdat076.c`, `fdat082.c`, `fdat094.c`, and `fdat098.c`.
 
 ---
 

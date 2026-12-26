@@ -17,7 +17,7 @@ Retail mission briefing, payout details, and unlocks for *Recover Capsules*, par
 | **Objective** | Recover the capsules |
 | **Music Track** | Short jingle (retail XA) |
 
-**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Objective Coordinates](#objective-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -47,6 +47,17 @@ Retail mission briefing, payout details, and unlocks for *Recover Capsules*, par
 
 ---
 
+## Objective Coordinates
+
+Descend through the abandoned Human Plus facility and reach/activate the capsules in the deepest chamber (`OBJ[0]`, `cmd=9, b=9999` → `func_801C586C` clears the mission).<sup>[&#91;2&#93;](#references)</sup>
+
+| Point | Coordinates (`-Y` up) | Trigger Box / Details |
+|---|---|---|
+| Player Spawn | `(351, -8180, 0)` | `yaw 90°` (upper facility entry) |
+| Capsules (`OBJ[0]`) | `(-15137, 26750, -6563)` | Deepest room; ~`16,821` units west-southwest horizontally, `34,930` units below spawn; activating clears immediately |
+
+---
+
 ## Technical Data
 
 | Property | Value |
@@ -59,12 +70,15 @@ Retail mission briefing, payout details, and unlocks for *Recover Capsules*, par
 | Ranking `payTbl` | `580` |
 | BGM (`unkC04`) | Short jingle (retail XA) — `BGM01_04` (`unkC04=20`) |
 | `MIS.T` Briefing Pages | `[608, 610, 612, 614, 616, 618, 620, 622]` |
+| Player Spawn (`-Y` up) | `(351, -8180, 0), yaw 90°` |
+| Objective Trigger | `OBJ[0]` at `(-15137, 26750, -6563)`, `cmd=9` (`b=9999` → `func_801C586C`) |
 
 ---
 
 ## References
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[608, 610, 612, 614, 616, 618, 620, 622]`).
+2. Player spawn and capsule recovery object `OBJ[0]` extracted from `FDAT_077.BIN` (Chunks 7, 9, 12); clear handler `func_801C586C` in `fdat076.c`.
 
 ---
 

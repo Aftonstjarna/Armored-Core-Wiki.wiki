@@ -17,7 +17,7 @@ Retail mission briefing, payout details, and unlocks for *Capture Space Station*
 | **Objective** | Transport the supply materiel |
 | **Music Track** | Dynamic / mission-scripted |
 
-**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
+**Contents:** [Mission Briefing](#mission-briefing) · [Mission Details and Unlocks](#mission-details-and-unlocks) · [Objective Coordinates](#objective-coordinates) · [Technical Data](#technical-data) · [References](#references) · [See also](#see-also)
 
 ---
 
@@ -47,6 +47,18 @@ Retail mission briefing, payout details, and unlocks for *Capture Space Station*
 
 ---
 
+## Objective Coordinates
+
+Pick up the supply materiel (`OBJ[10]`, activates `AREA[60]`), then deliver it to the catapult loading point (`AREA[144]`, `deps=(60, 1)`, triggers `AREA[61]` → `cmd=5` mission clear).<sup>[&#91;3&#93;](#references)</sup>
+
+| Point | Coordinates (`-Y` up) | Trigger Box / Details |
+|---|---|---|
+| Player Spawn | `(2, 2500, 12000)` | `yaw 180°` (entry airlock) |
+| Supply Materiel Pickup (`OBJ[10]`) | `(-438, -438, 12940)` | Upper deck above the airlock (`2,938` units higher, ~`1,038` units horizontally from spawn) |
+| Catapult Delivery Point (`AREA[144]`) | `(5000, 2500, -6875)` *(center `(4969, 2187, -6875)`)* | Trigger box `(4438, 1875, -8125)` to `(5500, 2500, -5625)`; ~`19,526` units south-southeast of spawn; clears once materiel is collected (`deps=(60, 1)`) |
+
+---
+
 ## Technical Data
 
 | Property | Value |
@@ -59,6 +71,8 @@ Retail mission briefing, payout details, and unlocks for *Capture Space Station*
 | Ranking `payTbl` | `800` |
 | BGM (`unkC04`) | Dynamic / mission-scripted — `0xFF` (scripted or none) |
 | `MIS.T` Briefing Pages | `[656, 658, 660, 662, 664, 666, 668, 670]` |
+| Player Spawn (`-Y` up) | `(2, 2500, 12000), yaw 180°` |
+| Objective Triggers | Pickup `OBJ[10]` at `(-438, -438, 12940)` (`cmd=10` → `AREA[60]`); Delivery `AREA[144]` (`cmd=10`, `deps=(60, 1)` → `AREA[61]` `cmd=5`) |
 
 ---
 
@@ -66,6 +80,7 @@ Retail mission briefing, payout details, and unlocks for *Capture Space Station*
 
 1. `GG/MS/MIS.T` subfile 0 (`State3750 + 0xC4` in `fdat201.h`) and briefing entries (`ent[p + 1]` for pages `[656, 658, 660, 662, 664, 666, 668, 670]`).
 2. `func_80086F10` in `fdat201.c:20639-20647` filters `kind` when `count >= 0x1A` (`26`).
+3. Player spawn, supply materiel `OBJ[10]`, and delivery zone `AREA[144]` extracted from `FDAT_083.BIN` (Chunks 7, 9, 12); area handlers in `fdat082.c`.
 
 ---
 
